@@ -1,0 +1,6 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 20:17:49 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"set-cookie":["num_hits=1; expires=Sun, 05-Nov-2028 20:17:49 GMT; Max-Age=94608000; path=/"],
+"vary":["Accept-Encoding"]
+}

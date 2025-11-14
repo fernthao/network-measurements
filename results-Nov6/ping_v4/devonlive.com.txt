@@ -1,0 +1,5 @@
+PING devonlive.com (52.209.185.164) 56(84) bytes of data.
+
+--- devonlive.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29684ms
+

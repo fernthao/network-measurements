@@ -1,0 +1,5 @@
+PING aau.dk (20.224.132.89) 56(84) bytes of data.
+
+--- aau.dk ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29689ms
+

@@ -1,0 +1,35 @@
+PING oceans-nadia.com (52.85.12.74) 56(84) bytes of data.
+[1762049405.188416] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=1 ttl=244 time=7.57 ms
+[1762049406.162790] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=2 ttl=244 time=7.99 ms
+[1762049407.163543] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=3 ttl=244 time=7.57 ms
+[1762049408.165667] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=4 ttl=244 time=7.78 ms
+[1762049409.167516] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=5 ttl=244 time=7.53 ms
+[1762049410.169346] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=6 ttl=244 time=7.55 ms
+[1762049411.170990] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=7 ttl=244 time=7.38 ms
+[1762049412.172971] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=8 ttl=244 time=7.67 ms
+[1762049413.175208] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=9 ttl=244 time=7.74 ms
+[1762049414.176139] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=10 ttl=244 time=7.47 ms
+[1762049415.177850] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=11 ttl=244 time=7.49 ms
+[1762049416.179826] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=12 ttl=244 time=7.59 ms
+[1762049417.182004] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=13 ttl=244 time=7.72 ms
+[1762049418.182964] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=14 ttl=244 time=7.65 ms
+[1762049419.184862] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=15 ttl=244 time=7.60 ms
+[1762049420.186749] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=16 ttl=244 time=7.65 ms
+[1762049421.188681] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=17 ttl=244 time=7.59 ms
+[1762049422.190869] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=18 ttl=244 time=7.73 ms
+[1762049423.191940] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=19 ttl=244 time=7.60 ms
+[1762049424.193877] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=20 ttl=244 time=7.70 ms
+[1762049425.195988] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=21 ttl=244 time=7.75 ms
+[1762049426.196938] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=22 ttl=244 time=7.59 ms
+[1762049427.198790] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=23 ttl=244 time=7.47 ms
+[1762049428.200737] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=24 ttl=244 time=7.57 ms
+[1762049429.202794] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=25 ttl=244 time=7.65 ms
+[1762049430.204856] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=26 ttl=244 time=7.69 ms
+[1762049431.206884] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=27 ttl=244 time=7.72 ms
+[1762049432.209022] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=28 ttl=244 time=7.83 ms
+[1762049433.210004] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=29 ttl=244 time=7.53 ms
+[1762049434.211901] 64 bytes from server-52-85-12-74.ord56.r.cloudfront.net (52.85.12.74): icmp_seq=30 ttl=244 time=7.57 ms
+
+--- oceans-nadia.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 7.382/7.631/7.988/0.119 ms

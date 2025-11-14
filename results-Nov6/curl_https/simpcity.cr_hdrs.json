@@ -1,0 +1,11 @@
+{"server":["ddos-guard"],
+"set-cookie":["__ddg8_=eTVNYQuLCdyghLOG; Domain=.simpcity.cr; Path=/; Expires=Thu, 06-Nov-2025 16:23:37 GMT","__ddg10_=1762445017; Domain=.simpcity.cr; Path=/; Expires=Thu, 06-Nov-2025 16:23:37 GMT","__ddg9_=129.22.23.206; Domain=.simpcity.cr; Path=/; Expires=Thu, 06-Nov-2025 16:23:37 GMT","__ddg1_=TdDN7I1J2hRB12Tq7BfF; Domain=.simpcity.cr; HttpOnly; Path=/; Expires=Fri, 06-Nov-2026 16:03:37 GMT","cucksid=5aef2c91624eeb4845b3b9c3142d7915bc81f02254b7435b82df3bedb9f19e5b; Path=/","cucksed=b2; Path=/"],
+"content-security-policy":["upgrade-insecure-requests;"],
+"date":["Thu, 06 Nov 2025 16:03:37 GMT"],
+"content-type":["text/html"],
+"content-length":["159"],
+"x-frame-options":["SAMEORIGIN"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"x-cache-type":["Dynamic"]
+}

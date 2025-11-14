@@ -1,0 +1,35 @@
+PING pxsrv.net (104.18.42.239) 56(84) bytes of data.
+[1762458838.477678] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=1 ttl=52 time=42.7 ms
+[1762458839.436259] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=2 ttl=52 time=13.2 ms
+[1762458840.438130] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=3 ttl=52 time=13.5 ms
+[1762458841.434488] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=4 ttl=52 time=8.02 ms
+[1762458842.456207] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=5 ttl=52 time=28.2 ms
+[1762458843.437826] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=6 ttl=52 time=8.15 ms
+[1762458844.439280] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=7 ttl=52 time=8.05 ms
+[1762458845.440833] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=8 ttl=52 time=8.17 ms
+[1762458846.442207] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=9 ttl=52 time=8.05 ms
+[1762458847.443975] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=10 ttl=52 time=8.39 ms
+[1762458848.445237] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=11 ttl=52 time=8.06 ms
+[1762458849.449029] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=12 ttl=52 time=10.5 ms
+[1762458850.454098] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=13 ttl=52 time=13.7 ms
+[1762458851.450399] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=14 ttl=52 time=7.96 ms
+[1762458852.451882] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=15 ttl=52 time=8.18 ms
+[1762458853.453374] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=16 ttl=52 time=8.12 ms
+[1762458854.456090] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=17 ttl=52 time=9.38 ms
+[1762458855.456725] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=18 ttl=52 time=8.27 ms
+[1762458856.458250] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=19 ttl=52 time=8.20 ms
+[1762458857.459414] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=20 ttl=52 time=7.91 ms
+[1762458858.460217] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=21 ttl=52 time=8.08 ms
+[1762458859.461583] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=22 ttl=52 time=8.10 ms
+[1762458860.463181] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=23 ttl=52 time=8.09 ms
+[1762458861.508177] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=24 ttl=52 time=51.7 ms
+[1762458862.467070] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=25 ttl=52 time=8.61 ms
+[1762458863.468586] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=26 ttl=52 time=8.18 ms
+[1762458864.470067] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=27 ttl=52 time=8.16 ms
+[1762458865.471413] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=28 ttl=52 time=8.02 ms
+[1762458866.472898] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=29 ttl=52 time=8.12 ms
+[1762458867.474051] 64 bytes from 104.18.42.239 (104.18.42.239): icmp_seq=30 ttl=52 time=7.97 ms
+
+--- pxsrv.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 7.908/12.063/51.725/10.215 ms

@@ -1,0 +1,35 @@
+PING byrdie.com (172.66.1.220) 56(84) bytes of data.
+[1762452986.703888] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=1 ttl=52 time=8.32 ms
+[1762452987.701736] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=2 ttl=52 time=19.5 ms
+[1762452988.692300] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=3 ttl=52 time=8.17 ms
+[1762452989.704846] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=4 ttl=52 time=19.1 ms
+[1762452990.702727] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=5 ttl=52 time=15.6 ms
+[1762452991.697739] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=6 ttl=52 time=8.62 ms
+[1762452992.708731] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=7 ttl=52 time=17.6 ms
+[1762452993.701654] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=8 ttl=52 time=8.46 ms
+[1762452994.712686] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=9 ttl=52 time=17.8 ms
+[1762452995.704710] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=10 ttl=52 time=8.49 ms
+[1762452996.710735] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=11 ttl=52 time=12.7 ms
+[1762452997.710754] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=12 ttl=52 time=10.7 ms
+[1762452998.715856] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=13 ttl=52 time=13.7 ms
+[1762452999.719772] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=14 ttl=52 time=16.5 ms
+[1762453000.716671] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=15 ttl=52 time=11.6 ms
+[1762453001.720769] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=16 ttl=52 time=13.7 ms
+[1762453002.717123] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=17 ttl=52 time=8.97 ms
+[1762453003.725643] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=18 ttl=52 time=16.1 ms
+[1762453004.732503] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=19 ttl=52 time=21.7 ms
+[1762453005.729782] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=20 ttl=52 time=17.4 ms
+[1762453006.724880] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=21 ttl=52 time=10.7 ms
+[1762453007.732767] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=22 ttl=52 time=16.5 ms
+[1762453008.726382] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=23 ttl=52 time=8.20 ms
+[1762453009.734776] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=24 ttl=52 time=15.0 ms
+[1762453010.740741] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=25 ttl=52 time=19.7 ms
+[1762453011.732684] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=26 ttl=52 time=9.65 ms
+[1762453012.735768] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=27 ttl=52 time=10.6 ms
+[1762453013.741836] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=28 ttl=52 time=14.7 ms
+[1762453014.741712] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=29 ttl=52 time=12.5 ms
+[1762453015.739282] 64 bytes from 172.66.1.220 (172.66.1.220): icmp_seq=30 ttl=52 time=8.19 ms
+
+--- byrdie.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 8.168/13.350/21.673/4.109 ms

@@ -1,0 +1,35 @@
+PING seher.no (87.238.33.181) 56(84) bytes of data.
+[1762056679.566837] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=1 ttl=43 time=125 ms
+[1762056680.305349] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=2 ttl=43 time=124 ms
+[1762056681.307078] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=3 ttl=43 time=124 ms
+[1762056682.308955] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=4 ttl=43 time=124 ms
+[1762056683.315775] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=5 ttl=43 time=130 ms
+[1762056684.312644] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=6 ttl=43 time=125 ms
+[1762056685.314968] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=7 ttl=43 time=125 ms
+[1762056686.315974] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=8 ttl=43 time=125 ms
+[1762056687.317907] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=9 ttl=43 time=125 ms
+[1762056688.320041] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=10 ttl=43 time=125 ms
+[1762056689.320922] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=11 ttl=43 time=125 ms
+[1762056690.322832] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=12 ttl=43 time=125 ms
+[1762056691.324902] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=13 ttl=43 time=125 ms
+[1762056692.326646] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=14 ttl=43 time=124 ms
+[1762056693.328431] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=15 ttl=43 time=125 ms
+[1762056694.330118] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=16 ttl=43 time=124 ms
+[1762056695.332113] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=17 ttl=43 time=125 ms
+[1762056696.334202] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=18 ttl=43 time=125 ms
+[1762056697.334990] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=19 ttl=43 time=124 ms
+[1762056698.336736] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=20 ttl=43 time=124 ms
+[1762056699.338437] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=21 ttl=43 time=124 ms
+[1762056700.345032] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=22 ttl=43 time=129 ms
+[1762056701.341904] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=23 ttl=43 time=125 ms
+[1762056702.345800] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=24 ttl=43 time=127 ms
+[1762056703.345744] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=25 ttl=43 time=125 ms
+[1762056704.347677] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=26 ttl=43 time=125 ms
+[1762056705.349747] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=27 ttl=43 time=125 ms
+[1762056706.350594] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=28 ttl=43 time=125 ms
+[1762056707.352444] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=29 ttl=43 time=125 ms
+[1762056708.354156] 64 bytes from 87.238.33.181 (87.238.33.181): icmp_seq=30 ttl=43 time=124 ms
+
+--- seher.no ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 124.332/124.964/129.549/1.238 ms

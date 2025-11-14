@@ -1,0 +1,16 @@
+{"date":["Thu, 06 Nov 2025 16:51:26 GMT"],
+"server":["Apache"],
+"strict-transport-security":["max-age=31536000; includeSubdomains; preload"],
+"vary":["X-Forwarded-Proto,Accept-Encoding"],
+"cache-control":["no-cache, no-store, must-revalidate"],
+"pragma":["no-cache"],
+"expires":["Thu, 01 Jan 1970 00:00:00 GMT"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"content-security-policy":["block-all-mixed-content;frame-ancestors *.mail.com"],
+"x-frame-options":["DENY"],
+"content-language":["en-US"],
+"content-type":["text/html;charset=UTF-8"],
+"set-cookie":["JSESSIONID=F113C45F8DC27D5256A9D3ED10E22030; Path=/gmxcom-webapp; HttpOnly"]
+}

@@ -1,0 +1,5 @@
+PING audible.com (44.215.128.228) 56(84) bytes of data.
+
+--- audible.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29698ms
+

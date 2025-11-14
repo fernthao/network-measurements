@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 19:37:03 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"server":["cloudflare"],
+"access-control-expose-headers":["Request-Context"],
+"cache-control":["public, max-age=52"],
+"expires":["Thu, 06 Nov 2025 19:37:56 GMT"],
+"last-modified":["Thu, 06 Nov 2025 19:36:56 GMT"],
+"vary":["*"],
+"x-powered-by":["C1 CMS","ASP.NET"],
+"x-aspnet-version":["4.0.30319"],
+"request-context":["appId=cid-v1:66ee8675-0131-4c17-a24a-43993240937e"],
+"cf-cache-status":["DYNAMIC"],
+"cf-ray":["99a70b15dfd961a1-ORD"]
+}

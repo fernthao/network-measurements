@@ -1,0 +1,35 @@
+PING watchanimeworld.in (172.67.159.19) 56(84) bytes of data.
+[1762451506.932298] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=1 ttl=52 time=19.6 ms
+[1762451507.909528] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=2 ttl=52 time=8.90 ms
+[1762451508.924211] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=3 ttl=52 time=22.3 ms
+[1762451509.914385] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=4 ttl=52 time=10.8 ms
+[1762451510.913193] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=5 ttl=52 time=8.34 ms
+[1762451511.914866] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=6 ttl=52 time=8.14 ms
+[1762451512.921205] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=7 ttl=52 time=13.0 ms
+[1762451513.917411] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=8 ttl=52 time=7.85 ms
+[1762451514.918998] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=9 ttl=52 time=8.10 ms
+[1762451515.920698] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=10 ttl=52 time=8.24 ms
+[1762451516.922226] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=11 ttl=52 time=8.24 ms
+[1762451517.925326] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=12 ttl=52 time=9.76 ms
+[1762451518.933421] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=13 ttl=52 time=15.7 ms
+[1762451519.929181] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=14 ttl=52 time=9.38 ms
+[1762451520.929684] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=15 ttl=52 time=8.17 ms
+[1762451521.931247] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=16 ttl=52 time=8.20 ms
+[1762451522.932547] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=17 ttl=52 time=7.99 ms
+[1762451523.938161] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=18 ttl=52 time=12.3 ms
+[1762451524.935616] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=19 ttl=52 time=8.12 ms
+[1762451525.937094] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=20 ttl=52 time=8.17 ms
+[1762451526.945483] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=21 ttl=52 time=15.0 ms
+[1762451527.942289] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=22 ttl=52 time=10.4 ms
+[1762451528.944283] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=23 ttl=52 time=10.6 ms
+[1762451529.959548] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=24 ttl=52 time=23.8 ms
+[1762451530.945016] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=25 ttl=52 time=8.15 ms
+[1762451531.946391] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=26 ttl=52 time=8.09 ms
+[1762451532.957398] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=27 ttl=52 time=17.6 ms
+[1762451533.970272] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=28 ttl=52 time=28.5 ms
+[1762451534.968282] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=29 ttl=52 time=24.5 ms
+[1762451535.953634] 64 bytes from 172.67.159.19 (172.67.159.19): icmp_seq=30 ttl=52 time=8.04 ms
+
+--- watchanimeworld.in ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 7.849/12.199/28.508/5.843 ms

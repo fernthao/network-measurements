@@ -1,0 +1,1 @@
+ping: vavadavv3.com: Temporary failure in name resolution

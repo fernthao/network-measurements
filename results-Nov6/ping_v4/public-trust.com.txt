@@ -1,0 +1,1 @@
+ping: public-trust.com: No address associated with hostname

@@ -1,0 +1,35 @@
+PING nreer.com (172.67.137.14) 56(84) bytes of data.
+[1762461565.623602] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=1 ttl=52 time=9.03 ms
+[1762461566.609798] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=2 ttl=52 time=8.83 ms
+[1762461567.658430] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=3 ttl=52 time=56.3 ms
+[1762461568.613067] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=4 ttl=52 time=9.00 ms
+[1762461569.627654] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=5 ttl=52 time=22.2 ms
+[1762461570.616663] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=6 ttl=52 time=9.60 ms
+[1762461571.640503] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=7 ttl=52 time=31.6 ms
+[1762461572.620513] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=8 ttl=52 time=9.60 ms
+[1762461573.630553] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=9 ttl=52 time=17.7 ms
+[1762461574.623467] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=10 ttl=52 time=8.59 ms
+[1762461575.625613] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=11 ttl=52 time=8.76 ms
+[1762461576.639623] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=12 ttl=52 time=21.8 ms
+[1762461577.666615] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=13 ttl=52 time=46.7 ms
+[1762461578.632592] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=14 ttl=52 time=10.7 ms
+[1762461579.632997] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=15 ttl=52 time=9.09 ms
+[1762461580.645578] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=16 ttl=52 time=20.2 ms
+[1762461581.635843] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=17 ttl=52 time=8.91 ms
+[1762461582.637001] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=18 ttl=52 time=8.75 ms
+[1762461583.639172] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=19 ttl=52 time=8.80 ms
+[1762461584.640163] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=20 ttl=52 time=8.78 ms
+[1762461585.711592] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=21 ttl=52 time=78.0 ms
+[1762461586.643583] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=22 ttl=52 time=8.65 ms
+[1762461587.647619] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=23 ttl=52 time=10.7 ms
+[1762461588.795681] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=24 ttl=52 time=157 ms
+[1762461589.658588] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=25 ttl=52 time=17.7 ms
+[1762461590.653489] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=26 ttl=52 time=10.5 ms
+[1762461591.653821] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=27 ttl=52 time=8.87 ms
+[1762461592.656944] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=28 ttl=52 time=10.7 ms
+[1762461593.657350] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=29 ttl=52 time=8.95 ms
+[1762461594.658524] 64 bytes from 172.67.137.14 (172.67.137.14): icmp_seq=30 ttl=52 time=8.93 ms
+
+--- nreer.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 8.591/21.812/156.605/29.674 ms

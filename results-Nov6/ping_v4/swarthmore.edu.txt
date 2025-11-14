@@ -1,0 +1,35 @@
+PING swarthmore.edu (130.58.11.29) 56(84) bytes of data.
+[1762457593.746964] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=1 ttl=244 time=13.1 ms
+[1762457594.706335] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=2 ttl=244 time=13.0 ms
+[1762457595.707757] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=3 ttl=244 time=13.1 ms
+[1762457596.709142] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=4 ttl=244 time=12.9 ms
+[1762457597.710662] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=5 ttl=244 time=13.2 ms
+[1762457598.711872] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=6 ttl=244 time=12.9 ms
+[1762457599.713422] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=7 ttl=244 time=13.3 ms
+[1762457600.714794] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=8 ttl=244 time=13.1 ms
+[1762457601.716115] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=9 ttl=244 time=13.0 ms
+[1762457602.717282] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=10 ttl=244 time=12.9 ms
+[1762457603.718530] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=11 ttl=244 time=13.0 ms
+[1762457604.720067] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=12 ttl=244 time=13.1 ms
+[1762457605.721203] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=13 ttl=244 time=12.8 ms
+[1762457606.722605] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=14 ttl=244 time=13.0 ms
+[1762457607.723827] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=15 ttl=244 time=12.9 ms
+[1762457608.725107] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=16 ttl=244 time=13.1 ms
+[1762457609.726149] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=17 ttl=244 time=12.8 ms
+[1762457610.727352] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=18 ttl=244 time=12.9 ms
+[1762457611.728470] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=19 ttl=244 time=12.8 ms
+[1762457612.729652] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=20 ttl=244 time=12.8 ms
+[1762457613.730851] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=21 ttl=244 time=12.8 ms
+[1762457614.732137] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=22 ttl=244 time=12.9 ms
+[1762457615.733526] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=23 ttl=244 time=13.0 ms
+[1762457616.734670] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=24 ttl=244 time=12.8 ms
+[1762457617.735848] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=25 ttl=244 time=12.9 ms
+[1762457618.737149] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=26 ttl=244 time=13.0 ms
+[1762457619.738364] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=27 ttl=244 time=12.9 ms
+[1762457620.739824] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=28 ttl=244 time=13.1 ms
+[1762457621.740993] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=29 ttl=244 time=12.8 ms
+[1762457622.742183] 64 bytes from redirects.swarthmore.edu (130.58.11.29): icmp_seq=30 ttl=244 time=12.8 ms
+
+--- swarthmore.edu ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29037ms
+rtt min/avg/max/mdev = 12.756/12.953/13.254/0.118 ms

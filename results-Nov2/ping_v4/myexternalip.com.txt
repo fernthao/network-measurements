@@ -1,0 +1,35 @@
+PING myexternalip.com (34.160.111.145) 56(84) bytes of data.
+[1762052077.315656] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=1 ttl=114 time=22.4 ms
+[1762052078.206021] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=2 ttl=114 time=16.0 ms
+[1762052079.205592] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=3 ttl=114 time=14.2 ms
+[1762052080.207249] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=4 ttl=114 time=14.2 ms
+[1762052081.209093] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=5 ttl=114 time=14.3 ms
+[1762052082.210313] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=6 ttl=114 time=14.0 ms
+[1762052083.211851] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=7 ttl=114 time=14.3 ms
+[1762052084.213436] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=8 ttl=114 time=14.2 ms
+[1762052085.215119] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=9 ttl=114 time=14.2 ms
+[1762052086.216704] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=10 ttl=114 time=14.2 ms
+[1762052087.218529] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=11 ttl=114 time=14.3 ms
+[1762052088.226235] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=12 ttl=114 time=20.3 ms
+[1762052089.229037] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=13 ttl=114 time=21.6 ms
+[1762052090.223503] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=14 ttl=114 time=14.2 ms
+[1762052091.225169] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=15 ttl=114 time=14.3 ms
+[1762052092.226766] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=16 ttl=114 time=14.3 ms
+[1762052093.228509] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=17 ttl=114 time=14.4 ms
+[1762052094.229942] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=18 ttl=114 time=14.2 ms
+[1762052095.231628] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=19 ttl=114 time=14.2 ms
+[1762052096.239963] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=20 ttl=114 time=21.1 ms
+[1762052097.234326] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=21 ttl=114 time=14.1 ms
+[1762052098.245086] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=22 ttl=114 time=23.4 ms
+[1762052099.237601] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=23 ttl=114 time=14.3 ms
+[1762052100.239106] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=24 ttl=114 time=14.2 ms
+[1762052101.240584] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=25 ttl=114 time=14.3 ms
+[1762052102.242219] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=26 ttl=114 time=14.3 ms
+[1762052103.247158] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=27 ttl=114 time=17.6 ms
+[1762052104.245861] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=28 ttl=114 time=14.3 ms
+[1762052105.247253] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=29 ttl=114 time=14.2 ms
+[1762052106.248729] 64 bytes from 145.111.160.34.bc.googleusercontent.com (34.160.111.145): icmp_seq=30 ttl=114 time=14.1 ms
+
+--- myexternalip.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 14.004/15.658/23.442/2.852 ms

@@ -1,0 +1,35 @@
+PING kcra.com (151.101.65.55) 56(84) bytes of data.
+[1762461106.523681] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=1 ttl=53 time=19.4 ms
+[1762461107.499314] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=2 ttl=53 time=8.17 ms
+[1762461108.511762] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=3 ttl=53 time=18.9 ms
+[1762461109.502174] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=4 ttl=53 time=8.07 ms
+[1762461110.508821] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=5 ttl=53 time=13.2 ms
+[1762461111.504995] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=6 ttl=53 time=7.89 ms
+[1762461112.538827] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=7 ttl=53 time=40.4 ms
+[1762461113.511065] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=8 ttl=53 time=10.8 ms
+[1762461114.509694] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=9 ttl=53 time=8.21 ms
+[1762461115.515775] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=10 ttl=53 time=12.6 ms
+[1762461116.513437] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=11 ttl=53 time=8.17 ms
+[1762461117.532607] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=12 ttl=53 time=25.8 ms
+[1762461118.578755] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=13 ttl=53 time=70.7 ms
+[1762461119.517223] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=14 ttl=53 time=8.07 ms
+[1762461120.526667] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=15 ttl=53 time=16.1 ms
+[1762461121.529624] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=16 ttl=53 time=17.5 ms
+[1762461122.522111] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=17 ttl=53 time=8.13 ms
+[1762461123.529780] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=18 ttl=53 time=14.3 ms
+[1762461124.525380] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=19 ttl=53 time=8.21 ms
+[1762461125.528657] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=20 ttl=53 time=9.69 ms
+[1762461126.528759] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=21 ttl=53 time=8.53 ms
+[1762461127.535669] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=22 ttl=53 time=13.6 ms
+[1762461128.532344] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=23 ttl=53 time=8.18 ms
+[1762461129.538869] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=24 ttl=53 time=13.1 ms
+[1762461130.540077] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=25 ttl=53 time=8.07 ms
+[1762461131.571797] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=26 ttl=53 time=38.3 ms
+[1762461132.543423] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=27 ttl=53 time=8.20 ms
+[1762461133.588822] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=28 ttl=53 time=52.0 ms
+[1762461134.546365] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=29 ttl=53 time=8.16 ms
+[1762461135.553951] 64 bytes from 151.101.65.55 (151.101.65.55): icmp_seq=30 ttl=53 time=14.2 ms
+
+--- kcra.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 7.890/16.884/70.684/14.582 ms

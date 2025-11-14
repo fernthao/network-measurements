@@ -1,0 +1,9 @@
+{"server":["nginx/1.26.3"],
+"date":["Thu, 06 Nov 2025 20:20:10 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"x-proxy-cache":["HIT"],
+"x-cache-key":["httpGETwww.pronews.gr/"],
+"strict-transport-security":["max-age=15768000; includeSubdomains; preload"],
+"x-content-type-options":["nosniff"],
+"alt-svc":["h3=\":443\"; ma=3600"]
+}

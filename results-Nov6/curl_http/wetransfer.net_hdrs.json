@@ -1,0 +1,10 @@
+{"server":["CloudFront"],
+"date":["Thu, 06 Nov 2025 17:59:29 GMT"],
+"content-type":["text/html"],
+"content-length":["915"],
+"connection":["keep-alive"],
+"x-cache":["Error from cloudfront"],
+"via":["1.1 9bbb207d06004a8ab2afec5e595e7b86.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P3"],
+"x-amz-cf-id":["aguvSKWF1vLvqCKHWB2S-htlkHzHFLI9uwdLB0sKOB3IHc0XdMf_Vg=="]
+}

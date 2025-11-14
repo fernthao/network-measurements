@@ -1,0 +1,35 @@
+PING eghtesadonline.com (194.41.49.114) 56(84) bytes of data.
+[1762450683.558717] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=1 ttl=42 time=181 ms
+[1762450683.957482] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=2 ttl=42 time=180 ms
+[1762450684.962278] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=3 ttl=42 time=184 ms
+[1762450685.980066] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=4 ttl=42 time=200 ms
+[1762450686.971126] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=5 ttl=42 time=189 ms
+[1762450687.968090] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=6 ttl=42 time=184 ms
+[1762450688.977104] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=7 ttl=42 time=192 ms
+[1762450689.969256] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=8 ttl=42 time=183 ms
+[1762450691.004259] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=9 ttl=42 time=217 ms
+[1762450691.967806] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=10 ttl=42 time=180 ms
+[1762450692.996291] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=11 ttl=42 time=207 ms
+[1762450693.970873] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=12 ttl=42 time=180 ms
+[1762450694.979129] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=13 ttl=42 time=187 ms
+[1762450696.009092] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=14 ttl=42 time=216 ms
+[1762450696.974588] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=15 ttl=42 time=180 ms
+[1762450697.976338] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=16 ttl=42 time=181 ms
+[1762450698.977791] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=17 ttl=42 time=180 ms
+[1762450699.979556] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=18 ttl=42 time=180 ms
+[1762450700.983278] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=19 ttl=42 time=182 ms
+[1762450702.000320] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=20 ttl=42 time=198 ms
+[1762450702.983039] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=21 ttl=42 time=180 ms
+[1762450704.000133] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=22 ttl=42 time=196 ms
+[1762450704.984662] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=23 ttl=42 time=180 ms
+[1762450706.009139] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=24 ttl=42 time=203 ms
+[1762450706.992303] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=25 ttl=42 time=186 ms
+[1762450707.989069] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=26 ttl=42 time=182 ms
+[1762450709.041126] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=27 ttl=42 time=232 ms
+[1762450710.008029] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=28 ttl=42 time=199 ms
+[1762450710.989548] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=29 ttl=42 time=180 ms
+[1762450711.999037] 64 bytes from mail.eghtesadonline.com (194.41.49.114): icmp_seq=30 ttl=42 time=188 ms
+
+--- eghtesadonline.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29034ms
+rtt min/avg/max/mdev = 180.182/190.260/231.798/13.111 ms

@@ -1,0 +1,1 @@
+traceroute6: kama.gs: No address associated with hostname

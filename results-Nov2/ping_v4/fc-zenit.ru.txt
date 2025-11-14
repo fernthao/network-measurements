@@ -1,0 +1,35 @@
+PING fc-zenit.ru (185.65.149.32) 56(84) bytes of data.
+[1762055286.763898] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=1 ttl=50 time=19.3 ms
+[1762055287.480002] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=2 ttl=50 time=15.8 ms
+[1762055288.481345] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=3 ttl=50 time=16.0 ms
+[1762055289.483055] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=4 ttl=50 time=16.3 ms
+[1762055290.485025] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=5 ttl=50 time=16.5 ms
+[1762055291.486472] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=6 ttl=50 time=16.1 ms
+[1762055292.487827] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=7 ttl=50 time=15.9 ms
+[1762055293.489223] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=8 ttl=50 time=16.0 ms
+[1762055294.490826] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=9 ttl=50 time=16.2 ms
+[1762055295.491992] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=10 ttl=50 time=15.8 ms
+[1762055296.517844] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=11 ttl=50 time=40.5 ms
+[1762055297.496342] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=12 ttl=50 time=17.1 ms
+[1762055298.496674] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=13 ttl=50 time=16.0 ms
+[1762055299.497952] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=14 ttl=50 time=15.9 ms
+[1762055300.499429] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=15 ttl=50 time=16.0 ms
+[1762055301.500402] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=16 ttl=50 time=15.7 ms
+[1762055302.502411] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=17 ttl=50 time=15.8 ms
+[1762055303.504874] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=18 ttl=50 time=16.1 ms
+[1762055304.509926] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=19 ttl=50 time=19.7 ms
+[1762055305.508055] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=20 ttl=50 time=15.8 ms
+[1762055306.509422] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=21 ttl=50 time=16.0 ms
+[1762055307.510630] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=22 ttl=50 time=15.9 ms
+[1762055308.511779] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=23 ttl=50 time=15.9 ms
+[1762055309.514125] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=24 ttl=50 time=15.9 ms
+[1762055310.515376] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=25 ttl=50 time=15.9 ms
+[1762055311.516771] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=26 ttl=50 time=16.1 ms
+[1762055312.525928] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=27 ttl=50 time=23.7 ms
+[1762055313.519328] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=28 ttl=50 time=16.0 ms
+[1762055314.520574] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=29 ttl=50 time=15.8 ms
+[1762055315.535878] 64 bytes from 185.65.149.32 (185.65.149.32): icmp_seq=30 ttl=50 time=30.0 ms
+
+--- fc-zenit.ru ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 15.711/17.777/40.505/5.119 ms

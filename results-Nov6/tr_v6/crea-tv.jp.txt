@@ -1,0 +1,1 @@
+traceroute6: crea-tv.jp: No address associated with hostname

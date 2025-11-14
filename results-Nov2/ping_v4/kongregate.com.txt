@@ -1,0 +1,35 @@
+PING kongregate.com (3.170.131.49) 56(84) bytes of data.
+[1762052631.232299] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=1 ttl=244 time=6.32 ms
+[1762052632.218478] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=2 ttl=244 time=5.88 ms
+[1762052633.234954] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=3 ttl=244 time=21.1 ms
+[1762052634.221462] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=4 ttl=244 time=6.11 ms
+[1762052635.222928] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=5 ttl=244 time=6.06 ms
+[1762052636.224183] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=6 ttl=244 time=5.97 ms
+[1762052637.226000] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=7 ttl=244 time=6.40 ms
+[1762052638.227252] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=8 ttl=244 time=5.94 ms
+[1762052639.228662] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=9 ttl=244 time=6.12 ms
+[1762052640.230041] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=10 ttl=244 time=6.01 ms
+[1762052641.231328] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=11 ttl=244 time=5.94 ms
+[1762052642.232705] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=12 ttl=244 time=5.99 ms
+[1762052643.234210] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=13 ttl=244 time=6.02 ms
+[1762052644.235678] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=14 ttl=244 time=6.06 ms
+[1762052645.237059] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=15 ttl=244 time=5.95 ms
+[1762052646.238414] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=16 ttl=244 time=6.03 ms
+[1762052647.240021] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=17 ttl=244 time=6.11 ms
+[1762052648.241527] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=18 ttl=244 time=6.09 ms
+[1762052649.242731] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=19 ttl=244 time=5.79 ms
+[1762052650.243964] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=20 ttl=244 time=5.91 ms
+[1762052651.245293] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=21 ttl=244 time=5.95 ms
+[1762052652.246425] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=22 ttl=244 time=5.70 ms
+[1762052653.248844] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=23 ttl=244 time=5.98 ms
+[1762052654.250087] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=24 ttl=244 time=5.95 ms
+[1762052655.251301] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=25 ttl=244 time=5.93 ms
+[1762052656.252916] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=26 ttl=244 time=6.25 ms
+[1762052657.254369] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=27 ttl=244 time=6.03 ms
+[1762052658.255790] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=28 ttl=244 time=6.06 ms
+[1762052659.257179] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=29 ttl=244 time=5.97 ms
+[1762052660.258522] 64 bytes from server-3-170-131-49.cmh68.r.cloudfront.net (3.170.131.49): icmp_seq=30 ttl=244 time=5.96 ms
+
+--- kongregate.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 5.701/6.520/21.122/2.714 ms

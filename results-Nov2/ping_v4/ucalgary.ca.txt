@@ -1,0 +1,35 @@
+PING ucalgary.ca (136.159.96.125) 56(84) bytes of data.
+[1762048058.898520] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=1 ttl=231 time=74.2 ms
+[1762048059.866870] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=2 ttl=231 time=74.0 ms
+[1762048060.867692] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=3 ttl=231 time=73.6 ms
+[1762048061.869934] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=4 ttl=231 time=73.9 ms
+[1762048062.871263] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=5 ttl=231 time=73.9 ms
+[1762048063.872601] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=6 ttl=231 time=74.1 ms
+[1762048064.873819] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=7 ttl=231 time=73.8 ms
+[1762048065.875170] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=8 ttl=231 time=74.0 ms
+[1762048066.876565] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=9 ttl=231 time=73.9 ms
+[1762048067.877651] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=10 ttl=231 time=73.7 ms
+[1762048068.878781] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=11 ttl=231 time=73.8 ms
+[1762048069.880161] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=12 ttl=231 time=74.0 ms
+[1762048070.881894] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=13 ttl=231 time=74.3 ms
+[1762048071.883299] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=14 ttl=231 time=74.0 ms
+[1762048072.897683] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=15 ttl=231 time=87.0 ms
+[1762048073.885766] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=16 ttl=231 time=73.8 ms
+[1762048074.886887] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=17 ttl=231 time=73.8 ms
+[1762048075.888210] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=18 ttl=231 time=73.9 ms
+[1762048076.889210] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=19 ttl=231 time=73.8 ms
+[1762048077.891261] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=20 ttl=231 time=73.7 ms
+[1762048078.893331] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=21 ttl=231 time=73.8 ms
+[1762048079.895130] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=22 ttl=231 time=73.5 ms
+[1762048080.897193] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=23 ttl=231 time=73.8 ms
+[1762048081.898437] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=24 ttl=231 time=73.8 ms
+[1762048082.899626] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=25 ttl=231 time=73.8 ms
+[1762048083.900649] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=26 ttl=231 time=73.7 ms
+[1762048084.902857] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=27 ttl=231 time=73.9 ms
+[1762048085.903783] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=28 ttl=231 time=73.6 ms
+[1762048086.906111] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=29 ttl=231 time=73.9 ms
+[1762048087.907062] 64 bytes from sapl.ucalgary.ca (136.159.96.125): icmp_seq=30 ttl=231 time=73.6 ms
+
+--- ucalgary.ca ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 73.476/74.288/87.030/2.372 ms

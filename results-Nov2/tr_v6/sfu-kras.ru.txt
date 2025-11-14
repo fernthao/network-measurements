@@ -1,0 +1,1 @@
+traceroute6: sfu-kras.ru: No address associated with hostname

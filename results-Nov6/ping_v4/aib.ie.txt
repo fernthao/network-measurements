@@ -1,0 +1,5 @@
+PING aib.ie (194.69.198.194) 56(84) bytes of data.
+
+--- aib.ie ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29700ms
+

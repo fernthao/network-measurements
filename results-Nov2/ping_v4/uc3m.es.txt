@@ -1,0 +1,5 @@
+PING uc3m.es (176.58.10.138) 56(84) bytes of data.
+
+--- uc3m.es ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29693ms
+

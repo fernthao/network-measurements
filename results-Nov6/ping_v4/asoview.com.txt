@@ -1,0 +1,35 @@
+PING asoview.com (108.156.184.108) 56(84) bytes of data.
+[1762464018.828961] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=1 ttl=243 time=6.83 ms
+[1762464019.872581] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=2 ttl=243 time=51.0 ms
+[1762464020.832522] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=3 ttl=243 time=9.52 ms
+[1762464021.831491] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=4 ttl=243 time=6.74 ms
+[1762464022.832853] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=5 ttl=243 time=5.90 ms
+[1762464023.860544] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=6 ttl=243 time=32.3 ms
+[1762464024.835727] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=7 ttl=243 time=5.82 ms
+[1762464025.921808] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=8 ttl=243 time=90.6 ms
+[1762464026.844650] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=9 ttl=243 time=11.5 ms
+[1762464027.867530] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=10 ttl=243 time=32.6 ms
+[1762464028.862636] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=11 ttl=243 time=25.8 ms
+[1762464029.892463] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=12 ttl=243 time=53.6 ms
+[1762464030.846611] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=13 ttl=243 time=5.92 ms
+[1762464031.853640] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=14 ttl=243 time=11.7 ms
+[1762464032.884443] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=15 ttl=243 time=40.6 ms
+[1762464033.883479] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=16 ttl=243 time=37.8 ms
+[1762464034.890546] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=17 ttl=243 time=42.8 ms
+[1762464035.860399] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=18 ttl=243 time=10.6 ms
+[1762464036.857671] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=19 ttl=243 time=6.00 ms
+[1762464037.859570] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=20 ttl=243 time=6.56 ms
+[1762464038.861123] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=21 ttl=243 time=6.25 ms
+[1762464039.877763] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=22 ttl=243 time=21.2 ms
+[1762464040.890736] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=23 ttl=243 time=32.6 ms
+[1762464041.940607] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=24 ttl=243 time=80.4 ms
+[1762464042.981720] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=25 ttl=243 time=120 ms
+[1762464043.886846] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=26 ttl=243 time=23.8 ms
+[1762464044.873841] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=27 ttl=243 time=9.91 ms
+[1762464045.870105] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=28 ttl=243 time=5.84 ms
+[1762464046.900808] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=29 ttl=243 time=35.2 ms
+[1762464047.880706] 64 bytes from server-108-156-184-108.cmh68.r.cloudfront.net (108.156.184.108): icmp_seq=30 ttl=243 time=13.5 ms
+
+--- asoview.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 5.816/28.091/119.777/27.644 ms

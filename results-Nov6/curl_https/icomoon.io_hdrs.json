@@ -1,0 +1,15 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 20:57:00 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"content-length":["33482"],
+"vary":["Accept-Encoding"],
+"cache-control":["max-age=0, private, must-revalidate"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"x-content-type-options":["nosniff","nosniff"],
+"x-download-options":["noopen"],
+"x-frame-options":["SAMEORIGIN","SAMEORIGIN"],
+"x-permitted-cross-domain-policies":["none"],
+"x-request-id":["GHWGam5XxKhtU24AMD6h"],
+"strict-transport-security":["max-age=15552000"],
+"content-security-policy":["object-src 'none'; base-uri 'none'; frame-ancestors 'self';"]
+}

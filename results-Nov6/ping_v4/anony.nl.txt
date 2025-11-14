@@ -1,0 +1,35 @@
+PING anony.nl (62.84.242.27) 56(84) bytes of data.
+[1762455690.137993] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=1 ttl=48 time=98.5 ms
+[1762455690.953207] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=2 ttl=48 time=109 ms
+[1762455691.936873] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=3 ttl=48 time=91.4 ms
+[1762455693.012100] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=4 ttl=48 time=165 ms
+[1762455693.948013] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=5 ttl=48 time=101 ms
+[1762455694.943116] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=6 ttl=48 time=93.7 ms
+[1762455695.946997] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=7 ttl=48 time=96.5 ms
+[1762455696.961836] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=8 ttl=48 time=110 ms
+[1762455697.944799] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=9 ttl=48 time=90.8 ms
+[1762455699.018668] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=10 ttl=48 time=162 ms
+[1762455699.949006] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=11 ttl=48 time=92.1 ms
+[1762455700.961265] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=12 ttl=48 time=103 ms
+[1762455701.975802] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=13 ttl=48 time=116 ms
+[1762455702.991285] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=14 ttl=48 time=130 ms
+[1762455703.956035] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=15 ttl=48 time=93.5 ms
+[1762455704.954909] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=16 ttl=48 time=90.6 ms
+[1762455705.991096] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=17 ttl=48 time=125 ms
+[1762455707.020034] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=18 ttl=48 time=153 ms
+[1762455708.021366] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=19 ttl=48 time=153 ms
+[1762455708.989896] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=20 ttl=48 time=121 ms
+[1762455709.999062] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=21 ttl=48 time=129 ms
+[1762455710.978982] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=22 ttl=48 time=108 ms
+[1762455711.974994] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=23 ttl=48 time=102 ms
+[1762455712.965494] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=24 ttl=48 time=90.7 ms
+[1762455713.971002] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=25 ttl=48 time=94.3 ms
+[1762455714.976131] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=26 ttl=48 time=97.8 ms
+[1762455715.970161] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=27 ttl=48 time=90.7 ms
+[1762455717.019997] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=28 ttl=48 time=139 ms
+[1762455717.988871] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=29 ttl=48 time=108 ms
+[1762455718.981022] 64 bytes from mta.flexwebhosting.nl (62.84.242.27): icmp_seq=30 ttl=48 time=97.8 ms
+
+--- anony.nl ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 90.593/111.718/164.867/22.452 ms

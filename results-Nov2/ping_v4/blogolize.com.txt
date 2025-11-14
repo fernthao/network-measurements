@@ -1,0 +1,35 @@
+PING blogolize.com (172.67.169.5) 56(84) bytes of data.
+[1762060022.400071] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=1 ttl=52 time=8.33 ms
+[1762060023.373752] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=2 ttl=52 time=8.30 ms
+[1762060024.375476] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=3 ttl=52 time=8.38 ms
+[1762060025.376443] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=4 ttl=52 time=8.28 ms
+[1762060026.377898] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=5 ttl=52 time=8.03 ms
+[1762060027.379506] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=6 ttl=52 time=8.23 ms
+[1762060028.380916] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=7 ttl=52 time=8.08 ms
+[1762060029.382836] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=8 ttl=52 time=8.43 ms
+[1762060030.384413] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=9 ttl=52 time=8.23 ms
+[1762060031.385845] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=10 ttl=52 time=8.19 ms
+[1762060032.387330] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=11 ttl=52 time=8.19 ms
+[1762060033.388913] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=12 ttl=52 time=8.16 ms
+[1762060034.390521] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=13 ttl=52 time=8.22 ms
+[1762060035.391899] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=14 ttl=52 time=8.19 ms
+[1762060036.393593] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=15 ttl=52 time=8.34 ms
+[1762060037.394895] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=16 ttl=52 time=8.02 ms
+[1762060038.396327] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=17 ttl=52 time=8.09 ms
+[1762060039.398113] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=18 ttl=52 time=8.30 ms
+[1762060040.399786] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=19 ttl=52 time=8.32 ms
+[1762060041.400375] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=20 ttl=52 time=8.22 ms
+[1762060042.401946] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=21 ttl=52 time=8.15 ms
+[1762060043.403483] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=22 ttl=52 time=8.21 ms
+[1762060044.405881] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=23 ttl=52 time=8.96 ms
+[1762060045.406190] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=24 ttl=52 time=8.03 ms
+[1762060046.407619] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=25 ttl=52 time=8.29 ms
+[1762060047.409141] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=26 ttl=52 time=8.14 ms
+[1762060048.410682] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=27 ttl=52 time=8.22 ms
+[1762060049.412569] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=28 ttl=52 time=8.39 ms
+[1762060050.413913] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=29 ttl=52 time=8.11 ms
+[1762060051.415293] 64 bytes from 172.67.169.5 (172.67.169.5): icmp_seq=30 ttl=52 time=8.14 ms
+
+--- blogolize.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 8.015/8.238/8.955/0.170 ms

@@ -1,0 +1,35 @@
+PING polldaddy.com (192.0.123.249) 56(84) bytes of data.
+[1762058313.440139] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=1 ttl=45 time=64.6 ms
+[1762058314.419950] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=2 ttl=45 time=61.4 ms
+[1762058315.421829] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=3 ttl=45 time=61.4 ms
+[1762058316.423381] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=4 ttl=45 time=61.2 ms
+[1762058317.424934] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=5 ttl=45 time=61.3 ms
+[1762058318.426687] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=6 ttl=45 time=61.3 ms
+[1762058319.433826] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=7 ttl=45 time=66.6 ms
+[1762058320.430674] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=8 ttl=45 time=61.4 ms
+[1762058321.463723] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=9 ttl=45 time=92.7 ms
+[1762058322.433480] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=10 ttl=45 time=61.3 ms
+[1762058323.445699] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=11 ttl=45 time=71.9 ms
+[1762058324.436200] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=12 ttl=45 time=61.3 ms
+[1762058325.437897] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=13 ttl=45 time=61.4 ms
+[1762058326.439671] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=14 ttl=45 time=61.4 ms
+[1762058327.441348] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=15 ttl=45 time=61.3 ms
+[1762058328.443135] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=16 ttl=45 time=61.4 ms
+[1762058329.445806] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=17 ttl=45 time=62.3 ms
+[1762058330.446773] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=18 ttl=45 time=61.5 ms
+[1762058331.448490] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=19 ttl=45 time=61.3 ms
+[1762058332.449962] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=20 ttl=45 time=61.2 ms
+[1762058333.451641] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=21 ttl=45 time=61.4 ms
+[1762058334.453656] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=22 ttl=45 time=61.7 ms
+[1762058335.465862] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=23 ttl=45 time=71.8 ms
+[1762058336.456537] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=24 ttl=45 time=61.4 ms
+[1762058337.458101] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=25 ttl=45 time=61.3 ms
+[1762058338.459779] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=26 ttl=45 time=61.4 ms
+[1762058339.461652] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=27 ttl=45 time=61.4 ms
+[1762058340.463255] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=28 ttl=45 time=61.3 ms
+[1762058341.465123] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=29 ttl=45 time=61.5 ms
+[1762058342.466906] 64 bytes from polldaddy.com (192.0.123.249): icmp_seq=30 ttl=45 time=61.3 ms
+
+--- polldaddy.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 61.224/63.433/92.695/6.091 ms

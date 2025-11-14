@@ -1,0 +1,1 @@
+traceroute6: cmappgogo.com: No address associated with hostname

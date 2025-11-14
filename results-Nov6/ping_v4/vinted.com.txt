@@ -1,0 +1,35 @@
+PING vinted.com (104.16.207.80) 56(84) bytes of data.
+[1762452248.230579] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=1 ttl=52 time=26.9 ms
+[1762452249.221524] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=2 ttl=52 time=31.5 ms
+[1762452250.209212] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=3 ttl=52 time=17.4 ms
+[1762452251.214289] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=4 ttl=52 time=20.7 ms
+[1762452252.244422] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=5 ttl=52 time=48.9 ms
+[1762452253.208443] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=6 ttl=52 time=11.8 ms
+[1762452254.249423] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=7 ttl=52 time=50.7 ms
+[1762452255.208864] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=8 ttl=52 time=8.65 ms
+[1762452256.210989] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=9 ttl=52 time=8.74 ms
+[1762452257.232406] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=10 ttl=52 time=28.0 ms
+[1762452258.214435] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=11 ttl=52 time=8.73 ms
+[1762452259.216699] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=12 ttl=52 time=8.82 ms
+[1762452260.235357] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=13 ttl=52 time=26.2 ms
+[1762452261.238463] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=14 ttl=52 time=27.6 ms
+[1762452262.221665] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=15 ttl=52 time=8.71 ms
+[1762452263.246500] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=16 ttl=52 time=32.5 ms
+[1762452264.247429] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=17 ttl=52 time=31.5 ms
+[1762452265.237545] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=18 ttl=52 time=19.7 ms
+[1762452266.266489] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=19 ttl=52 time=46.5 ms
+[1762452267.245401] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=20 ttl=52 time=23.5 ms
+[1762452268.313456] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=21 ttl=52 time=89.7 ms
+[1762452269.239484] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=22 ttl=52 time=13.7 ms
+[1762452270.236781] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=23 ttl=52 time=8.83 ms
+[1762452271.238047] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=24 ttl=52 time=8.87 ms
+[1762452272.240501] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=25 ttl=52 time=10.1 ms
+[1762452273.254454] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=26 ttl=52 time=22.5 ms
+[1762452274.243514] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=27 ttl=52 time=9.60 ms
+[1762452275.263496] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=28 ttl=52 time=27.6 ms
+[1762452276.247318] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=29 ttl=52 time=9.45 ms
+[1762452277.269472] 64 bytes from 104.16.207.80 (104.16.207.80): icmp_seq=30 ttl=52 time=29.7 ms
+
+--- vinted.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 8.645/23.907/89.673/17.311 ms

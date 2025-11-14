@@ -1,0 +1,16 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 19:30:42 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"vary":["Accept-Encoding","Accept-Encoding"],
+"x-app-language":["en"],
+"x-app-server":["ah0838"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1;"],
+"x-content-type-options":["nosniff"],
+"content-security-policy":["frame-ancestors 'self'"],
+"permissions-policy":["geolocation=(), microphone=(), camera=()"],
+"referrer-policy":["no-referrer-when-downgrade"],
+"set-cookie":["mobileVersionWeb=classic; path=/; domain=.boyfriend.tv; secure; HttpOnly; SameSite=Lax","traffic_type=direct; expires=Thu, 06 Nov 2025 21:30:41 GMT; Max-Age=7199; path=/; domain=.boyfriend.tv; secure; HttpOnly; SameSite=Lax","videosLengthFilter=all; path=/; domain=.boyfriend.tv; secure; HttpOnly; SameSite=Lax","pvsps=1762457442.1; expires=Fri, 07 Nov 2025 19:30:42 GMT; Max-Age=86400; path=/; domain=.boyfriend.tv; secure; HttpOnly; SameSite=Lax","pvsbs=1; path=/; domain=.boyfriend.tv; secure; HttpOnly; SameSite=Lax"],
+"x-server-response-from":["ah0838"],
+"x-server-proxy-from":["ah0111"]
+}

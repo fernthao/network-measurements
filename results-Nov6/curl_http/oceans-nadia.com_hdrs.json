@@ -1,0 +1,15 @@
+{"content-type":["text/html; charset=utf-8"],
+"content-length":["249143"],
+"date":["Thu, 06 Nov 2025 06:43:59 GMT"],
+"set-cookie":["AWSALB=z1Lwm6WLF9LHvdHeKf2lK3cmKMhPUIgUw1Ih6J6QdML+ZrKFpUl2XJztwIFaWiM0TgVdbwH8tg7n853vK3uQiyMPDhiV5Y2WLP2TmzoGT8bmnE86gXo96McsRrCj; Expires=Thu, 13 Nov 2025 06:43:57 GMT; Path=/","AWSALBCORS=z1Lwm6WLF9LHvdHeKf2lK3cmKMhPUIgUw1Ih6J6QdML+ZrKFpUl2XJztwIFaWiM0TgVdbwH8tg7n853vK3uQiyMPDhiV5Y2WLP2TmzoGT8bmnE86gXo96McsRrCj; Expires=Thu, 13 Nov 2025 06:43:57 GMT; Path=/; SameSite=None; Secure"],
+"server":["Apache"],
+"cache-control":["public, s-maxage=60, max-age=0, stale-while-revalidate=604800"],
+"etag":["\"tm6q5p6kd44q1j\""],
+"vary":["Accept-Encoding"],
+"x-cache":["Hit from cloudfront"],
+"via":["1.1 9c55f18c68e82556d37b177f8dba94da.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P3"],
+"alt-svc":["h3=\":443\"; ma=86400"],
+"x-amz-cf-id":["MEP14Mjckj9ae0rdXW-kPerHtyxiVOpIKQvIxPNpPy9Otkot6E862Q=="],
+"age":["39848"]
+}

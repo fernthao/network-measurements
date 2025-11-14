@@ -1,0 +1,35 @@
+PING pmc.com (198.202.211.1) 56(84) bytes of data.
+[1762061730.044352] 64 bytes from 198.202.211.1: icmp_seq=1 ttl=52 time=8.91 ms
+[1762061730.746159] 64 bytes from 198.202.211.1: icmp_seq=2 ttl=52 time=8.76 ms
+[1762061731.752869] 64 bytes from 198.202.211.1: icmp_seq=3 ttl=52 time=13.4 ms
+[1762061732.750099] 64 bytes from 198.202.211.1: icmp_seq=4 ttl=52 time=8.82 ms
+[1762061733.751146] 64 bytes from 198.202.211.1: icmp_seq=5 ttl=52 time=8.80 ms
+[1762061734.796113] 64 bytes from 198.202.211.1: icmp_seq=6 ttl=52 time=51.5 ms
+[1762061735.755050] 64 bytes from 198.202.211.1: icmp_seq=7 ttl=52 time=8.71 ms
+[1762061736.757097] 64 bytes from 198.202.211.1: icmp_seq=8 ttl=52 time=8.75 ms
+[1762061737.759431] 64 bytes from 198.202.211.1: icmp_seq=9 ttl=52 time=8.92 ms
+[1762061738.760839] 64 bytes from 198.202.211.1: icmp_seq=10 ttl=52 time=9.01 ms
+[1762061739.761863] 64 bytes from 198.202.211.1: icmp_seq=11 ttl=52 time=8.78 ms
+[1762061740.764029] 64 bytes from 198.202.211.1: icmp_seq=12 ttl=52 time=8.83 ms
+[1762061741.765413] 64 bytes from 198.202.211.1: icmp_seq=13 ttl=52 time=8.95 ms
+[1762061742.766365] 64 bytes from 198.202.211.1: icmp_seq=14 ttl=52 time=8.64 ms
+[1762061743.768444] 64 bytes from 198.202.211.1: icmp_seq=15 ttl=52 time=8.68 ms
+[1762061744.770463] 64 bytes from 198.202.211.1: icmp_seq=16 ttl=52 time=8.86 ms
+[1762061745.772622] 64 bytes from 198.202.211.1: icmp_seq=17 ttl=52 time=8.99 ms
+[1762061746.775816] 64 bytes from 198.202.211.1: icmp_seq=18 ttl=52 time=10.9 ms
+[1762061747.774839] 64 bytes from 198.202.211.1: icmp_seq=19 ttl=52 time=8.67 ms
+[1762061748.779842] 64 bytes from 198.202.211.1: icmp_seq=20 ttl=52 time=11.6 ms
+[1762061749.779214] 64 bytes from 198.202.211.1: icmp_seq=21 ttl=52 time=8.96 ms
+[1762061750.780296] 64 bytes from 198.202.211.1: icmp_seq=22 ttl=52 time=8.77 ms
+[1762061751.781522] 64 bytes from 198.202.211.1: icmp_seq=23 ttl=52 time=8.84 ms
+[1762061752.782736] 64 bytes from 198.202.211.1: icmp_seq=24 ttl=52 time=8.91 ms
+[1762061753.783732] 64 bytes from 198.202.211.1: icmp_seq=25 ttl=52 time=8.83 ms
+[1762061754.805048] 64 bytes from 198.202.211.1: icmp_seq=26 ttl=52 time=28.8 ms
+[1762061755.786568] 64 bytes from 198.202.211.1: icmp_seq=27 ttl=52 time=9.09 ms
+[1762061756.787733] 64 bytes from 198.202.211.1: icmp_seq=28 ttl=52 time=8.82 ms
+[1762061757.788875] 64 bytes from 198.202.211.1: icmp_seq=29 ttl=52 time=8.75 ms
+[1762061758.798979] 64 bytes from 198.202.211.1: icmp_seq=30 ttl=52 time=16.7 ms
+
+--- pmc.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.635/11.500/51.536/8.375 ms

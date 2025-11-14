@@ -1,0 +1,35 @@
+PING trendmicro.eu (150.70.232.194) 56(84) bytes of data.
+[1762469119.050789] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=1 ttl=44 time=149 ms
+[1762469119.987584] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=2 ttl=44 time=126 ms
+[1762469120.977337] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=3 ttl=44 time=114 ms
+[1762469121.986397] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=4 ttl=44 time=121 ms
+[1762469122.980409] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=5 ttl=44 time=114 ms
+[1762469123.991444] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=6 ttl=44 time=124 ms
+[1762469124.982275] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=7 ttl=44 time=114 ms
+[1762469125.992569] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=8 ttl=44 time=122 ms
+[1762469126.985325] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=9 ttl=44 time=114 ms
+[1762469127.987261] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=10 ttl=44 time=114 ms
+[1762469129.024394] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=11 ttl=44 time=149 ms
+[1762469129.995511] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=12 ttl=44 time=120 ms
+[1762469130.990561] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=13 ttl=44 time=114 ms
+[1762469131.991579] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=14 ttl=44 time=114 ms
+[1762469132.993577] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=15 ttl=44 time=114 ms
+[1762469133.994755] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=16 ttl=44 time=114 ms
+[1762469134.996455] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=17 ttl=44 time=113 ms
+[1762469135.998074] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=18 ttl=44 time=113 ms
+[1762469136.999817] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=19 ttl=44 time=113 ms
+[1762469138.001749] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=20 ttl=44 time=114 ms
+[1762469139.011259] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=21 ttl=44 time=122 ms
+[1762469140.003321] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=22 ttl=44 time=114 ms
+[1762469141.003139] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=23 ttl=44 time=114 ms
+[1762469142.038279] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=24 ttl=44 time=148 ms
+[1762469143.003970] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=25 ttl=44 time=113 ms
+[1762469144.039309] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=26 ttl=44 time=148 ms
+[1762469145.006496] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=27 ttl=44 time=115 ms
+[1762469146.007411] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=28 ttl=44 time=116 ms
+[1762469147.011435] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=29 ttl=44 time=119 ms
+[1762469148.007225] 64 bytes from www.trendmicro-europe.com (150.70.232.194): icmp_seq=30 ttl=44 time=114 ms
+
+--- trendmicro.eu ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29032ms
+rtt min/avg/max/mdev = 113.455/120.297/149.106/11.612 ms

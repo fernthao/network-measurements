@@ -1,0 +1,14 @@
+{"server":["bytex/1.29.1"],
+"date":["Thu, 06 Nov 2025 17:41:06 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"content-length":["32353"],
+"cache-control":["max-age=60, public"],
+"expires":["Thu, 06 Nov 2025 17:30:41 GMT"],
+"x-frame-options":["SAMEORIGIN"],
+"set-cookie":["__last_visited=%2F; expires=Thu, 06-Nov-2025 17:34:41 GMT; Max-Age=300; path=/; domain=.bangkokpost.com; secure; httponly"],
+"vary":["Accept-Encoding"],
+"content-encoding":["gzip"],
+"x-byteark-reqid":["f48a5e625bbc4004533c3719eb5215ee"],
+"x-byteark-cache":["BYPASS from csw-th-cat-1 hop 4","HIT from csw-th-cat-1 hop 2","HIT from th-nbi-tot-04 hop 4","EXPIRED from sg-sin-02 hop 3","HIT from fr-rbx-2 hop 2","HIT from nl-ams-2 hop 2","HIT from us-west-lax-4 hop 2","HIT from us-east-nyc-1 hop 1"],
+"x-byteark-waf":["WAF aed2771d4927f47264c803b15bd95005 ON csw-th-cat-1 HOP 3"]
+}

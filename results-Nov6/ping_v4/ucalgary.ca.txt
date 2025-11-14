@@ -1,0 +1,35 @@
+PING ucalgary.ca (136.159.96.125) 56(84) bytes of data.
+[1762449215.520569] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=1 ttl=231 time=74.0 ms
+[1762449216.484886] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=2 ttl=231 time=74.0 ms
+[1762449217.485317] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=3 ttl=231 time=73.7 ms
+[1762449218.487329] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=4 ttl=231 time=73.7 ms
+[1762449219.490269] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=5 ttl=231 time=74.6 ms
+[1762449220.491175] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=6 ttl=231 time=73.6 ms
+[1762449221.494485] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=7 ttl=231 time=75.1 ms
+[1762449222.493917] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=8 ttl=231 time=73.7 ms
+[1762449223.495280] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=9 ttl=231 time=73.9 ms
+[1762449224.496379] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=10 ttl=231 time=73.7 ms
+[1762449225.497421] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=11 ttl=231 time=73.8 ms
+[1762449226.498067] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=12 ttl=231 time=73.8 ms
+[1762449227.499268] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=13 ttl=231 time=73.9 ms
+[1762449228.500276] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=14 ttl=231 time=73.7 ms
+[1762449229.503256] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=15 ttl=231 time=74.7 ms
+[1762449230.504684] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=16 ttl=231 time=74.1 ms
+[1762449231.505559] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=17 ttl=231 time=73.6 ms
+[1762449232.507690] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=18 ttl=231 time=73.8 ms
+[1762449233.508902] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=19 ttl=231 time=73.9 ms
+[1762449234.509913] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=20 ttl=231 time=73.7 ms
+[1762449235.512236] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=21 ttl=231 time=73.9 ms
+[1762449236.513287] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=22 ttl=231 time=73.7 ms
+[1762449237.515667] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=23 ttl=231 time=74.0 ms
+[1762449238.516859] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=24 ttl=231 time=73.8 ms
+[1762449239.517928] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=25 ttl=231 time=73.7 ms
+[1762449240.520292] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=26 ttl=231 time=74.0 ms
+[1762449241.521016] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=27 ttl=231 time=73.5 ms
+[1762449242.524237] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=28 ttl=231 time=74.8 ms
+[1762449243.524909] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=29 ttl=231 time=74.4 ms
+[1762449244.526155] 64 bytes from alumni.ucalgary.ca (136.159.96.125): icmp_seq=30 ttl=231 time=73.9 ms
+
+--- ucalgary.ca ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 73.538/73.958/75.058/0.369 ms

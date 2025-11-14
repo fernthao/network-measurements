@@ -1,0 +1,1 @@
+ping: kontur.host: No address associated with hostname

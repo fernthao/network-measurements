@@ -1,0 +1,1 @@
+ping: stiven-king.com: No address associated with hostname

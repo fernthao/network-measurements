@@ -1,0 +1,9 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 17:08:49 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"cache-control":["private"],
+"set-cookie":["test_group=deleted; expires=Thu, 01-Jan-1970 00:00:01 GMT"],
+"vary":["Accept-Encoding"]
+}

@@ -1,0 +1,35 @@
+PING signageos.io (108.156.172.60) 56(84) bytes of data.
+[1762465172.805733] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=1 ttl=244 time=74.1 ms
+[1762465173.739577] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=2 ttl=244 time=9.44 ms
+[1762465174.748596] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=3 ttl=244 time=16.7 ms
+[1762465175.739742] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=4 ttl=244 time=5.82 ms
+[1762465176.799618] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=5 ttl=244 time=64.5 ms
+[1762465177.763479] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=6 ttl=244 time=26.6 ms
+[1762465178.744524] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=7 ttl=244 time=5.83 ms
+[1762465179.745699] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=8 ttl=244 time=5.84 ms
+[1762465180.750609] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=9 ttl=244 time=10.4 ms
+[1762465181.747844] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=10 ttl=244 time=5.79 ms
+[1762465182.779535] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=11 ttl=244 time=36.2 ms
+[1762465183.814703] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=12 ttl=244 time=69.8 ms
+[1762465184.752319] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=13 ttl=244 time=6.43 ms
+[1762465185.753621] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=14 ttl=244 time=5.84 ms
+[1762465186.754032] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=15 ttl=244 time=5.78 ms
+[1762465187.755555] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=16 ttl=244 time=6.15 ms
+[1762465188.768618] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=17 ttl=244 time=17.7 ms
+[1762465189.768355] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=18 ttl=244 time=15.5 ms
+[1762465190.765449] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=19 ttl=244 time=10.7 ms
+[1762465191.827559] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=20 ttl=244 time=71.7 ms
+[1762465192.812374] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=21 ttl=244 time=54.6 ms
+[1762465193.771581] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=22 ttl=244 time=11.7 ms
+[1762465194.767032] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=23 ttl=244 time=5.94 ms
+[1762465195.773530] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=24 ttl=244 time=11.1 ms
+[1762465196.769721] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=25 ttl=244 time=5.86 ms
+[1762465197.794536] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=26 ttl=244 time=29.4 ms
+[1762465198.799604] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=27 ttl=244 time=32.8 ms
+[1762465199.774926] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=28 ttl=244 time=5.92 ms
+[1762465200.780525] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=29 ttl=244 time=10.2 ms
+[1762465201.782745] 64 bytes from server-108-156-172-60.cmh68.r.cloudfront.net (108.156.172.60): icmp_seq=30 ttl=244 time=10.7 ms
+
+--- signageos.io ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 5.784/21.636/74.058/22.037 ms

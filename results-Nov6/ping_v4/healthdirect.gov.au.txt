@@ -1,0 +1,35 @@
+PING healthdirect.gov.au (3.170.131.77) 56(84) bytes of data.
+[1762455999.956054] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=1 ttl=243 time=6.00 ms
+[1762456000.939342] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=2 ttl=243 time=5.89 ms
+[1762456002.025849] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=3 ttl=243 time=90.9 ms
+[1762456002.975016] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=4 ttl=243 time=39.9 ms
+[1762456003.961672] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=5 ttl=243 time=25.5 ms
+[1762456004.967010] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=6 ttl=243 time=28.9 ms
+[1762456005.946881] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=7 ttl=243 time=7.56 ms
+[1762456006.975943] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=8 ttl=243 time=34.6 ms
+[1762456007.949083] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=9 ttl=243 time=5.89 ms
+[1762456009.032674] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=10 ttl=243 time=88.3 ms
+[1762456009.999798] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=11 ttl=243 time=54.7 ms
+[1762456011.015001] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=12 ttl=243 time=68.8 ms
+[1762456011.983845] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=13 ttl=243 time=37.5 ms
+[1762456012.983883] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=14 ttl=243 time=35.7 ms
+[1762456013.971946] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=15 ttl=243 time=21.8 ms
+[1762456014.972684] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=16 ttl=243 time=20.4 ms
+[1762456015.961945] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=17 ttl=243 time=7.82 ms
+[1762456016.961304] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=18 ttl=243 time=5.94 ms
+[1762456017.965917] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=19 ttl=243 time=9.28 ms
+[1762456018.968775] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=20 ttl=243 time=10.6 ms
+[1762456019.966219] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=21 ttl=243 time=6.04 ms
+[1762456020.967319] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=22 ttl=243 time=5.82 ms
+[1762456021.996812] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=23 ttl=243 time=34.1 ms
+[1762456022.971840] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=24 ttl=243 time=7.69 ms
+[1762456023.973763] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=25 ttl=243 time=7.43 ms
+[1762456025.036778] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=26 ttl=243 time=68.6 ms
+[1762456025.986634] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=27 ttl=243 time=17.6 ms
+[1762456027.018797] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=28 ttl=243 time=47.8 ms
+[1762456028.040895] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=29 ttl=243 time=69.7 ms
+[1762456028.981867] 64 bytes from server-3-170-131-77.cmh68.r.cloudfront.net (3.170.131.77): icmp_seq=30 ttl=243 time=10.6 ms
+
+--- healthdirect.gov.au ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 5.824/29.377/90.854/25.696 ms

@@ -1,0 +1,5 @@
+PING mea.gov.in (164.100.117.86) 56(84) bytes of data.
+
+--- mea.gov.in ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29698ms
+

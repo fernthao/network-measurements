@@ -1,0 +1,35 @@
+PING ninite.com (108.156.184.54) 56(84) bytes of data.
+[1762453475.591963] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=1 ttl=244 time=14.8 ms
+[1762453476.595309] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=2 ttl=244 time=31.0 ms
+[1762453477.593669] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=3 ttl=244 time=27.8 ms
+[1762453478.575390] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=4 ttl=244 time=8.38 ms
+[1762453479.630414] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=5 ttl=244 time=61.5 ms
+[1762453480.589331] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=6 ttl=244 time=18.6 ms
+[1762453481.584457] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=7 ttl=244 time=11.7 ms
+[1762453482.582449] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=8 ttl=244 time=7.61 ms
+[1762453483.582728] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=9 ttl=244 time=5.83 ms
+[1762453484.649218] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=10 ttl=244 time=71.2 ms
+[1762453485.619355] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=11 ttl=244 time=39.8 ms
+[1762453486.597360] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=12 ttl=244 time=16.6 ms
+[1762453487.588784] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=13 ttl=244 time=5.95 ms
+[1762453488.592089] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=14 ttl=244 time=7.94 ms
+[1762453489.602254] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=15 ttl=244 time=16.9 ms
+[1762453490.607493] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=16 ttl=244 time=20.7 ms
+[1762453491.598281] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=17 ttl=244 time=10.4 ms
+[1762453492.601278] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=18 ttl=244 time=11.7 ms
+[1762453493.606435] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=19 ttl=244 time=14.9 ms
+[1762453494.609524] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=20 ttl=244 time=16.6 ms
+[1762453495.607346] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=21 ttl=244 time=12.4 ms
+[1762453496.617633] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=22 ttl=244 time=20.8 ms
+[1762453497.603965] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=23 ttl=244 time=5.93 ms
+[1762453498.621431] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=24 ttl=244 time=22.1 ms
+[1762453499.608360] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=25 ttl=244 time=7.61 ms
+[1762453500.608443] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=26 ttl=244 time=5.82 ms
+[1762453501.610657] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=27 ttl=244 time=5.91 ms
+[1762453502.675583] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=28 ttl=244 time=69.5 ms
+[1762453503.619435] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=29 ttl=244 time=11.3 ms
+[1762453504.615486] 64 bytes from server-108-156-184-54.cmh68.r.cloudfront.net (108.156.184.54): icmp_seq=30 ttl=244 time=5.76 ms
+
+--- ninite.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 5.757/19.569/71.151/17.885 ms

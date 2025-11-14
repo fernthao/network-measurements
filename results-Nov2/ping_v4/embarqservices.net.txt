@@ -1,0 +1,5 @@
+PING embarqservices.net (64.45.201.2) 56(84) bytes of data.
+
+--- embarqservices.net ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29674ms
+

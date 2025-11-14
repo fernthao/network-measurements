@@ -1,0 +1,35 @@
+PING transunion.com (104.18.15.74) 56(84) bytes of data.
+[1762044429.893423] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=1 ttl=52 time=8.41 ms
+[1762044430.948002] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=2 ttl=52 time=76.1 ms
+[1762044431.881407] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=3 ttl=52 time=8.21 ms
+[1762044432.884779] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=4 ttl=52 time=9.99 ms
+[1762044433.890249] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=5 ttl=52 time=13.8 ms
+[1762044434.894869] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=6 ttl=52 time=17.3 ms
+[1762044435.903793] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=7 ttl=52 time=24.6 ms
+[1762044436.889114] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=8 ttl=52 time=8.04 ms
+[1762044437.890726] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=9 ttl=52 time=8.14 ms
+[1762044438.892552] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=10 ttl=52 time=8.34 ms
+[1762044439.894383] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=11 ttl=52 time=8.39 ms
+[1762044440.896873] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=12 ttl=52 time=9.11 ms
+[1762044441.898793] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=13 ttl=52 time=9.54 ms
+[1762044442.899843] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=14 ttl=52 time=8.38 ms
+[1762044443.901625] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=15 ttl=52 time=8.23 ms
+[1762044444.903323] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=16 ttl=52 time=8.26 ms
+[1762044445.904779] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=17 ttl=52 time=8.11 ms
+[1762044446.906226] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=18 ttl=52 time=8.20 ms
+[1762044447.907846] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=19 ttl=52 time=8.20 ms
+[1762044448.910159] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=20 ttl=52 time=8.85 ms
+[1762044449.910730] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=21 ttl=52 time=8.25 ms
+[1762044450.912254] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=22 ttl=52 time=8.15 ms
+[1762044451.914001] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=23 ttl=52 time=8.39 ms
+[1762044452.915535] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=24 ttl=52 time=8.19 ms
+[1762044453.917151] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=25 ttl=52 time=8.33 ms
+[1762044454.918771] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=26 ttl=52 time=8.20 ms
+[1762044455.933885] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=27 ttl=52 time=21.8 ms
+[1762044456.921474] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=28 ttl=52 time=8.24 ms
+[1762044457.925687] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=29 ttl=52 time=11.0 ms
+[1762044458.924471] 64 bytes from 104.18.15.74 (104.18.15.74): icmp_seq=30 ttl=52 time=8.37 ms
+
+--- transunion.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.042/12.235/76.113/12.523 ms

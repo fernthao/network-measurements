@@ -1,0 +1,35 @@
+PING straightdope.com (166.117.238.5) 56(84) bytes of data.
+[1762464809.421741] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=1 ttl=242 time=10.00 ms
+[1762464810.461545] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=2 ttl=242 time=63.5 ms
+[1762464811.477496] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=3 ttl=242 time=77.6 ms
+[1762464812.409866] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=4 ttl=242 time=8.20 ms
+[1762464813.415543] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=5 ttl=242 time=12.4 ms
+[1762464814.413230] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=6 ttl=242 time=8.39 ms
+[1762464815.414939] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=7 ttl=242 time=8.39 ms
+[1762464816.435412] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=8 ttl=242 time=27.2 ms
+[1762464817.422487] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=9 ttl=242 time=12.8 ms
+[1762464818.420159] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=10 ttl=242 time=8.36 ms
+[1762464819.426523] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=11 ttl=242 time=13.0 ms
+[1762464820.428454] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=12 ttl=242 time=13.7 ms
+[1762464821.424986] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=13 ttl=242 time=8.25 ms
+[1762464822.426398] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=14 ttl=242 time=8.18 ms
+[1762464823.443331] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=15 ttl=242 time=23.6 ms
+[1762464824.466524] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=16 ttl=242 time=44.9 ms
+[1762464825.431358] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=17 ttl=242 time=8.55 ms
+[1762464826.433349] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=18 ttl=242 time=8.69 ms
+[1762464827.434964] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=19 ttl=242 time=8.30 ms
+[1762464828.436471] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=20 ttl=242 time=8.20 ms
+[1762464829.445350] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=21 ttl=242 time=15.6 ms
+[1762464830.470373] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=22 ttl=242 time=38.8 ms
+[1762464831.444438] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=23 ttl=242 time=10.8 ms
+[1762464832.444140] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=24 ttl=242 time=8.36 ms
+[1762464833.482600] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=25 ttl=242 time=45.1 ms
+[1762464834.449602] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=26 ttl=242 time=10.7 ms
+[1762464835.509415] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=27 ttl=242 time=68.5 ms
+[1762464836.475396] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=28 ttl=242 time=32.8 ms
+[1762464837.473382] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=29 ttl=242 time=28.8 ms
+[1762464838.460423] 64 bytes from 166.117.238.5 (166.117.238.5): icmp_seq=30 ttl=242 time=13.8 ms
+
+--- straightdope.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 8.183/21.848/77.607/19.487 ms

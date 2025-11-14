@@ -1,0 +1,16 @@
+{"date":["Thu, 06 Nov 2025 20:42:41 GMT"],
+"content-type":["text/html"],
+"content-length":["5043"],
+"last-modified":["Mon, 03 Nov 2025 13:12:43 GMT"],
+"connection":["close"],
+"etag":["\"6908aa4b-13b3\""],
+"access-control-allow-origin":["https://api.crsorgi.gov.in"],
+"strict-transport-security":["max-age=63072000; includeSubDomains"],
+"x-content-type-options":["nosniff"],
+"cache-control":["no-cache, no-store, must-revalidate"],
+"x-xss-protection":["1; mode=block"],
+"x-frame-options":["SAMEORIGIN"],
+"content-security-policy":["default-src 'self' dc.crsorgi.gov.in www.google.com csi.gstatic.com localhost.emudhra.com:26769 fonts.gstatic.com api.crsorgi.gov.in tran.census.gov.in; script-src 'self' 'unsafe-inline' 'unsafe-eval' dc.crsorgi.gov.in csi.gstatic.com www.google.com localhost.emudhra.com:26769 fonts.gstatic.com www.googletagmanager.com www.google-analytics.com tran.census.gov.in; style-src 'self' 'unsafe-inline' dc.crsorgi.gov.in fonts.gstatic.com localhost.emudhra.com:26769 tran.census.gov.in; connect-src 'self' data: dc.crsorgi.gov.in www.google.com csi.gstatic.com fonts.gstatic.com localhost.emudhra.com:26769 www.googletagmanager.com www.google-analytics.com api.crsorgi.gov.in tran.census.gov.in; child-src 'self' 'unsafe-inline' dc.crsorgi.gov.in www.google.com localhost.emudhra.com:26769 tran.census.gov.in; object-src 'self' 'unsafe-inline' dc.crsorgi.gov.in www.google.com localhost.emudhra.com:26769 tran.census.gov.in; frame-src 'self' 'unsafe-inline' dc.crsorgi.gov.in www.google.com localhost.emudhra.com:26769 tran.census.gov.in; frame-ancestors 'self' dc.crsorgi.gov.in www.google.com localhost.emudhra.com:26769 tran.census.gov.in; img-src 'self' 'unsafe-inline'  data: dc.crsorgi.gov.in localhost.emudhra.com:26769 www.google.com tran.census.gov.in csi.gstatic.com"],
+"accept-ranges":["bytes"],
+"set-cookie":["TS01ba0a42=01e3182d350c6dbbd6b3a77db0d63f60392b97c6cbe435da9eac3abefadf1421bb2cdcb45ad0bb54e89a7ae2bc1f5fc92b29171c07; Path=/; Domain=.dc.crsorgi.gov.in; Secure; HttpOnly;"]
+}

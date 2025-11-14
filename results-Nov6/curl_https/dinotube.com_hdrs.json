@@ -1,0 +1,15 @@
+{"date":["Thu, 06 Nov 2025 17:40:23 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"cf-ray":["99a6602e1ae9454f-ORD"],
+"cache-control":["max-age=28800, no-transform, public, s-maxage=84166"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["origin, strict-origin-when-cross-origin"],
+"x-frame-options":["DENY"],
+"content-security-policy":["default-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.cookiepro.com https://*.onetrust.com; frame-src 'none'; img-src 'self' data: *.ttcache.com https://*.ttcache.com https://*.google-analytics.com https://*.googletagmanager.com https://*.cookiepro.com; media-src 'none'; object-src 'none'; script-src 'self' https://*.googletagmanager.com https://*.cookiepro.com; style-src 'self' 'unsafe-inline'"],
+"x-content-security-policy":["default-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.cookiepro.com https://*.onetrust.com; frame-src 'none'; img-src 'self' data: *.ttcache.com https://*.ttcache.com https://*.google-analytics.com https://*.googletagmanager.com https://*.cookiepro.com; media-src 'none'; object-src 'none'; script-src 'self' https://*.googletagmanager.com https://*.cookiepro.com; style-src 'self' 'unsafe-inline'"],
+"vary":["Accept-Encoding"],
+"age":["0"],
+"strict-transport-security":["max-age=15768000"],
+"cf-cache-status":["DYNAMIC"],
+"server":["cloudflare"]
+}

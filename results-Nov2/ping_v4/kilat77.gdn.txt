@@ -1,0 +1,35 @@
+PING kilat77.gdn (104.18.6.53) 56(84) bytes of data.
+[1762057392.052768] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=1 ttl=52 time=8.92 ms
+[1762057393.040796] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=2 ttl=52 time=8.70 ms
+[1762057394.042923] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=3 ttl=52 time=8.85 ms
+[1762057395.045192] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=4 ttl=52 time=8.95 ms
+[1762057396.046301] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=5 ttl=52 time=8.83 ms
+[1762057397.057806] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=6 ttl=52 time=18.2 ms
+[1762057398.049826] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=7 ttl=52 time=8.75 ms
+[1762057399.064680] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=8 ttl=52 time=21.6 ms
+[1762057400.053739] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=9 ttl=52 time=8.76 ms
+[1762057401.055574] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=10 ttl=52 time=8.58 ms
+[1762057402.059700] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=11 ttl=52 time=10.8 ms
+[1762057403.058838] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=12 ttl=52 time=8.84 ms
+[1762057404.060001] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=13 ttl=52 time=8.85 ms
+[1762057405.061061] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=14 ttl=52 time=8.74 ms
+[1762057406.062934] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=15 ttl=52 time=8.61 ms
+[1762057407.066550] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=16 ttl=52 time=10.3 ms
+[1762057408.120725] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=17 ttl=52 time=62.9 ms
+[1762057409.080614] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=18 ttl=52 time=21.6 ms
+[1762057410.069663] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=19 ttl=52 time=8.69 ms
+[1762057411.071670] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=20 ttl=52 time=8.63 ms
+[1762057412.077751] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=21 ttl=52 time=12.8 ms
+[1762057413.075708] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=22 ttl=52 time=8.68 ms
+[1762057414.080664] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=23 ttl=52 time=11.6 ms
+[1762057415.079901] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=24 ttl=52 time=8.98 ms
+[1762057416.080989] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=25 ttl=52 time=8.74 ms
+[1762057417.082977] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=26 ttl=52 time=8.73 ms
+[1762057418.092600] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=27 ttl=52 time=16.3 ms
+[1762057419.086626] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=28 ttl=52 time=8.72 ms
+[1762057420.088597] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=29 ttl=52 time=8.67 ms
+[1762057421.090611] 64 bytes from 104.18.6.53 (104.18.6.53): icmp_seq=30 ttl=52 time=8.67 ms
+
+--- kilat77.gdn ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 8.583/12.332/62.875/10.086 ms

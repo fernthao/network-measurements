@@ -1,0 +1,35 @@
+PING crea-tv.jp (210.148.155.14) 56(84) bytes of data.
+[1762462054.278549] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=1 ttl=43 time=212 ms
+[1762462054.951653] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=2 ttl=43 time=199 ms
+[1762462055.953693] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=3 ttl=43 time=200 ms
+[1762462057.001692] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=4 ttl=43 time=247 ms
+[1762462057.953990] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=5 ttl=43 time=199 ms
+[1762462058.987605] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=6 ttl=43 time=231 ms
+[1762462060.074585] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=7 ttl=43 time=317 ms
+[1762462061.006750] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=8 ttl=43 time=249 ms
+[1762462061.990815] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=9 ttl=43 time=233 ms
+[1762462062.958143] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=10 ttl=43 time=199 ms
+[1762462063.959584] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=11 ttl=43 time=199 ms
+[1762462064.960690] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=12 ttl=43 time=199 ms
+[1762462065.990624] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=13 ttl=43 time=228 ms
+[1762462066.972702] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=14 ttl=43 time=209 ms
+[1762462067.964112] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=15 ttl=43 time=199 ms
+[1762462068.966689] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=16 ttl=43 time=200 ms
+[1762462069.966882] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=17 ttl=43 time=199 ms
+[1762462070.983569] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=18 ttl=43 time=214 ms
+[1762462071.969740] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=19 ttl=43 time=199 ms
+[1762462072.976739] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=20 ttl=43 time=205 ms
+[1762462073.972093] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=21 ttl=43 time=199 ms
+[1762462074.973385] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=22 ttl=43 time=199 ms
+[1762462075.987706] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=23 ttl=43 time=212 ms
+[1762462076.976198] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=24 ttl=43 time=199 ms
+[1762462077.977390] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=25 ttl=43 time=199 ms
+[1762462078.978678] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=26 ttl=43 time=199 ms
+[1762462079.991671] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=27 ttl=43 time=211 ms
+[1762462080.999660] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=28 ttl=43 time=218 ms
+[1762462081.981958] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=29 ttl=43 time=199 ms
+[1762462082.983211] 64 bytes from 210x148x155x14.ap.38ns.net (210.148.155.14): icmp_seq=30 ttl=43 time=199 ms
+
+--- crea-tv.jp ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29032ms
+rtt min/avg/max/mdev = 198.958/212.422/316.830/24.165 ms

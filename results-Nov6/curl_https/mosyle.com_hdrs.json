@@ -1,0 +1,16 @@
+{"date":["Thu, 06 Nov 2025 16:30:38 GMT"],
+"server":["Apache"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"content-security-policy":["frame-ancestors 'self'"],
+"strict-transport-security":["max-age=63072000; includeSubdomains;"],
+"set-cookie":["PHPSESSID=s1qf4i767h4shbkjkq7m5e320o; path=/; domain=.moysle.com; secure; HttpOnly"],
+"expires":["Thu, 19 Nov 1981 08:52:00 GMT"],
+"cache-control":["no-store, no-cache, must-revalidate"],
+"pragma":["no-cache"],
+"vary":["Accept-Encoding"],
+"connection":["close"],
+"transfer-encoding":["chunked"],
+"content-type":["text/html; charset=UTF-8"]
+}

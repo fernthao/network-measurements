@@ -1,0 +1,35 @@
+PING f2pool.com (104.18.3.198) 56(84) bytes of data.
+[1762047537.396512] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=1 ttl=52 time=9.07 ms
+[1762047538.384724] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=2 ttl=52 time=8.76 ms
+[1762047539.386210] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=3 ttl=52 time=9.04 ms
+[1762047540.387423] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=4 ttl=52 time=8.77 ms
+[1762047541.388393] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=5 ttl=52 time=8.74 ms
+[1762047542.413943] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=6 ttl=52 time=32.1 ms
+[1762047543.392021] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=7 ttl=52 time=8.84 ms
+[1762047544.393326] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=8 ttl=52 time=8.83 ms
+[1762047545.394716] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=9 ttl=52 time=8.94 ms
+[1762047546.396965] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=10 ttl=52 time=9.86 ms
+[1762047547.397116] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=11 ttl=52 time=8.80 ms
+[1762047548.399865] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=12 ttl=52 time=9.49 ms
+[1762047549.401084] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=13 ttl=52 time=8.93 ms
+[1762047550.411953] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=14 ttl=52 time=18.6 ms
+[1762047551.404021] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=15 ttl=52 time=8.87 ms
+[1762047552.406525] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=16 ttl=52 time=9.01 ms
+[1762047553.407730] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=17 ttl=52 time=8.78 ms
+[1762047554.409032] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=18 ttl=52 time=8.89 ms
+[1762047555.410255] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=19 ttl=52 time=8.81 ms
+[1762047556.411483] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=20 ttl=52 time=8.82 ms
+[1762047557.412659] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=21 ttl=52 time=8.73 ms
+[1762047558.415830] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=22 ttl=52 time=10.8 ms
+[1762047559.419793] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=23 ttl=52 time=13.7 ms
+[1762047560.429868] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=24 ttl=52 time=21.7 ms
+[1762047561.418715] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=25 ttl=52 time=9.64 ms
+[1762047562.420030] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=26 ttl=52 time=9.03 ms
+[1762047563.447998] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=27 ttl=52 time=35.5 ms
+[1762047564.431086] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=28 ttl=52 time=16.7 ms
+[1762047565.430937] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=29 ttl=52 time=14.4 ms
+[1762047566.427133] 64 bytes from 104.18.3.198 (104.18.3.198): icmp_seq=30 ttl=52 time=8.91 ms
+
+--- f2pool.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.726/12.035/35.488/6.657 ms

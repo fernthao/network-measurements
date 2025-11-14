@@ -1,0 +1,33 @@
+PING metasolutions.net (64.113.176.29) 56(84) bytes of data.
+[1762460030.489913] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=1 ttl=52 time=13.0 ms
+[1762460031.442838] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=2 ttl=52 time=10.6 ms
+[1762460032.524975] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=3 ttl=52 time=90.8 ms
+[1762460034.486960] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=5 ttl=52 time=38.7 ms
+[1762460035.491708] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=6 ttl=52 time=41.4 ms
+[1762460037.551950] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=8 ttl=52 time=95.6 ms
+[1762460038.488990] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=9 ttl=52 time=30.7 ms
+[1762460039.518881] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=10 ttl=52 time=59.5 ms
+[1762460040.490031] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=11 ttl=52 time=28.6 ms
+[1762460041.504980] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=12 ttl=52 time=41.5 ms
+[1762460042.492951] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=13 ttl=52 time=27.6 ms
+[1762460043.490941] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=14 ttl=52 time=23.6 ms
+[1762460044.482820] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=15 ttl=52 time=13.6 ms
+[1762460045.495050] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=16 ttl=52 time=23.8 ms
+[1762460046.483174] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=17 ttl=52 time=10.7 ms
+[1762460047.508916] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=18 ttl=52 time=35.3 ms
+[1762460048.486061] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=19 ttl=52 time=10.8 ms
+[1762460049.544902] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=20 ttl=52 time=68.5 ms
+[1762460050.497892] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=21 ttl=52 time=19.7 ms
+[1762460051.502886] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=22 ttl=52 time=22.6 ms
+[1762460052.505946] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=23 ttl=52 time=23.7 ms
+[1762460053.513859] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=24 ttl=52 time=29.5 ms
+[1762460054.497058] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=25 ttl=52 time=10.8 ms
+[1762460055.525054] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=26 ttl=52 time=37.6 ms
+[1762460056.531961] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=27 ttl=52 time=42.5 ms
+[1762460057.527855] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=28 ttl=52 time=36.5 ms
+[1762460058.518878] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=29 ttl=52 time=25.6 ms
+[1762460059.523974] 64 bytes from 64.113.176.29 (64.113.176.29): icmp_seq=30 ttl=52 time=28.7 ms
+
+--- metasolutions.net ping statistics ---
+30 packets transmitted, 28 received, 6.66667% packet loss, time 29064ms
+rtt min/avg/max/mdev = 10.561/33.622/95.626/21.513 ms

@@ -1,0 +1,1 @@
+ping: pingone.eu: No address associated with hostname

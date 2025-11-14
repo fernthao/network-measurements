@@ -1,0 +1,35 @@
+PING grupoloading.com (91.146.96.100) 56(84) bytes of data.
+[1762461804.906223] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=1 ttl=46 time=121 ms
+[1762461805.773048] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=2 ttl=46 time=121 ms
+[1762461806.774606] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=3 ttl=46 time=121 ms
+[1762461807.775155] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=4 ttl=46 time=120 ms
+[1762461808.802532] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=5 ttl=46 time=146 ms
+[1762461809.787704] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=6 ttl=46 time=130 ms
+[1762461810.779681] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=7 ttl=46 time=121 ms
+[1762461811.781435] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=8 ttl=46 time=120 ms
+[1762461812.783399] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=9 ttl=46 time=121 ms
+[1762461813.785727] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=10 ttl=46 time=121 ms
+[1762461814.799774] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=11 ttl=46 time=134 ms
+[1762461815.804819] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=12 ttl=46 time=137 ms
+[1762461816.790434] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=13 ttl=46 time=121 ms
+[1762461817.802623] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=14 ttl=46 time=132 ms
+[1762461818.870745] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=15 ttl=46 time=199 ms
+[1762461819.807545] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=16 ttl=46 time=135 ms
+[1762461820.799636] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=17 ttl=46 time=125 ms
+[1762461821.796591] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=18 ttl=46 time=121 ms
+[1762461822.821548] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=19 ttl=46 time=144 ms
+[1762461823.799964] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=20 ttl=46 time=120 ms
+[1762461824.831713] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=21 ttl=46 time=150 ms
+[1762461825.803177] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=22 ttl=46 time=120 ms
+[1762461826.824630] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=23 ttl=46 time=140 ms
+[1762461827.820629] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=24 ttl=46 time=135 ms
+[1762461828.818657] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=25 ttl=46 time=132 ms
+[1762461829.809316] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=26 ttl=46 time=120 ms
+[1762461830.811148] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=27 ttl=46 time=120 ms
+[1762461831.812694] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=28 ttl=46 time=120 ms
+[1762461832.816630] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=29 ttl=46 time=123 ms
+[1762461833.818719] 64 bytes from www.loading.es (91.146.96.100): icmp_seq=30 ttl=46 time=123 ms
+
+--- grupoloading.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 120.285/129.742/198.819/15.553 ms

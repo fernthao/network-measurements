@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 18:20:01 GMT"],
+"server":["Apache"],
+"x-datadome":["protected"],
+"accept-ch":["Sec-CH-UA,Sec-CH-UA-Mobile,Sec-CH-UA-Platform,Sec-CH-UA-Arch,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Model,Sec-CH-Device-Memory"],
+"charset":["utf-8"],
+"cache-control":["max-age=0, private, no-cache, no-store, must-revalidate"],
+"pragma":["no-cache"],
+"x-datadome-cid":["AHrlqAAAAAMA6uIQNfmDvqUAgRYXzg=="],
+"x-dd-b":["2"],
+"set-cookie":["datadome=e1cNMQ7DQV3X7Kns0eNAeyLzas0h6DNh2qpa~C0CUJXP7EbJYZu7IyMrU9ZrRdmwLAWrmRB6jo47jTUqFl0FSzTvFnwWkzx53a6C4BK_yAWTTerebHILT0BxeLu5dTHR; Max-Age=31536000; Domain=.cairn.info; Path=/; Secure; SameSite=None","SERVER_USED=cairnweb4; path=/"],
+"content-length":["770"],
+"access-control-allow-origin":["*"],
+"content-type":["text/html;charset=utf-8"]
+}

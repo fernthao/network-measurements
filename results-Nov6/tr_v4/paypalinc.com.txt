@@ -1,0 +1,2 @@
+paypalinc.com: No address associated with hostname
+Cannot handle "host" cmdline arg `paypalinc.com' on position 1 (argc 6)

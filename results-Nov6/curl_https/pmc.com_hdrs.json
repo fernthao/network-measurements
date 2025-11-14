@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 22:26:58 GMT"],
+"content-type":["text/html"],
+"server":["cloudflare"],
+"cf-ray":["99a803fdb87df607-ORD"],
+"cf-cache-status":["HIT"],
+"age":["164147"],
+"last-modified":["Wed, 05 Nov 2025 00:48:20 GMT"],
+"strict-transport-security":["max-age=31536000"],
+"content-security-policy":["frame-ancestors 'self'"],
+"surrogate-control":["max-age=432000"],
+"surrogate-key":["www.pmc.com 63fd0f14411a3a19bd92a6c4 pageId:65f1055c4face3c66ff289d9 65174a03e3aa96c2a7757e64"],
+"x-frame-options":["SAMEORIGIN"],
+"x-lambda-id":["87dfb607-a076-4984-ae56-89780bc0b721"],
+"vary":["accept-encoding"],
+"set-cookie":["_cfuvid=zTmh_udgL41TE_qbU1FxwhFgnaofZ2.1zs4tFVO9vG4-1762468018901-0.0.1.1-604800000; path=/; domain=.www.pmc.com; HttpOnly; Secure; SameSite=None"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

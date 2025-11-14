@@ -1,0 +1,35 @@
+PING hollywoodbets.net (104.18.40.56) 56(84) bytes of data.
+[1762045087.024389] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=1 ttl=52 time=10.0 ms
+[1762045088.007971] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=2 ttl=52 time=8.20 ms
+[1762045089.008288] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=3 ttl=52 time=8.21 ms
+[1762045090.009060] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=4 ttl=52 time=8.33 ms
+[1762045091.019732] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=5 ttl=52 time=17.2 ms
+[1762045092.024865] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=6 ttl=52 time=20.7 ms
+[1762045093.032826] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=7 ttl=52 time=26.6 ms
+[1762045094.036712] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=8 ttl=52 time=28.5 ms
+[1762045095.018076] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=9 ttl=52 time=7.98 ms
+[1762045096.040777] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=10 ttl=52 time=29.4 ms
+[1762045097.040882] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=11 ttl=52 time=27.7 ms
+[1762045098.031731] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=12 ttl=52 time=17.6 ms
+[1762045099.024145] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=13 ttl=52 time=7.97 ms
+[1762045100.025459] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=14 ttl=52 time=8.04 ms
+[1762045101.026758] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=15 ttl=52 time=8.00 ms
+[1762045102.028157] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=16 ttl=52 time=8.07 ms
+[1762045103.029558] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=17 ttl=52 time=8.08 ms
+[1762045104.043814] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=18 ttl=52 time=20.9 ms
+[1762045105.032238] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=19 ttl=52 time=8.12 ms
+[1762045106.033389] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=20 ttl=52 time=7.90 ms
+[1762045107.034779] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=21 ttl=52 time=8.07 ms
+[1762045108.036344] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=22 ttl=52 time=8.18 ms
+[1762045109.037636] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=23 ttl=52 time=7.95 ms
+[1762045110.039075] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=24 ttl=52 time=8.08 ms
+[1762045111.040171] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=25 ttl=52 time=8.07 ms
+[1762045112.041470] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=26 ttl=52 time=8.04 ms
+[1762045113.042900] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=27 ttl=52 time=8.05 ms
+[1762045114.044375] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=28 ttl=52 time=8.00 ms
+[1762045115.045874] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=29 ttl=52 time=8.06 ms
+[1762045116.064977] 64 bytes from 104.18.40.56 (104.18.40.56): icmp_seq=30 ttl=52 time=25.7 ms
+
+--- hollywoodbets.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 7.899/12.857/29.427/7.588 ms

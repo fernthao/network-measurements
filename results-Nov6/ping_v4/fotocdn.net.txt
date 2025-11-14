@@ -1,0 +1,35 @@
+PING fotocdn.net (185.5.72.150) 56(84) bytes of data.
+[1762453872.419765] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=1 ttl=47 time=142 ms
+[1762453873.112161] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=2 ttl=47 time=116 ms
+[1762453874.112711] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=3 ttl=47 time=116 ms
+[1762453875.121212] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=4 ttl=47 time=125 ms
+[1762453876.113444] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=5 ttl=47 time=117 ms
+[1762453877.113246] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=6 ttl=47 time=116 ms
+[1762453878.140273] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=7 ttl=47 time=143 ms
+[1762453879.142421] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=8 ttl=47 time=144 ms
+[1762453880.114863] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=9 ttl=47 time=116 ms
+[1762453881.145439] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=10 ttl=47 time=146 ms
+[1762453882.116268] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=11 ttl=47 time=117 ms
+[1762453883.145258] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=12 ttl=47 time=145 ms
+[1762453884.148327] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=13 ttl=47 time=146 ms
+[1762453885.137477] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=14 ttl=47 time=134 ms
+[1762453886.129411] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=15 ttl=47 time=125 ms
+[1762453887.123258] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=16 ttl=47 time=117 ms
+[1762453888.150287] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=17 ttl=47 time=142 ms
+[1762453889.154353] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=18 ttl=47 time=144 ms
+[1762453890.154415] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=19 ttl=47 time=143 ms
+[1762453891.132526] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=20 ttl=47 time=120 ms
+[1762453892.147494] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=21 ttl=47 time=134 ms
+[1762453893.152503] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=22 ttl=47 time=137 ms
+[1762453894.133457] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=23 ttl=47 time=117 ms
+[1762453895.134987] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=24 ttl=47 time=116 ms
+[1762453896.140705] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=25 ttl=47 time=120 ms
+[1762453897.138169] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=26 ttl=47 time=116 ms
+[1762453898.139825] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=27 ttl=47 time=116 ms
+[1762453899.155195] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=28 ttl=47 time=130 ms
+[1762453900.148362] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=29 ttl=47 time=122 ms
+[1762453901.143700] 64 bytes from fsa-150.addr.fotocdn.net (185.5.72.150): icmp_seq=30 ttl=47 time=116 ms
+
+--- fotocdn.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29033ms
+rtt min/avg/max/mdev = 116.081/127.902/146.269/11.834 ms

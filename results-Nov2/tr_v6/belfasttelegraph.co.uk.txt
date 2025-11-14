@@ -1,0 +1,1 @@
+traceroute6: belfasttelegraph.co.uk: No address associated with hostname

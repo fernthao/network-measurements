@@ -1,0 +1,12 @@
+{"cache-control":["no-cache"],
+"pragma":["no-cache"],
+"content-type":["text/html; charset=utf-8"],
+"expires":["-1"],
+"x-content-type-options":["nosniff"],
+"content-security-policy-report-only":["default-src 'self' https: 'unsafe-inline' 'unsafe-eval'; report-uri https://seattle.report-uri.com/r/d/csp/enforce"],
+"date":["Thu, 06 Nov 2025 19:11:25 GMT"],
+"connection":["close"],
+"content-length":["56376"],
+"strict-transport-security":["max-age=16070400; includeSubDomains; preload"],
+"set-cookie":["TS0166db00=01189aab9ac480328ccac6a0a4d33ec5d2310e2bdd8af8f6ee4f76b90263318adaa2b0b21f1636956ae10cb84b419131df12b4ea32; Path=/; Domain=.seattle.gov"]
+}

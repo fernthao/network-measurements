@@ -1,0 +1,35 @@
+PING tvip-media.net (188.227.12.100) 56(84) bytes of data.
+[1762454652.056419] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=1 ttl=43 time=159 ms
+[1762454652.423263] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=2 ttl=43 time=119 ms
+[1762454653.430336] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=3 ttl=43 time=125 ms
+[1762454654.427378] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=4 ttl=43 time=121 ms
+[1762454655.445434] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=5 ttl=43 time=138 ms
+[1762454656.470248] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=6 ttl=43 time=162 ms
+[1762454657.491422] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=7 ttl=43 time=181 ms
+[1762454658.496524] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=8 ttl=43 time=185 ms
+[1762454659.474270] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=9 ttl=43 time=161 ms
+[1762454660.486355] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=10 ttl=43 time=172 ms
+[1762454661.466239] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=11 ttl=43 time=151 ms
+[1762454662.442116] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=12 ttl=43 time=125 ms
+[1762454663.485462] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=13 ttl=43 time=166 ms
+[1762454664.442380] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=14 ttl=43 time=122 ms
+[1762454665.486333] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=15 ttl=43 time=164 ms
+[1762454666.464334] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=16 ttl=43 time=140 ms
+[1762454667.505389] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=17 ttl=43 time=180 ms
+[1762454668.487264] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=18 ttl=43 time=161 ms
+[1762454669.486317] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=19 ttl=43 time=158 ms
+[1762454670.463111] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=20 ttl=43 time=134 ms
+[1762454671.466309] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=21 ttl=43 time=135 ms
+[1762454672.457200] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=22 ttl=43 time=125 ms
+[1762454673.504462] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=23 ttl=43 time=170 ms
+[1762454674.486362] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=24 ttl=43 time=151 ms
+[1762454675.456423] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=25 ttl=43 time=119 ms
+[1762454676.497239] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=26 ttl=43 time=159 ms
+[1762454677.457588] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=27 ttl=43 time=118 ms
+[1762454678.480338] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=28 ttl=43 time=138 ms
+[1762454679.541371] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=29 ttl=43 time=198 ms
+[1762454680.499435] 64 bytes from www2.tvip.tv (188.227.12.100): icmp_seq=30 ttl=43 time=155 ms
+
+--- tvip-media.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 117.512/149.547/197.898/22.145 ms

@@ -1,0 +1,35 @@
+PING attentivemobile.com (198.202.211.1) 56(84) bytes of data.
+[1762449267.261439] 64 bytes from 198.202.211.1: icmp_seq=1 ttl=52 time=8.79 ms
+[1762449267.707849] 64 bytes from 198.202.211.1: icmp_seq=2 ttl=52 time=9.52 ms
+[1762449268.712644] 64 bytes from 198.202.211.1: icmp_seq=3 ttl=52 time=12.3 ms
+[1762449269.711015] 64 bytes from 198.202.211.1: icmp_seq=4 ttl=52 time=8.89 ms
+[1762449270.712471] 64 bytes from 198.202.211.1: icmp_seq=5 ttl=52 time=9.19 ms
+[1762449271.713292] 64 bytes from 198.202.211.1: icmp_seq=6 ttl=52 time=8.64 ms
+[1762449272.764627] 64 bytes from 198.202.211.1: icmp_seq=7 ttl=52 time=57.9 ms
+[1762449273.734533] 64 bytes from 198.202.211.1: icmp_seq=8 ttl=52 time=26.5 ms
+[1762449274.735605] 64 bytes from 198.202.211.1: icmp_seq=9 ttl=52 time=25.8 ms
+[1762449275.723699] 64 bytes from 198.202.211.1: icmp_seq=10 ttl=52 time=11.6 ms
+[1762449276.757484] 64 bytes from 198.202.211.1: icmp_seq=11 ttl=52 time=43.5 ms
+[1762449277.724544] 64 bytes from 198.202.211.1: icmp_seq=12 ttl=52 time=8.73 ms
+[1762449278.727551] 64 bytes from 198.202.211.1: icmp_seq=13 ttl=52 time=10.6 ms
+[1762449279.733657] 64 bytes from 198.202.211.1: icmp_seq=14 ttl=52 time=14.8 ms
+[1762449280.787681] 64 bytes from 198.202.211.1: icmp_seq=15 ttl=52 time=66.6 ms
+[1762449281.764568] 64 bytes from 198.202.211.1: icmp_seq=16 ttl=52 time=41.7 ms
+[1762449283.274588] 64 bytes from 198.202.211.1: icmp_seq=17 ttl=52 time=550 ms
+[1762449283.744628] 64 bytes from 198.202.211.1: icmp_seq=18 ttl=52 time=19.1 ms
+[1762449284.735987] 64 bytes from 198.202.211.1: icmp_seq=19 ttl=52 time=8.86 ms
+[1762449285.746723] 64 bytes from 198.202.211.1: icmp_seq=20 ttl=52 time=18.4 ms
+[1762449286.749747] 64 bytes from 198.202.211.1: icmp_seq=21 ttl=52 time=19.6 ms
+[1762449287.776687] 64 bytes from 198.202.211.1: icmp_seq=22 ttl=52 time=44.5 ms
+[1762449288.747481] 64 bytes from 198.202.211.1: icmp_seq=23 ttl=52 time=13.4 ms
+[1762449289.759614] 64 bytes from 198.202.211.1: icmp_seq=24 ttl=52 time=23.7 ms
+[1762449290.772487] 64 bytes from 198.202.211.1: icmp_seq=25 ttl=52 time=34.6 ms
+[1762449291.748649] 64 bytes from 198.202.211.1: icmp_seq=26 ttl=52 time=8.85 ms
+[1762449292.768602] 64 bytes from 198.202.211.1: icmp_seq=27 ttl=52 time=27.5 ms
+[1762449293.751859] 64 bytes from 198.202.211.1: icmp_seq=28 ttl=52 time=8.95 ms
+[1762449294.773599] 64 bytes from 198.202.211.1: icmp_seq=29 ttl=52 time=29.3 ms
+[1762449295.754664] 64 bytes from 198.202.211.1: icmp_seq=30 ttl=52 time=8.71 ms
+
+--- attentivemobile.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 8.644/39.339/549.588/95.993 ms

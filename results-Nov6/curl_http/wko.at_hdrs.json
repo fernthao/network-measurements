@@ -1,0 +1,10 @@
+{"date":["Thu, 06 Nov 2025 18:44:04 GMT"],
+"cache-control":["no-cache, private"],
+"set-cookie":["wklaka=oe; expires=Fri, 06 Nov 2026 18:44:04 GMT; Max-Age=31536000; path=/; samesite=lax","laravel_session=U0lxGoHUu9ETxZPgnnPcPtaenNzYZaXZYuFQLz5j; expires=Thu, 06 Nov 2025 20:44:04 GMT; Max-Age=7200; path=/; httponly; samesite=lax","6aa39ad64f5dfae30909a94eb085c6cc=db2d438570fa196a7ac6ecd549ad4ed5; path=/; HttpOnly","ADC_CONN_539B3595F4E=1A30E12793AE01E4D1FE53F9B27B8B5B11E0D0B22AD7DE1EF9CA50F4E082E1EBB3BDC585A73BD904; expires=Thu, 06 Nov 2025 19:48:57 GMT","ADC_REQ_2E94AF76E7=A566EACD2AEAF77A35F822E91875B533008430C997FC499E59B13BFC6DB9D5758AAE0BE2C9A9DE3A; expires=Thu, 06 Nov 2025 19:48:57 GMT; Path=/"],
+"vary":["Accept-Encoding"],
+"content-type":["text/html; charset=UTF-8"],
+"age":["292"],
+"accept-ranges":["bytes"],
+"content-length":["173197"],
+"strict-transport-security":["max-age=63072000; includeSubDomains; preload"]
+}

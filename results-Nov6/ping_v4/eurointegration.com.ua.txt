@@ -1,0 +1,35 @@
+PING eurointegration.com.ua (130.211.29.18) 56(84) bytes of data.
+[1762452406.412140] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=1 ttl=114 time=28.8 ms
+[1762452407.397307] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=2 ttl=114 time=39.9 ms
+[1762452408.383493] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=3 ttl=114 time=24.7 ms
+[1762452409.374811] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=4 ttl=114 time=15.0 ms
+[1762452410.442372] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=5 ttl=114 time=81.3 ms
+[1762452411.401687] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=6 ttl=114 time=35.7 ms
+[1762452412.390391] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=7 ttl=114 time=26.3 ms
+[1762452413.379804] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=8 ttl=114 time=14.1 ms
+[1762452414.385456] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=9 ttl=114 time=18.4 ms
+[1762452415.400435] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=10 ttl=114 time=31.6 ms
+[1762452416.389459] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=11 ttl=114 time=18.6 ms
+[1762452417.403296] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=12 ttl=114 time=30.5 ms
+[1762452418.438353] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=13 ttl=114 time=63.7 ms
+[1762452419.403472] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=14 ttl=114 time=26.8 ms
+[1762452420.406372] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=15 ttl=114 time=28.5 ms
+[1762452421.394545] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=16 ttl=114 time=14.8 ms
+[1762452422.400488] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=17 ttl=114 time=19.5 ms
+[1762452423.406368] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=18 ttl=114 time=23.5 ms
+[1762452424.398823] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=19 ttl=114 time=14.1 ms
+[1762452425.428326] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=20 ttl=114 time=42.1 ms
+[1762452426.406107] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=21 ttl=114 time=18.5 ms
+[1762452427.419014] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=22 ttl=114 time=29.6 ms
+[1762452428.436262] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=23 ttl=114 time=44.9 ms
+[1762452429.406836] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=24 ttl=114 time=14.2 ms
+[1762452430.414160] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=25 ttl=114 time=19.9 ms
+[1762452431.409667] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=26 ttl=114 time=14.1 ms
+[1762452432.411266] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=27 ttl=114 time=14.2 ms
+[1762452433.420400] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=28 ttl=114 time=21.7 ms
+[1762452434.431333] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=29 ttl=114 time=31.5 ms
+[1762452435.430293] 64 bytes from 18.29.211.130.bc.googleusercontent.com (130.211.29.18): icmp_seq=30 ttl=114 time=28.6 ms
+
+--- eurointegration.com.ua ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 14.077/27.849/81.300/14.859 ms

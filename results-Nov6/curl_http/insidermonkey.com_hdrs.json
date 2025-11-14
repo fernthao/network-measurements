@@ -1,0 +1,17 @@
+{"content-type":["text/html; charset=UTF-8"],
+"date":["Thu, 06 Nov 2025 22:00:17 GMT"],
+"content-security-policy":["upgrade-insecure-requests; block-all-mixed-content; default-src 'self' https:; script-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data: 'report-sample'; worker-src 'self' blob:; connect-src 'self' https: wss:; img-src 'self' https: data: blob:; style-src 'self' https: 'unsafe-inline'; font-src 'self' https: data:; frame-src https:; child-src https: blob:; base-uri 'self'; form-action 'self'; object-src 'none'"],
+"x-frame-options":["SAMEORIGIN"],
+"server":["Apache/2.4.52 (Ubuntu)"],
+"status":["200 All rosy"],
+"cache-control":["public, s-maxage=300, max-age=60, stale-while-revalidate=60, stale-if-error=600"],
+"vary":["Accept-Encoding"],
+"x-cache":["Hit from cloudfront"],
+"via":["1.1 7f51b3ed93bc3627f3061df07d24a090.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P5"],
+"alt-svc":["h3=\":443\"; ma=86400"],
+"x-amz-cf-id":["touZhDYf5kcwf14KwyMdQy_VTKHnmq9o3Q-CDoplSTJrBeOp651Mgg=="],
+"age":["294"],
+"strict-transport-security":["max-age=31536000; includeSubDomains; preload"],
+"cross-origin-opener-policy":["same-origin-allow-popups"]
+}

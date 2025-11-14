@@ -1,0 +1,1 @@
+traceroute6: wzhdmfiyo.com: No address associated with hostname

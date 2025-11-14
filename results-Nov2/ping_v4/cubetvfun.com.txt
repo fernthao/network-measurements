@@ -1,0 +1,34 @@
+PING cubetvfun.com (183.56.142.33) 56(84) bytes of data.
+[1762059379.363485] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=1 ttl=38 time=233 ms
+[1762059379.937271] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=2 ttl=38 time=233 ms
+[1762059380.938340] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=3 ttl=38 time=233 ms
+[1762059381.939988] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=4 ttl=38 time=233 ms
+[1762059382.941329] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=5 ttl=38 time=233 ms
+[1762059383.942519] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=6 ttl=38 time=233 ms
+[1762059384.943715] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=7 ttl=38 time=233 ms
+[1762059385.944879] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=8 ttl=38 time=233 ms
+[1762059386.945913] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=9 ttl=38 time=233 ms
+[1762059388.952831] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=11 ttl=38 time=233 ms
+[1762059389.954796] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=12 ttl=38 time=233 ms
+[1762059390.961121] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=13 ttl=38 time=238 ms
+[1762059391.957295] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=14 ttl=38 time=233 ms
+[1762059392.958649] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=15 ttl=38 time=233 ms
+[1762059393.959609] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=16 ttl=38 time=233 ms
+[1762059394.960669] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=17 ttl=38 time=233 ms
+[1762059395.977839] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=18 ttl=38 time=249 ms
+[1762059396.963094] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=19 ttl=38 time=233 ms
+[1762059397.964149] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=20 ttl=38 time=233 ms
+[1762059398.965280] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=21 ttl=38 time=233 ms
+[1762059399.966307] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=22 ttl=38 time=233 ms
+[1762059400.967279] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=23 ttl=38 time=233 ms
+[1762059401.983005] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=24 ttl=38 time=247 ms
+[1762059402.971890] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=25 ttl=38 time=235 ms
+[1762059403.971244] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=26 ttl=38 time=233 ms
+[1762059404.972136] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=27 ttl=38 time=233 ms
+[1762059406.078310] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=28 ttl=38 time=338 ms
+[1762059406.973345] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=29 ttl=38 time=233 ms
+[1762059407.974654] 64 bytes from 183.56.142.33 (183.56.142.33): icmp_seq=30 ttl=38 time=233 ms
+
+--- cubetvfun.com ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29038ms
+rtt min/avg/max/mdev = 232.681/237.868/337.999/19.325 ms

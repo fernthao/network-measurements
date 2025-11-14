@@ -1,0 +1,18 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 18:44:52 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"transfer-encoding":["chunked"],
+"vary":["Accept-Encoding"],
+"last-modified":["Wed, 22 Oct 2025 07:38:00 GMT"],
+"etag":["W/\"145710-641ba6555048b-gzip\""],
+"x-frame-options":["SAMEORIGIN"],
+"x-ws-id":["12"],
+"x-host":["tvipmedia.ru"],
+"x-tilda-server":["6"],
+"x-tilda-imprint":["827341f4-b550-4a22-81c4-da115d6fe04b"],
+"x-variti-ccr":["44972002:1"],
+"set-cookie":["rerf=AAAAAGkM7KSu9JJqBWztAg==; expires=Sat, 06-Dec-25 18:44:52 GMT; path=/","ipp_uid=1762454692649/QQjPPPjjU4SlxZhJ/F6+fAECub3YhzKDB5tPUEg==; Expires=Tue, 31 Dec 2040 23:59:59 GMT; Path=/"],
+"p3p":["policyref=\"/w3c/p3p.xml\", CP=\"CUR ADM OUR NOR STA NID\""],
+"connection":["keep-alive"],
+"keep-alive":["timeout=60"]
+}

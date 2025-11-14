@@ -1,0 +1,35 @@
+PING viabcp.com (104.20.53.240) 56(84) bytes of data.
+[1762459884.966445] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=1 ttl=52 time=21.8 ms
+[1762459885.945767] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=2 ttl=52 time=13.9 ms
+[1762459886.959985] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=3 ttl=52 time=26.8 ms
+[1762459887.948734] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=4 ttl=52 time=14.4 ms
+[1762459888.972867] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=5 ttl=52 time=36.9 ms
+[1762459889.959865] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=6 ttl=52 time=22.6 ms
+[1762459890.948820] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=7 ttl=52 time=9.52 ms
+[1762459891.949985] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=8 ttl=52 time=8.91 ms
+[1762459892.968973] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=9 ttl=52 time=26.7 ms
+[1762459893.953166] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=10 ttl=52 time=8.80 ms
+[1762459894.954442] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=11 ttl=52 time=8.88 ms
+[1762459895.968830] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=12 ttl=52 time=22.1 ms
+[1762459896.978863] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=13 ttl=52 time=30.6 ms
+[1762459897.970726] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=14 ttl=52 time=20.6 ms
+[1762459898.991949] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=15 ttl=52 time=39.8 ms
+[1762459899.973959] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=16 ttl=52 time=20.6 ms
+[1762459900.966728] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=17 ttl=52 time=11.5 ms
+[1762459901.965382] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=18 ttl=52 time=8.85 ms
+[1762459902.985979] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=19 ttl=52 time=27.3 ms
+[1762459903.969857] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=20 ttl=52 time=9.63 ms
+[1762459904.994843] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=21 ttl=52 time=32.7 ms
+[1762459905.973954] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=22 ttl=52 time=9.81 ms
+[1762459906.986956] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=23 ttl=52 time=20.7 ms
+[1762459907.999865] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=24 ttl=52 time=31.7 ms
+[1762459908.979062] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=25 ttl=52 time=8.89 ms
+[1762459909.980348] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=26 ttl=52 time=8.90 ms
+[1762459910.986831] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=27 ttl=52 time=14.3 ms
+[1762459911.982904] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=28 ttl=52 time=8.78 ms
+[1762459913.008852] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=29 ttl=52 time=32.6 ms
+[1762459913.985977] 64 bytes from 104.20.53.240 (104.20.53.240): icmp_seq=30 ttl=52 time=8.82 ms
+
+--- viabcp.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 8.780/18.909/39.758/9.761 ms

@@ -1,0 +1,35 @@
+PING namesilo.com (104.18.31.76) 56(84) bytes of data.
+[1762453699.367570] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=1 ttl=52 time=54.8 ms
+[1762453700.307228] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=2 ttl=52 time=8.24 ms
+[1762453701.310353] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=3 ttl=52 time=9.80 ms
+[1762453702.315467] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=4 ttl=52 time=12.7 ms
+[1762453703.313275] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=5 ttl=52 time=8.45 ms
+[1762453704.314696] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=6 ttl=52 time=8.15 ms
+[1762453705.319453] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=7 ttl=52 time=11.5 ms
+[1762453706.346472] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=8 ttl=52 time=36.8 ms
+[1762453707.323355] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=9 ttl=52 time=11.6 ms
+[1762453708.341214] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=10 ttl=52 time=27.6 ms
+[1762453709.324338] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=11 ttl=52 time=8.79 ms
+[1762453710.328363] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=12 ttl=52 time=11.7 ms
+[1762453711.327485] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=13 ttl=52 time=8.65 ms
+[1762453712.328833] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=14 ttl=52 time=8.00 ms
+[1762453713.330266] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=15 ttl=52 time=8.10 ms
+[1762453714.335315] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=16 ttl=52 time=11.8 ms
+[1762453715.335300] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=17 ttl=52 time=9.70 ms
+[1762453716.335952] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=18 ttl=52 time=8.19 ms
+[1762453717.337238] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=19 ttl=52 time=7.97 ms
+[1762453718.338686] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=20 ttl=52 time=8.02 ms
+[1762453719.340419] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=21 ttl=52 time=8.23 ms
+[1762453720.341771] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=22 ttl=52 time=7.93 ms
+[1762453721.351218] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=23 ttl=52 time=16.1 ms
+[1762453722.346335] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=24 ttl=52 time=9.79 ms
+[1762453723.347427] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=25 ttl=52 time=8.68 ms
+[1762453724.395476] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=26 ttl=52 time=54.7 ms
+[1762453725.350747] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=27 ttl=52 time=8.01 ms
+[1762453726.393219] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=28 ttl=52 time=49.1 ms
+[1762453727.354402] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=29 ttl=52 time=8.97 ms
+[1762453728.357430] 64 bytes from 104.18.31.76 (104.18.31.76): icmp_seq=30 ttl=52 time=10.7 ms
+
+--- namesilo.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 7.933/15.423/54.835/13.881 ms

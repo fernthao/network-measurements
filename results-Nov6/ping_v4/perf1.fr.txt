@@ -1,0 +1,33 @@
+PING perf1.fr (81.92.80.55) 56(84) bytes of data.
+[1762456970.875562] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=1 ttl=48 time=146 ms
+[1762456972.860866] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=3 ttl=48 time=141 ms
+[1762456973.892936] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=4 ttl=48 time=171 ms
+[1762456974.868695] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=5 ttl=48 time=146 ms
+[1762456975.890867] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=6 ttl=48 time=166 ms
+[1762456976.866997] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=7 ttl=48 time=141 ms
+[1762456977.881954] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=8 ttl=48 time=154 ms
+[1762456978.885956] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=9 ttl=48 time=157 ms
+[1762456979.880041] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=10 ttl=48 time=150 ms
+[1762456980.877494] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=11 ttl=48 time=145 ms
+[1762456981.885031] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=12 ttl=48 time=151 ms
+[1762456982.881020] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=13 ttl=48 time=146 ms
+[1762456983.874674] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=14 ttl=48 time=137 ms
+[1762456984.897944] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=15 ttl=48 time=159 ms
+[1762456985.872957] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=16 ttl=48 time=133 ms
+[1762456986.884611] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=17 ttl=48 time=143 ms
+[1762456987.880819] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=18 ttl=48 time=138 ms
+[1762456988.891267] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=19 ttl=48 time=147 ms
+[1762456989.891194] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=20 ttl=48 time=146 ms
+[1762456990.892092] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=21 ttl=48 time=145 ms
+[1762456992.896056] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=23 ttl=48 time=144 ms
+[1762456993.899150] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=24 ttl=48 time=146 ms
+[1762456994.887819] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=25 ttl=48 time=133 ms
+[1762456995.908045] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=26 ttl=48 time=152 ms
+[1762456996.902433] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=27 ttl=48 time=145 ms
+[1762456997.912939] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=28 ttl=48 time=154 ms
+[1762456998.905096] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=29 ttl=48 time=145 ms
+[1762456999.895364] 64 bytes from saspresence.perf1.com (81.92.80.55): icmp_seq=30 ttl=48 time=134 ms
+
+--- perf1.fr ping statistics ---
+30 packets transmitted, 28 received, 6.66667% packet loss, time 29059ms
+rtt min/avg/max/mdev = 132.675/146.918/170.710/8.804 ms

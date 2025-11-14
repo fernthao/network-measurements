@@ -1,0 +1,35 @@
+PING pronews.gr (172.67.68.137) 56(84) bytes of data.
+[1762056231.345700] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=1 ttl=52 time=8.84 ms
+[1762056232.318238] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=2 ttl=52 time=9.09 ms
+[1762056233.319698] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=3 ttl=52 time=8.96 ms
+[1762056234.321026] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=4 ttl=52 time=8.86 ms
+[1762056235.322424] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=5 ttl=52 time=8.95 ms
+[1762056236.323647] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=6 ttl=52 time=8.80 ms
+[1762056237.325015] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=7 ttl=52 time=8.88 ms
+[1762056238.326108] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=8 ttl=52 time=8.68 ms
+[1762056239.335996] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=9 ttl=52 time=16.6 ms
+[1762056240.330343] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=10 ttl=52 time=8.98 ms
+[1762056241.331595] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=11 ttl=52 time=8.76 ms
+[1762056242.333809] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=12 ttl=52 time=9.85 ms
+[1762056243.334097] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=13 ttl=52 time=8.83 ms
+[1762056244.335377] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=14 ttl=52 time=8.85 ms
+[1762056245.336776] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=15 ttl=52 time=9.02 ms
+[1762056246.338041] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=16 ttl=52 time=8.86 ms
+[1762056247.339343] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=17 ttl=52 time=8.88 ms
+[1762056248.340821] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=18 ttl=52 time=9.00 ms
+[1762056249.342036] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=19 ttl=52 time=8.92 ms
+[1762056250.343664] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=20 ttl=52 time=9.13 ms
+[1762056251.344973] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=21 ttl=52 time=8.88 ms
+[1762056252.346214] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=22 ttl=52 time=8.86 ms
+[1762056253.347493] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=23 ttl=52 time=8.92 ms
+[1762056254.348701] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=24 ttl=52 time=8.91 ms
+[1762056255.350316] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=25 ttl=52 time=9.17 ms
+[1762056256.351557] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=26 ttl=52 time=8.89 ms
+[1762056257.352937] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=27 ttl=52 time=8.92 ms
+[1762056258.354247] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=28 ttl=52 time=8.83 ms
+[1762056259.357775] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=29 ttl=52 time=11.2 ms
+[1762056260.357151] 64 bytes from 172.67.68.137 (172.67.68.137): icmp_seq=30 ttl=52 time=8.96 ms
+
+--- pronews.gr ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 8.675/9.273/16.560/1.423 ms

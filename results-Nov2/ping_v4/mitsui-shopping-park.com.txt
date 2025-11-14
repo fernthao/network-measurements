@@ -1,0 +1,35 @@
+PING mitsui-shopping-park.com (104.119.188.105) 56(84) bytes of data.
+[1762051532.982409] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=1 ttl=52 time=8.73 ms
+[1762051533.981333] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=2 ttl=52 time=8.59 ms
+[1762051534.983288] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=3 ttl=52 time=8.60 ms
+[1762051535.985473] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=4 ttl=52 time=8.69 ms
+[1762051536.987695] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=5 ttl=52 time=8.79 ms
+[1762051537.991193] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=6 ttl=52 time=11.1 ms
+[1762051539.001100] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=7 ttl=52 time=19.4 ms
+[1762051539.991260] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=8 ttl=52 time=8.72 ms
+[1762051540.992338] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=9 ttl=52 time=8.79 ms
+[1762051541.994364] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=10 ttl=52 time=8.69 ms
+[1762051542.996481] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=11 ttl=52 time=8.78 ms
+[1762051544.000164] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=12 ttl=52 time=10.3 ms
+[1762051544.999173] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=13 ttl=52 time=8.57 ms
+[1762051546.001312] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=14 ttl=52 time=8.88 ms
+[1762051547.001381] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=15 ttl=52 time=8.65 ms
+[1762051548.015082] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=16 ttl=52 time=21.2 ms
+[1762051549.002988] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=17 ttl=52 time=8.58 ms
+[1762051550.004204] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=18 ttl=52 time=8.75 ms
+[1762051551.004231] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=19 ttl=52 time=8.65 ms
+[1762051552.005172] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=20 ttl=52 time=8.62 ms
+[1762051553.006190] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=21 ttl=52 time=8.68 ms
+[1762051554.007353] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=22 ttl=52 time=8.83 ms
+[1762051555.007118] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=23 ttl=52 time=8.45 ms
+[1762051556.009922] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=24 ttl=52 time=10.6 ms
+[1762051557.009047] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=25 ttl=52 time=8.71 ms
+[1762051558.011064] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=26 ttl=52 time=8.66 ms
+[1762051559.013032] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=27 ttl=52 time=8.58 ms
+[1762051560.014819] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=28 ttl=52 time=8.54 ms
+[1762051561.019088] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=29 ttl=52 time=10.9 ms
+[1762051562.018205] 64 bytes from a104-119-188-105.deploy.static.akamaitechnologies.com (104.119.188.105): icmp_seq=30 ttl=52 time=8.82 ms
+
+--- mitsui-shopping-park.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29038ms
+rtt min/avg/max/mdev = 8.451/9.730/21.215/2.929 ms

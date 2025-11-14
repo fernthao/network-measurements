@@ -1,0 +1,35 @@
+PING kennesaw.edu (20.122.241.50) 56(84) bytes of data.
+[1762458627.791511] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=1 ttl=106 time=29.6 ms
+[1762458628.759522] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=2 ttl=106 time=29.7 ms
+[1762458629.761557] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=3 ttl=106 time=29.7 ms
+[1762458630.763591] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=4 ttl=106 time=29.8 ms
+[1762458631.765608] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=5 ttl=106 time=29.7 ms
+[1762458632.768994] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=6 ttl=106 time=31.1 ms
+[1762458633.768977] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=7 ttl=106 time=29.7 ms
+[1762458634.774230] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=8 ttl=106 time=32.9 ms
+[1762458635.787033] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=9 ttl=106 time=44.5 ms
+[1762458636.794068] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=10 ttl=106 time=49.8 ms
+[1762458637.776021] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=11 ttl=106 time=29.7 ms
+[1762458638.784201] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=12 ttl=106 time=36.1 ms
+[1762458639.800182] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=13 ttl=106 time=50.7 ms
+[1762458640.791213] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=14 ttl=106 time=39.7 ms
+[1762458641.783198] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=15 ttl=106 time=29.7 ms
+[1762458642.797126] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=16 ttl=106 time=41.6 ms
+[1762458643.787109] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=17 ttl=106 time=29.7 ms
+[1762458644.800247] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=18 ttl=106 time=40.8 ms
+[1762458645.807151] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=19 ttl=106 time=46.6 ms
+[1762458646.793251] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=20 ttl=106 time=30.8 ms
+[1762458647.814060] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=21 ttl=106 time=49.6 ms
+[1762458648.806036] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=22 ttl=106 time=39.6 ms
+[1762458649.798058] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=23 ttl=106 time=29.8 ms
+[1762458650.800234] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=24 ttl=106 time=29.9 ms
+[1762458651.801035] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=25 ttl=106 time=29.5 ms
+[1762458652.803022] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=26 ttl=106 time=29.7 ms
+[1762458653.810092] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=27 ttl=106 time=34.8 ms
+[1762458654.847146] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=28 ttl=106 time=69.7 ms
+[1762458655.811057] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=29 ttl=106 time=31.6 ms
+[1762458656.811162] 64 bytes from 20.122.241.50 (20.122.241.50): icmp_seq=30 ttl=106 time=29.8 ms
+
+--- kennesaw.edu ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29053ms
+rtt min/avg/max/mdev = 29.508/36.202/69.743/9.362 ms

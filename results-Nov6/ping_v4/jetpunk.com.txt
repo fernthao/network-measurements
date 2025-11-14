@@ -1,0 +1,35 @@
+PING jetpunk.com (104.26.2.175) 56(84) bytes of data.
+[1762450208.591286] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=1 ttl=52 time=9.02 ms
+[1762450209.580373] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=2 ttl=52 time=8.79 ms
+[1762450210.581244] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=3 ttl=52 time=8.57 ms
+[1762450211.583329] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=4 ttl=52 time=8.83 ms
+[1762450212.584569] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=5 ttl=52 time=8.88 ms
+[1762450213.604098] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=6 ttl=52 time=27.2 ms
+[1762450214.595107] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=7 ttl=52 time=16.7 ms
+[1762450215.589400] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=8 ttl=52 time=8.88 ms
+[1762450216.590711] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=9 ttl=52 time=8.74 ms
+[1762450217.609040] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=10 ttl=52 time=25.9 ms
+[1762450218.596804] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=11 ttl=52 time=12.5 ms
+[1762450219.630936] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=12 ttl=52 time=44.8 ms
+[1762450220.596869] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=13 ttl=52 time=8.68 ms
+[1762450221.608096] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=14 ttl=52 time=17.9 ms
+[1762450222.600068] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=15 ttl=52 time=8.69 ms
+[1762450223.626846] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=16 ttl=52 time=33.5 ms
+[1762450224.603952] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=17 ttl=52 time=8.76 ms
+[1762450225.644867] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=18 ttl=52 time=47.6 ms
+[1762450226.641805] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=19 ttl=52 time=42.7 ms
+[1762450227.652828] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=20 ttl=52 time=51.8 ms
+[1762450228.611874] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=21 ttl=52 time=8.79 ms
+[1762450229.614785] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=22 ttl=52 time=10.6 ms
+[1762450230.614915] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=23 ttl=52 time=8.94 ms
+[1762450231.616822] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=24 ttl=52 time=9.66 ms
+[1762450232.626749] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=25 ttl=52 time=17.6 ms
+[1762450233.619963] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=26 ttl=52 time=8.83 ms
+[1762450234.621339] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=27 ttl=52 time=9.06 ms
+[1762450235.643783] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=28 ttl=52 time=30.1 ms
+[1762450236.623985] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=29 ttl=52 time=8.82 ms
+[1762450237.626751] 64 bytes from 104.26.2.175 (104.26.2.175): icmp_seq=30 ttl=52 time=10.5 ms
+
+--- jetpunk.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 8.568/17.711/51.780/13.360 ms

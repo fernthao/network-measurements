@@ -1,0 +1,15 @@
+{"date":["Thu, 06 Nov 2025 20:09:36 GMT"],
+"content-type":["text/html"],
+"server":["cloudflare"],
+"cf-ray":["99a73ac2d8bbd130-ORD"],
+"cf-cache-status":["HIT"],
+"age":["107328"],
+"last-modified":["Wed, 05 Nov 2025 14:01:34 GMT"],
+"strict-transport-security":["max-age=31536000"],
+"surrogate-control":["max-age=432000"],
+"surrogate-key":["braiins.com 5e5ee6f9b325a6509259421f pageId:61bd30f190761b4422a66334 61bd30f190761b3880a6633e"],
+"x-lambda-id":["9799eef2-81c8-46a8-affd-706c9f8274f0"],
+"vary":["Accept-Encoding"],
+"set-cookie":["_cfuvid=paMZsy5AmVjxiqr2FOIjLR5xNLN4ZccVke_MQqgtpM8-1762459776517-0.0.1.1-604800000; path=/; domain=.braiins.com; HttpOnly; Secure; SameSite=None"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

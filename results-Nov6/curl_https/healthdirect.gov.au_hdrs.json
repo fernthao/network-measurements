@@ -1,0 +1,15 @@
+{"content-type":["text/html; charset=utf-8"],
+"content-length":["58498"],
+"connection":["keep-alive"],
+"x-cache-status":["HIT"],
+"cache-control":["public, max-age=600, stale-if-error, stale-while-revalidate=600"],
+"content-security-policy":["frame-ancestors 'self' https://nch-dev-healthdirect.crm6.dynamics.com https://nch-healthdirect.crm6.dynamics.com https://nch-test-healthdirect.crm6.dynamics.com https://nch-trn-healthdirect.crm6.dynamics.com"],
+"strict-transport-security":["max-age=63072000;"],
+"date":["Thu, 06 Nov 2025 19:07:24 GMT"],
+"etag":["W/\"e482-joFQPYiV71qiv/qOjG24ZdoJ/4A\""],
+"x-cache":["Hit from cloudfront"],
+"via":["1.1 b772d31cbb19e6d6da6183aa8ab1bc20.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P6"],
+"x-amz-cf-id":["MDnfpv81-g1P-tUS1r3BQaCPa2qEDNbichd8PNVFhFvGNUfrhKHBFA=="],
+"age":["2"]
+}

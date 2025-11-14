@@ -1,0 +1,12 @@
+{"date":["Thu, 06 Nov 2025 22:08:57 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"cache-control":["no-cache, must-revalidate"],
+"expires":["Mon, 27 Jul 2011 07:08:02 GMT"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nc%2Bp%2Fln3tdYWYpXHA%2BL71D921Tn5S2C6sNq%2FJsHH84W3UuHMLm79rWtcamsxPjVEyi%2FSRTFnIzuHPXlUMANN7UPU81BY5hfSf2KPsTDR3rYizsg%3D\"}]}"],
+"cf-cache-status":["DYNAMIC"],
+"vary":["accept-encoding"],
+"cf-ray":["99a7e9999c58170f-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

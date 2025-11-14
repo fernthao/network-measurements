@@ -1,0 +1,35 @@
+PING gq-magazine.co.uk (52.223.6.210) 56(84) bytes of data.
+[1762451461.014128] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=1 ttl=244 time=7.82 ms
+[1762451461.993327] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=2 ttl=244 time=7.83 ms
+[1762451462.994451] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=3 ttl=244 time=7.70 ms
+[1762451463.997093] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=4 ttl=244 time=8.29 ms
+[1762451465.006328] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=5 ttl=244 time=15.8 ms
+[1762451465.998539] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=6 ttl=244 time=7.77 ms
+[1762451467.016260] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=7 ttl=244 time=24.3 ms
+[1762451468.047284] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=8 ttl=244 time=54.6 ms
+[1762451469.027171] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=9 ttl=244 time=33.6 ms
+[1762451470.037031] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=10 ttl=244 time=42.5 ms
+[1762451471.008026] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=11 ttl=244 time=12.6 ms
+[1762451472.004138] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=12 ttl=244 time=7.82 ms
+[1762451473.005302] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=13 ttl=244 time=7.76 ms
+[1762451474.035198] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=14 ttl=244 time=36.6 ms
+[1762451475.019300] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=15 ttl=244 time=19.8 ms
+[1762451476.009220] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=16 ttl=244 time=9.61 ms
+[1762451477.015183] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=17 ttl=244 time=14.6 ms
+[1762451478.010201] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=18 ttl=244 time=7.69 ms
+[1762451479.012215] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=19 ttl=244 time=7.72 ms
+[1762451480.016228] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=20 ttl=244 time=9.77 ms
+[1762451481.016250] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=21 ttl=244 time=7.69 ms
+[1762451482.044122] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=22 ttl=244 time=33.5 ms
+[1762451483.028278] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=23 ttl=244 time=15.9 ms
+[1762451484.032090] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=24 ttl=244 time=18.5 ms
+[1762451485.022930] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=25 ttl=244 time=7.61 ms
+[1762451486.037239] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=26 ttl=244 time=20.0 ms
+[1762451487.026447] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=27 ttl=244 time=7.88 ms
+[1762451488.027622] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=28 ttl=244 time=7.89 ms
+[1762451489.030188] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=29 ttl=244 time=9.25 ms
+[1762451490.030376] 64 bytes from aeed6796a0f5c0317.awsglobalaccelerator.com (52.223.6.210): icmp_seq=30 ttl=244 time=7.88 ms
+
+--- gq-magazine.co.uk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29037ms
+rtt min/avg/max/mdev = 7.614/16.010/54.629/12.132 ms

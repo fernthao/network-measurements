@@ -1,0 +1,33 @@
+PING google.az (172.217.1.100) 56(84) bytes of data.
+[1762447544.908443] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=1 ttl=114 time=14.1 ms
+[1762447545.909631] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=2 ttl=114 time=41.9 ms
+[1762447547.902290] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=4 ttl=114 time=14.1 ms
+[1762447548.903838] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=5 ttl=114 time=14.2 ms
+[1762447549.913641] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=6 ttl=114 time=22.4 ms
+[1762447550.907137] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=7 ttl=114 time=14.2 ms
+[1762447551.913521] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=8 ttl=114 time=19.1 ms
+[1762447553.918286] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=10 ttl=114 time=14.2 ms
+[1762447554.919616] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=11 ttl=114 time=14.0 ms
+[1762447555.934468] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=12 ttl=114 time=27.6 ms
+[1762447556.922958] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=13 ttl=114 time=14.2 ms
+[1762447557.952683] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=14 ttl=114 time=42.4 ms
+[1762447558.935523] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=15 ttl=114 time=23.5 ms
+[1762447559.930479] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=16 ttl=114 time=16.7 ms
+[1762447560.929930] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=17 ttl=114 time=14.1 ms
+[1762447561.931271] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=18 ttl=114 time=14.0 ms
+[1762447562.932634] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=19 ttl=114 time=14.1 ms
+[1762447563.934023] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=20 ttl=114 time=14.1 ms
+[1762447564.936524] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=21 ttl=114 time=15.2 ms
+[1762447565.936928] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=22 ttl=114 time=14.1 ms
+[1762447566.941556] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=23 ttl=114 time=17.3 ms
+[1762447567.967648] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=24 ttl=114 time=41.8 ms
+[1762447568.942063] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=25 ttl=114 time=14.1 ms
+[1762447569.950574] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=26 ttl=114 time=21.3 ms
+[1762447570.945596] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=27 ttl=114 time=14.8 ms
+[1762447571.946904] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=28 ttl=114 time=14.1 ms
+[1762447572.948215] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=29 ttl=114 time=14.1 ms
+[1762447573.949647] 64 bytes from mia09s17-in-f4.1e100.net (172.217.1.100): icmp_seq=30 ttl=114 time=14.1 ms
+
+--- google.az ping statistics ---
+30 packets transmitted, 28 received, 6.66667% packet loss, time 29069ms
+rtt min/avg/max/mdev = 14.001/18.914/42.408/8.707 ms

@@ -1,0 +1,18 @@
+{"date":["Thu, 06 Nov 2025 22:35:01 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"vary":["Accept-Encoding"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"x-nginx-cache-status":["HIT"],
+"x-server-powered-by":["Engintron"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=15nGUOzYJMZGeV%2FIdZSpFrIKIL0IIOAXci8x5orkTHMDdQ5m80%2F2WEa1VoD4J0cg9bgZqIdHkjx9quBn6KcLy56W7jOhVSETNfELHoPffeFesw%3D%3D\"}]}"],
+"x-varnish":["960105819"],
+"age":["0"],
+"via":["1.1 varnish (Varnish/6.6)"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["ci_diariopanorama_publica=a%3A0%3A%7B%7D; Path=/; Domain=diariopanorama.com; Max-Age=0; Expires=Thu, 07 Nov 2024 08:33:46 GMT","ci_diariopanorama_publica=AmQEagFgADtUeVYmUWpQZwcxBTsEIgZ%2FBzUFJgp1WTUFOlY4VFhSbF0%2BAnRQP1QmVDgBMVFiBDhXc1dlBGJTYFw4BTRaZQVkVWRXM1M1VzgCNARnAWIAMFRgVmRRNFBvBzEFMQRmBmkHZgVlCmVZZAVkVmJUZlI2XTsCdFA%2FVCZUOAEzUWAEOFdzVzoEcFMGXGoFMVoyBXJVYFckU3NXIgI%2BBCMBbwAwVDZWb1FyUGcHNQUzBC4GNQdjBXsKN1lkBWxWeFQ2UjVdYgJ0UD9UJlQ4ATNRYAQ4V3NXJgRzUzxceQUKWjcFZ1VgVzlTdFciAj4EIwFvADBUM1ZkUWpQdAdMBW4EegZlBzwFOQpnWXMFYFZ4VDdSJV1yAgFQbVQ7VGYBbVEnBHFXcVcdBFRTeVw6BWVaeAUwVT5Xd1NXV2kCawRmAWEAOlQiVi1RZlBiBygFIQRBBnwHIAU5CmNZCwUwVjRUTFJsXS4CeVAxVGZUNQEsUWMENFdxV3sES1MRXF8FGFoaBSxVJVc7U2lXawJgBHABEgBkVGFWPlE%2FUH8HIQVCBGgGfgc%2FBTgKY1lzBWRWZlQ%2BUitdagJ4UDRUe1QyASJRAwRjVzdXMgRyUzBcJAVgWmUFN1UrV2RTNlciAj4EIwFvADBUMVZvUXJQOgdgBXIEdAZTBzEFNgpyWTUFI1Y%2FVHNSfF14Am1QbVRvVDMBNVFmBDBXZVdlBDhTbVw5BWNabQVzVT9XblM6VyICcAQjATAAc1RdVjFRMVAiB2AFIwQ7Bn8HagVlCjxZfgV3Vm1Ueg%3D%3D; Path=/; Domain=diariopanorama.com; Max-Age=18000; Expires=Fri, 07 Nov 2025 03:33:46 GMT"],
+"cf-ray":["99a80fc63cd70008-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

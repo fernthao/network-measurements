@@ -1,0 +1,1 @@
+traceroute6: zetaglobal.net: No address associated with hostname

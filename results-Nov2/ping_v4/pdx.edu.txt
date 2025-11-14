@@ -1,0 +1,5 @@
+PING pdx.edu (131.252.110.30) 56(84) bytes of data.
+
+--- pdx.edu ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29695ms
+

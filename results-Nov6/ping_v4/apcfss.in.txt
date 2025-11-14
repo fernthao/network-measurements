@@ -1,0 +1,35 @@
+PING apcfss.in (18.245.86.3) 56(84) bytes of data.
+[1762455553.058124] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=1 ttl=237 time=109 ms
+[1762455554.026186] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=2 ttl=237 time=109 ms
+[1762455555.030082] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=3 ttl=237 time=113 ms
+[1762455556.027385] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=4 ttl=237 time=109 ms
+[1762455557.027767] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=5 ttl=237 time=109 ms
+[1762455558.028238] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=6 ttl=237 time=109 ms
+[1762455559.044098] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=7 ttl=237 time=124 ms
+[1762455560.029614] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=8 ttl=237 time=109 ms
+[1762455561.029582] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=9 ttl=237 time=109 ms
+[1762455562.030597] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=10 ttl=237 time=109 ms
+[1762455563.031409] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=11 ttl=237 time=109 ms
+[1762455564.032508] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=12 ttl=237 time=109 ms
+[1762455565.042149] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=13 ttl=237 time=118 ms
+[1762455566.044054] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=14 ttl=237 time=120 ms
+[1762455567.034542] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=15 ttl=237 time=109 ms
+[1762455568.034442] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=16 ttl=237 time=109 ms
+[1762455569.049174] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=17 ttl=237 time=122 ms
+[1762455570.036204] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=18 ttl=237 time=109 ms
+[1762455571.145865] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=19 ttl=237 time=218 ms
+[1762455572.064991] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=20 ttl=237 time=137 ms
+[1762455573.066229] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=21 ttl=237 time=138 ms
+[1762455574.046907] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=22 ttl=237 time=119 ms
+[1762455575.044061] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=23 ttl=237 time=115 ms
+[1762455576.038329] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=24 ttl=237 time=109 ms
+[1762455577.038620] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=25 ttl=237 time=109 ms
+[1762455578.072178] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=26 ttl=237 time=142 ms
+[1762455579.039261] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=27 ttl=237 time=109 ms
+[1762455580.039455] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=28 ttl=237 time=109 ms
+[1762455581.045954] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=29 ttl=237 time=115 ms
+[1762455582.052089] 64 bytes from server-18-245-86-3.fra60.r.cloudfront.net (18.245.86.3): icmp_seq=30 ttl=237 time=121 ms
+
+--- apcfss.in ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29014ms
+rtt min/avg/max/mdev = 108.517/118.391/218.313/20.768 ms

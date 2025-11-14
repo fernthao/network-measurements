@@ -1,0 +1,35 @@
+PING um.dk (104.18.23.161) 56(84) bytes of data.
+[1762061052.027880] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=1 ttl=52 time=8.95 ms
+[1762061053.017908] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=2 ttl=52 time=12.6 ms
+[1762061054.016035] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=3 ttl=52 time=8.67 ms
+[1762061055.018501] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=4 ttl=52 time=8.95 ms
+[1762061056.019553] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=5 ttl=52 time=8.75 ms
+[1762061057.021733] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=6 ttl=52 time=8.87 ms
+[1762061058.022806] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=7 ttl=52 time=8.73 ms
+[1762061059.025099] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=8 ttl=52 time=8.85 ms
+[1762061060.026226] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=9 ttl=52 time=8.73 ms
+[1762061061.032868] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=10 ttl=52 time=13.2 ms
+[1762061062.030139] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=11 ttl=52 time=8.85 ms
+[1762061063.031228] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=12 ttl=52 time=8.70 ms
+[1762061064.033616] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=13 ttl=52 time=9.02 ms
+[1762061065.034647] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=14 ttl=52 time=8.69 ms
+[1762061066.036899] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=15 ttl=52 time=8.80 ms
+[1762061067.038050] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=16 ttl=52 time=8.77 ms
+[1762061068.039405] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=17 ttl=52 time=8.92 ms
+[1762061069.040406] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=18 ttl=52 time=8.60 ms
+[1762061070.053950] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=19 ttl=52 time=20.1 ms
+[1762061071.044918] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=20 ttl=52 time=9.64 ms
+[1762061072.063822] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=21 ttl=52 time=26.6 ms
+[1762061073.047973] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=22 ttl=52 time=8.66 ms
+[1762061074.050066] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=23 ttl=52 time=8.65 ms
+[1762061075.058842] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=24 ttl=52 time=15.4 ms
+[1762061076.054073] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=25 ttl=52 time=8.74 ms
+[1762061077.055350] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=26 ttl=52 time=8.79 ms
+[1762061078.073870] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=27 ttl=52 time=26.1 ms
+[1762061079.057862] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=28 ttl=52 time=8.57 ms
+[1762061080.059841] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=29 ttl=52 time=8.59 ms
+[1762061081.062172] 64 bytes from 104.18.23.161 (104.18.23.161): icmp_seq=30 ttl=52 time=8.92 ms
+
+--- um.dk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 8.568/10.847/26.570/4.816 ms

@@ -1,0 +1,17 @@
+{"content-type":["text/html; charset=utf-8"],
+"content-length":["404992"],
+"date":["Thu, 06 Nov 2025 19:33:12 GMT"],
+"vary":["Accept-Encoding"],
+"strict-transport-security":["max-age=63072000; includeSubdomains; preload"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["DENY"],
+"x-xss-protection":["1; mode=block"],
+"content-security-policy":["default-src 'self';             script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.googletagmanager.com https://tagmanager.google.com             https://connect.facebook.net https://consent.trustarc.com/ https://maps.googleapis.com/ https://*.browser-intake-datadoghq.com/ https://global.oktacdn.com https://googleads.g.doubleclick.net https://www.googleadservices.com/ https://*.google-analytics.com bat.bing.com tracking.listhub.net *.listtrac.com https://www.datadoghq-browser-agent.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ live.rezync.com rfihub.com cdn.boomtrain.com i.liadm.com *.adara.com *.yieldoptimizer.com *.bkrtx.com https://sb.scorecardresearch.com https://c.amazon-adsystem.com https://ara.paa-reporting-advertising.amazon/ https://s.amazon-adsystem.com/ https://unpkg.com/web-vitals@5.0.1/dist/web-vitals.iife.js ;              frame-src 'self' *;             frame-ancestors 'self' boost-coldwellbanker.homespotter.com coldwellbanker.homespotter.com;             base-uri 'self';             font-src 'self' https: data:;             img-src * 'self' data: https;             worker-src blob:;             connect-src 'self' https://*.launchdarkly.com https://maps.googleapis.com/ https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.browser-intake-datadoghq.com/  https://www.googleadservices.com/ *.coldwellbanker.com *.anywhere.re *.trustarc.com https://global.oktacdn.com https://stats.g.doubleclick.net bat.bing.com *.facebook.com tracking.listhub.net *.listtrac.com live.rezync.com rfihub.com cdn.boomtrain.com i.liadm.com *.adara.com *.yieldoptimizer.com *.bkrtx.com https://www.datadoghq-browser-agent.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/' *.googlesyndication.com https://www.google.com https://ara.paa-reporting-advertising.amazon/ https://s.amazon-adsystem.com/ https://unpkg.com/web-vitals@5.0.1/dist/web-vitals.iife.js ;             script-src-attr 'none' ;             style-src 'self' https: 'unsafe-inline';             upgrade-insecure-requests;"],
+"x-powered-by":["Next.js"],
+"etag":["\"aumvpgvcxb8ogo\""],
+"cache-control":["private, no-cache, no-store, max-age=0, must-revalidate"],
+"x-cache":["Miss from cloudfront"],
+"via":["1.1 43303debe5af04e992ecf7a1bdf70506.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P6"],
+"x-amz-cf-id":["pfqj1-YHX1XQRbkYHZDCqlkhSjmUw7XowCMGoPaI1A-39_FvOhxPUA=="]
+}

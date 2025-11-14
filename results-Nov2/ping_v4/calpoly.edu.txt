@@ -1,0 +1,35 @@
+PING calpoly.edu (23.185.0.1) 56(84) bytes of data.
+[1762052112.521770] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=1 ttl=53 time=8.36 ms
+[1762052113.518018] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=2 ttl=53 time=18.9 ms
+[1762052114.508427] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=3 ttl=53 time=8.09 ms
+[1762052115.509897] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=4 ttl=53 time=8.16 ms
+[1762052116.511249] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=5 ttl=53 time=8.05 ms
+[1762052117.512575] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=6 ttl=53 time=7.98 ms
+[1762052118.514024] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=7 ttl=53 time=8.13 ms
+[1762052119.515198] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=8 ttl=53 time=7.98 ms
+[1762052120.516569] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=9 ttl=53 time=8.10 ms
+[1762052121.517956] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=10 ttl=53 time=8.06 ms
+[1762052122.519207] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=11 ttl=53 time=8.05 ms
+[1762052123.520368] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=12 ttl=53 time=7.91 ms
+[1762052124.521785] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=13 ttl=53 time=8.10 ms
+[1762052125.523191] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=14 ttl=53 time=8.09 ms
+[1762052126.524732] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=15 ttl=53 time=8.23 ms
+[1762052127.526063] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=16 ttl=53 time=8.04 ms
+[1762052128.527321] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=17 ttl=53 time=8.07 ms
+[1762052129.528726] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=18 ttl=53 time=8.12 ms
+[1762052130.537137] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=19 ttl=53 time=15.1 ms
+[1762052131.549912] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=20 ttl=53 time=26.5 ms
+[1762052132.542005] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=21 ttl=53 time=16.8 ms
+[1762052133.535441] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=22 ttl=53 time=8.03 ms
+[1762052134.552083] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=23 ttl=53 time=23.2 ms
+[1762052135.538245] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=24 ttl=53 time=7.87 ms
+[1762052136.544046] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=25 ttl=53 time=12.6 ms
+[1762052137.541649] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=26 ttl=53 time=8.30 ms
+[1762052138.542935] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=27 ttl=53 time=8.05 ms
+[1762052139.544172] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=28 ttl=53 time=7.98 ms
+[1762052140.545500] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=29 ttl=53 time=8.14 ms
+[1762052141.546891] 64 bytes from 23.185.0.1 (23.185.0.1): icmp_seq=30 ttl=53 time=8.13 ms
+
+--- calpoly.edu ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 7.873/10.236/26.462/4.799 ms

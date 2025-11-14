@@ -1,0 +1,35 @@
+PING swarthmore.edu (130.58.11.29) 56(84) bytes of data.
+[1762054530.003220] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=1 ttl=243 time=20.4 ms
+[1762054530.959699] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=2 ttl=243 time=20.2 ms
+[1762054531.960915] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=3 ttl=243 time=20.0 ms
+[1762054532.962343] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=4 ttl=243 time=20.1 ms
+[1762054533.963840] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=5 ttl=243 time=20.2 ms
+[1762054534.965203] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=6 ttl=243 time=20.1 ms
+[1762054535.966584] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=7 ttl=243 time=20.1 ms
+[1762054536.967662] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=8 ttl=243 time=19.9 ms
+[1762054537.967848] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=9 ttl=243 time=19.9 ms
+[1762054538.970064] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=10 ttl=243 time=20.1 ms
+[1762054539.971460] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=11 ttl=243 time=20.1 ms
+[1762054540.972588] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=12 ttl=243 time=19.9 ms
+[1762054541.974952] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=13 ttl=243 time=20.2 ms
+[1762054542.976196] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=14 ttl=243 time=20.0 ms
+[1762054543.977555] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=15 ttl=243 time=20.0 ms
+[1762054544.978933] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=16 ttl=243 time=20.1 ms
+[1762054545.980298] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=17 ttl=243 time=20.1 ms
+[1762054546.981638] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=18 ttl=243 time=20.0 ms
+[1762054547.982891] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=19 ttl=243 time=20.0 ms
+[1762054548.984476] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=20 ttl=243 time=20.3 ms
+[1762054549.985826] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=21 ttl=243 time=20.0 ms
+[1762054550.987544] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=22 ttl=243 time=20.4 ms
+[1762054551.988899] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=23 ttl=243 time=20.1 ms
+[1762054552.990230] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=24 ttl=243 time=20.0 ms
+[1762054553.991556] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=25 ttl=243 time=20.0 ms
+[1762054554.992912] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=26 ttl=243 time=20.0 ms
+[1762054555.994633] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=27 ttl=243 time=20.4 ms
+[1762054556.996056] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=28 ttl=243 time=20.1 ms
+[1762054557.997630] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=29 ttl=243 time=20.2 ms
+[1762054558.998944] 64 bytes from panopto.swarthmore.edu (130.58.11.29): icmp_seq=30 ttl=243 time=20.0 ms
+
+--- swarthmore.edu ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 19.880/20.097/20.447/0.137 ms

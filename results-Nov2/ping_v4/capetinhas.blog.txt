@@ -1,0 +1,35 @@
+PING capetinhas.blog (104.21.8.92) 56(84) bytes of data.
+[1762049320.661639] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=1 ttl=52 time=8.29 ms
+[1762049321.652862] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=2 ttl=52 time=11.8 ms
+[1762049322.650464] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=3 ttl=52 time=8.22 ms
+[1762049323.651969] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=4 ttl=52 time=8.04 ms
+[1762049324.654951] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=5 ttl=52 time=9.50 ms
+[1762049325.696122] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=6 ttl=52 time=48.6 ms
+[1762049326.657438] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=7 ttl=52 time=8.03 ms
+[1762049327.659046] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=8 ttl=52 time=8.15 ms
+[1762049328.660618] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=9 ttl=52 time=8.19 ms
+[1762049329.662409] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=10 ttl=52 time=8.32 ms
+[1762049330.663701] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=11 ttl=52 time=8.03 ms
+[1762049331.665376] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=12 ttl=52 time=8.25 ms
+[1762049332.693079] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=13 ttl=52 time=34.2 ms
+[1762049333.668666] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=14 ttl=52 time=8.17 ms
+[1762049334.670662] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=15 ttl=52 time=8.15 ms
+[1762049335.672251] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=16 ttl=52 time=8.19 ms
+[1762049336.692124] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=17 ttl=52 time=26.4 ms
+[1762049337.675491] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=18 ttl=52 time=8.00 ms
+[1762049338.676920] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=19 ttl=52 time=8.17 ms
+[1762049339.678734] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=20 ttl=52 time=8.37 ms
+[1762049340.680974] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=21 ttl=52 time=8.77 ms
+[1762049341.682066] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=22 ttl=52 time=8.68 ms
+[1762049342.694995] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=23 ttl=52 time=19.6 ms
+[1762049343.685528] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=24 ttl=52 time=8.07 ms
+[1762049344.686991] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=25 ttl=52 time=8.09 ms
+[1762049345.688452] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=26 ttl=52 time=8.07 ms
+[1762049346.689797] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=27 ttl=52 time=7.94 ms
+[1762049347.690993] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=28 ttl=52 time=7.94 ms
+[1762049348.692707] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=29 ttl=52 time=8.33 ms
+[1762049349.694117] 64 bytes from 104.21.8.92 (104.21.8.92): icmp_seq=30 ttl=52 time=8.18 ms
+
+--- capetinhas.blog ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 7.939/11.561/48.642/9.037 ms

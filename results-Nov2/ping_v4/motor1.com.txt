@@ -1,0 +1,5 @@
+PING motor1.com (44.208.130.138) 56(84) bytes of data.
+
+--- motor1.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29672ms
+

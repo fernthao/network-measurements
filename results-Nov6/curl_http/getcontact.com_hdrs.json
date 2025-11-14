@@ -1,0 +1,14 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 18:51:50 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"set-cookie":["accessToken=mh48v7pk79het808veedqdjn30; path=/; secure; HttpOnly; SameSite=Strict","lang=en; expires=Thu, 13-Nov-2025 18:51:50 GMT; Max-Age=604800; path=/; domain=getcontact.com; secure; HttpOnly; SameSite=Strict"],
+"expires":["Thu, 19 Nov 1981 08:52:00 GMT"],
+"cache-control":["no-store, no-cache, must-revalidate"],
+"pragma":["no-cache"],
+"x-frame-options":["deny"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"strict-transport-security":["max-age=31536000; includeSubDomains; preload"],
+"via":["1.1 google"],
+"alt-svc":["h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"]
+}

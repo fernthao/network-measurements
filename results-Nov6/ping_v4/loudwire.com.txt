@@ -1,0 +1,35 @@
+PING loudwire.com (23.45.46.228) 56(84) bytes of data.
+[1762466854.433580] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=1 ttl=52 time=23.1 ms
+[1762466855.409147] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=2 ttl=52 time=14.3 ms
+[1762466856.410838] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=3 ttl=52 time=14.3 ms
+[1762466857.412326] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=4 ttl=52 time=14.1 ms
+[1762466858.416494] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=5 ttl=52 time=16.8 ms
+[1762466859.414969] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=6 ttl=52 time=14.0 ms
+[1762466860.420461] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=7 ttl=52 time=18.0 ms
+[1762466861.418756] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=8 ttl=52 time=14.9 ms
+[1762466862.423584] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=9 ttl=52 time=18.4 ms
+[1762466863.426474] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=10 ttl=52 time=19.5 ms
+[1762466864.422350] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=11 ttl=52 time=14.2 ms
+[1762466865.424009] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=12 ttl=52 time=14.2 ms
+[1762466866.440502] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=13 ttl=52 time=29.2 ms
+[1762466867.426942] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=14 ttl=52 time=14.1 ms
+[1762466868.439445] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=15 ttl=52 time=25.2 ms
+[1762466869.444593] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=16 ttl=52 time=28.7 ms
+[1762466870.450465] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=17 ttl=52 time=33.5 ms
+[1762466871.433178] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=18 ttl=52 time=14.3 ms
+[1762466872.447588] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=19 ttl=52 time=27.0 ms
+[1762466873.440441] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=20 ttl=52 time=18.5 ms
+[1762466874.437847] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=21 ttl=52 time=14.1 ms
+[1762466875.439250] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=22 ttl=52 time=14.0 ms
+[1762466876.440708] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=23 ttl=52 time=14.0 ms
+[1762466877.442380] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=24 ttl=52 time=14.2 ms
+[1762466878.444002] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=25 ttl=52 time=14.2 ms
+[1762466879.446450] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=26 ttl=52 time=15.1 ms
+[1762466880.447085] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=27 ttl=52 time=14.2 ms
+[1762466881.452532] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=28 ttl=52 time=18.0 ms
+[1762466882.450023] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=29 ttl=52 time=14.2 ms
+[1762466883.451492] 64 bytes from a23-45-46-228.deploy.static.akamaitechnologies.com (23.45.46.228): icmp_seq=30 ttl=52 time=14.1 ms
+
+--- loudwire.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 14.013/17.742/33.478/5.463 ms

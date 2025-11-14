@@ -1,0 +1,35 @@
+PING codeplex.com (20.76.201.171) 56(84) bytes of data.
+[1762047727.911561] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=1 ttl=101 time=103 ms
+[1762047728.879968] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=2 ttl=101 time=103 ms
+[1762047729.881223] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=3 ttl=101 time=103 ms
+[1762047730.887988] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=4 ttl=101 time=108 ms
+[1762047731.884443] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=5 ttl=101 time=103 ms
+[1762047732.909137] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=6 ttl=101 time=126 ms
+[1762047733.887330] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=7 ttl=101 time=103 ms
+[1762047734.888667] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=8 ttl=101 time=103 ms
+[1762047735.937876] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=9 ttl=101 time=151 ms
+[1762047736.890971] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=10 ttl=101 time=103 ms
+[1762047737.892526] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=11 ttl=101 time=103 ms
+[1762047738.893809] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=12 ttl=101 time=103 ms
+[1762047739.895023] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=13 ttl=101 time=103 ms
+[1762047740.896265] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=14 ttl=101 time=103 ms
+[1762047741.904954] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=15 ttl=101 time=110 ms
+[1762047742.899184] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=16 ttl=101 time=103 ms
+[1762047743.900594] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=17 ttl=101 time=103 ms
+[1762047744.901778] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=18 ttl=101 time=103 ms
+[1762047745.902796] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=19 ttl=101 time=103 ms
+[1762047746.904091] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=20 ttl=101 time=103 ms
+[1762047747.909981] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=21 ttl=101 time=108 ms
+[1762047748.907890] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=22 ttl=101 time=104 ms
+[1762047749.909047] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=23 ttl=101 time=103 ms
+[1762047750.910287] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=24 ttl=101 time=103 ms
+[1762047751.911662] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=25 ttl=101 time=103 ms
+[1762047752.912857] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=26 ttl=101 time=103 ms
+[1762047753.955978] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=27 ttl=101 time=145 ms
+[1762047754.921969] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=28 ttl=101 time=110 ms
+[1762047755.919001] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=29 ttl=101 time=105 ms
+[1762047756.919365] 64 bytes from 20.76.201.171 (20.76.201.171): icmp_seq=30 ttl=101 time=103 ms
+
+--- codeplex.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 102.777/107.622/150.920/11.682 ms

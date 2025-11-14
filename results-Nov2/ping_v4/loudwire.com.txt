@@ -1,0 +1,35 @@
+PING loudwire.com (23.33.22.7) 56(84) bytes of data.
+[1762060710.576865] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=1 ttl=52 time=14.3 ms
+[1762060711.556394] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=2 ttl=52 time=14.2 ms
+[1762060712.558012] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=3 ttl=52 time=14.3 ms
+[1762060713.559363] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=4 ttl=52 time=14.1 ms
+[1762060714.560722] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=5 ttl=52 time=14.1 ms
+[1762060715.562187] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=6 ttl=52 time=14.1 ms
+[1762060716.563811] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=7 ttl=52 time=14.2 ms
+[1762060717.565244] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=8 ttl=52 time=14.1 ms
+[1762060718.566745] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=9 ttl=52 time=14.1 ms
+[1762060719.568104] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=10 ttl=52 time=14.0 ms
+[1762060720.570244] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=11 ttl=52 time=14.8 ms
+[1762060721.570633] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=12 ttl=52 time=14.1 ms
+[1762060722.572178] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=13 ttl=52 time=14.3 ms
+[1762060723.573651] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=14 ttl=52 time=14.1 ms
+[1762060724.575306] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=15 ttl=52 time=14.1 ms
+[1762060725.576945] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=16 ttl=52 time=14.2 ms
+[1762060726.580114] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=17 ttl=52 time=15.8 ms
+[1762060727.579831] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=18 ttl=52 time=14.3 ms
+[1762060728.581641] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=19 ttl=52 time=14.3 ms
+[1762060729.587024] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=20 ttl=52 time=18.1 ms
+[1762060730.586870] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=21 ttl=52 time=16.5 ms
+[1762060731.586369] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=22 ttl=52 time=14.2 ms
+[1762060732.587774] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=23 ttl=52 time=14.1 ms
+[1762060733.589232] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=24 ttl=52 time=14.2 ms
+[1762060734.603106] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=25 ttl=52 time=26.6 ms
+[1762060735.592674] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=26 ttl=52 time=14.3 ms
+[1762060736.594221] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=27 ttl=52 time=14.3 ms
+[1762060737.595646] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=28 ttl=52 time=14.1 ms
+[1762060738.597023] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=29 ttl=52 time=14.1 ms
+[1762060739.598487] 64 bytes from a23-33-22-7.deploy.static.akamaitechnologies.com (23.33.22.7): icmp_seq=30 ttl=52 time=14.2 ms
+
+--- loudwire.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 14.022/14.872/26.612/2.337 ms

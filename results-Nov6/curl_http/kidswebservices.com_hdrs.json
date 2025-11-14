@@ -1,0 +1,16 @@
+{"server":["CloudFront"],
+"date":["Thu, 06 Nov 2025 22:16:08 GMT"],
+"content-type":["text/html"],
+"content-length":["919"],
+"x-cache":["Error from cloudfront"],
+"via":["1.1 18cb903dd2c9ff38a33d79715104de0a.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P4"],
+"x-amz-cf-id":["HfD30hNEPNafJWUaQfBg4DHc4YqpKDPVvI5kMQEpklWj1SHO4BKuqQ=="],
+"x-xss-protection":["1; mode=block"],
+"x-frame-options":["DENY"],
+"referrer-policy":["strict-origin"],
+"content-security-policy":["default-src 'self'; report-uri https://o10593.ingest.sentry.io/api/5618425/security/?sentry_key=54d0c29782ec4d72b8056774cde6647a; upgrade-insecure-requests;"],
+"x-content-type-options":["nosniff"],
+"strict-transport-security":["max-age=63072000; includeSubDomains; preload"],
+"permissions-policy":["accelerometer=(), attribution-reporting=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), compute-pressure=(), display-capture=(), encrypted-media=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), otp-credentials=(), payment=(), picture-in-picture=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), storage-access=(), usb=(), web-share=(), window-management=(), xr-spatial-tracking=()"]
+}

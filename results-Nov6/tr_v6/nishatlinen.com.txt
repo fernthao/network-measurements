@@ -1,0 +1,1 @@
+traceroute6: nishatlinen.com: No address associated with hostname

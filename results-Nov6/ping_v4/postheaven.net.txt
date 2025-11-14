@@ -1,0 +1,35 @@
+PING postheaven.net (104.21.56.163) 56(84) bytes of data.
+[1762453295.293434] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=1 ttl=52 time=48.1 ms
+[1762453296.248375] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=2 ttl=52 time=16.7 ms
+[1762453297.242658] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=3 ttl=52 time=8.97 ms
+[1762453298.244655] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=4 ttl=52 time=9.54 ms
+[1762453299.245799] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=5 ttl=52 time=8.85 ms
+[1762453300.289480] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=6 ttl=52 time=51.2 ms
+[1762453301.286657] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=7 ttl=52 time=46.7 ms
+[1762453302.249850] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=8 ttl=52 time=8.80 ms
+[1762453303.256481] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=9 ttl=52 time=14.3 ms
+[1762453304.272463] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=10 ttl=52 time=28.7 ms
+[1762453305.260341] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=11 ttl=52 time=14.5 ms
+[1762453306.256356] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=12 ttl=52 time=8.72 ms
+[1762453307.309546] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=13 ttl=52 time=59.8 ms
+[1762453308.289658] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=14 ttl=52 time=38.7 ms
+[1762453309.292658] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=15 ttl=52 time=40.6 ms
+[1762453310.327357] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=16 ttl=52 time=73.3 ms
+[1762453311.264451] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=17 ttl=52 time=8.82 ms
+[1762453312.294534] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=18 ttl=52 time=37.7 ms
+[1762453313.267367] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=19 ttl=52 time=8.58 ms
+[1762453314.269500] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=20 ttl=52 time=8.77 ms
+[1762453315.271541] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=21 ttl=52 time=9.49 ms
+[1762453316.290599] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=22 ttl=52 time=26.5 ms
+[1762453317.283359] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=23 ttl=52 time=17.5 ms
+[1762453318.283593] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=24 ttl=52 time=16.0 ms
+[1762453319.290417] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=25 ttl=52 time=21.5 ms
+[1762453320.298497] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=26 ttl=52 time=27.7 ms
+[1762453321.290637] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=27 ttl=52 time=17.7 ms
+[1762453322.287685] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=28 ttl=52 time=13.6 ms
+[1762453323.292534] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=29 ttl=52 time=16.4 ms
+[1762453324.291493] 64 bytes from 104.21.56.163 (104.21.56.163): icmp_seq=30 ttl=52 time=13.6 ms
+
+--- postheaven.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 8.579/24.049/73.327/17.298 ms

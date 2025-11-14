@@ -1,0 +1,5 @@
+PING telecom.tm (95.85.120.6) 56(84) bytes of data.
+
+--- telecom.tm ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29695ms
+

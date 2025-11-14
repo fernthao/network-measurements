@@ -1,0 +1,35 @@
+PING corp.com.tw (210.68.237.129) 56(84) bytes of data.
+[1762057620.924186] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=1 ttl=106 time=181 ms
+[1762057621.530368] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=2 ttl=106 time=181 ms
+[1762057622.531211] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=3 ttl=106 time=181 ms
+[1762057623.533028] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=4 ttl=106 time=181 ms
+[1762057624.535537] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=5 ttl=106 time=181 ms
+[1762057625.536153] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=6 ttl=106 time=181 ms
+[1762057626.538327] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=7 ttl=106 time=181 ms
+[1762057627.539431] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=8 ttl=106 time=181 ms
+[1762057628.541024] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=9 ttl=106 time=181 ms
+[1762057629.542494] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=10 ttl=106 time=181 ms
+[1762057630.543376] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=11 ttl=106 time=181 ms
+[1762057631.545517] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=12 ttl=106 time=181 ms
+[1762057632.546283] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=13 ttl=106 time=181 ms
+[1762057633.548312] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=14 ttl=106 time=181 ms
+[1762057634.549132] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=15 ttl=106 time=181 ms
+[1762057635.551285] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=16 ttl=106 time=181 ms
+[1762057636.552298] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=17 ttl=106 time=181 ms
+[1762057637.553237] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=18 ttl=106 time=181 ms
+[1762057638.555024] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=19 ttl=106 time=181 ms
+[1762057639.579838] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=20 ttl=106 time=204 ms
+[1762057640.558796] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=21 ttl=106 time=181 ms
+[1762057641.560579] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=22 ttl=106 time=181 ms
+[1762057642.562656] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=23 ttl=106 time=181 ms
+[1762057643.563631] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=24 ttl=106 time=181 ms
+[1762057644.564690] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=25 ttl=106 time=181 ms
+[1762057645.568816] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=26 ttl=106 time=184 ms
+[1762057646.566777] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=27 ttl=106 time=181 ms
+[1762057647.567987] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=28 ttl=106 time=181 ms
+[1762057648.569622] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=29 ttl=106 time=182 ms
+[1762057649.571529] 64 bytes from h129-210-68-237.seed.net.tw (210.68.237.129): icmp_seq=30 ttl=106 time=182 ms
+
+--- corp.com.tw ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 180.561/181.802/203.710/4.114 ms

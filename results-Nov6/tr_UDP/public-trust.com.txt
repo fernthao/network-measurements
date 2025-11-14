@@ -1,0 +1,2 @@
+public-trust.com: No address associated with hostname
+Cannot handle "host" cmdline arg `public-trust.com' on position 1 (argc 7)

@@ -1,0 +1,18 @@
+{"date":["Thu, 06 Nov 2025 16:59:22 GMT"],
+"cache-control":["must-revalidate, no-cache, private"],
+"x-drupal-dynamic-cache":["HIT"],
+"content-language":["nl"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["SAMEORIGIN"],
+"expires":["Sun, 19 Nov 1978 05:00:00 GMT"],
+"x-consumer-id":["0f56394a-139d-4da1-88f9-2f34b7eb4179"],
+"vary":["X-Consumer-ID,Accept-Encoding"],
+"set-cookie":["language=nl; expires=Fri, 06 Nov 2026 22:23:24 GMT; Max-Age=31536000; path=/; httponly; samesite=lax","TS01e1a1fb=01a65696c7d9b6e2d90f44144c1df14c550f028bdd5a0850da33b12b2ac84dd4c70eab54a18375d6422cbbc1154d5a64348800f7d147ca2db403c13629bc5c3c6a288c83b9; Path=/; Domain=.vub.be"],
+"referrer-policy":["no-referrer-when-downgrade"],
+"content-type":["text/html; charset=UTF-8"],
+"x-varnish":["193507498"],
+"age":["0"],
+"via":["1.1 varnish (Varnish/7.1)"],
+"accept-ranges":["bytes"],
+"connection":["close"]
+}

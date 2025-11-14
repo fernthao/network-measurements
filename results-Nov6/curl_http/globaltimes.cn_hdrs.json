@@ -1,0 +1,17 @@
+{"etag":["\"5619-642f03467093f\""],
+"date":["Thu, 06 Nov 2025 17:16:19 GMT"],
+"content-type":["text/html"],
+"x-frame-options":["sameorigin"],
+"vary":["Accept-Encoding"],
+"access-control-allow-origin":["*"],
+"server":["openresty+"],
+"req-id":["00010300011c761aef18c479"],
+"cache-status":["EXPIRED"],
+"edge-cache-age":["1051"],
+"x-cache-lookup":["Cache Refresh Hit","Cache Miss"],
+"last-modified":["Thu, 06 Nov 2025 17:14:59 GMT"],
+"cache-control":["max-age=120"],
+"content-length":["22041"],
+"accept-ranges":["bytes"],
+"x-nws-log-uuid":["1253975296309212440"]
+}

@@ -1,0 +1,35 @@
+PING topicbee.net (104.21.69.19) 56(84) bytes of data.
+[1762062005.558259] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=1 ttl=52 time=8.21 ms
+[1762062006.546961] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=2 ttl=52 time=8.29 ms
+[1762062007.548496] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=3 ttl=52 time=8.26 ms
+[1762062008.550239] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=4 ttl=52 time=8.39 ms
+[1762062009.551771] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=5 ttl=52 time=8.25 ms
+[1762062010.552886] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=6 ttl=52 time=7.91 ms
+[1762062011.554139] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=7 ttl=52 time=7.99 ms
+[1762062012.556256] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=8 ttl=52 time=8.86 ms
+[1762062013.556753] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=9 ttl=52 time=8.19 ms
+[1762062014.558224] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=10 ttl=52 time=8.16 ms
+[1762062015.563720] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=11 ttl=52 time=12.1 ms
+[1762062016.561268] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=12 ttl=52 time=8.27 ms
+[1762062017.562928] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=13 ttl=52 time=8.24 ms
+[1762062018.564539] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=14 ttl=52 time=8.29 ms
+[1762062019.566065] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=15 ttl=52 time=8.09 ms
+[1762062020.567703] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=16 ttl=52 time=8.22 ms
+[1762062021.569221] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=17 ttl=52 time=8.07 ms
+[1762062022.570588] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=18 ttl=52 time=8.06 ms
+[1762062023.572240] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=19 ttl=52 time=8.14 ms
+[1762062024.573802] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=20 ttl=52 time=8.10 ms
+[1762062025.575535] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=21 ttl=52 time=8.33 ms
+[1762062026.577242] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=22 ttl=52 time=8.27 ms
+[1762062027.578977] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=23 ttl=52 time=8.30 ms
+[1762062028.580764] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=24 ttl=52 time=8.36 ms
+[1762062029.582537] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=25 ttl=52 time=8.30 ms
+[1762062030.584050] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=26 ttl=52 time=8.16 ms
+[1762062031.585714] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=27 ttl=52 time=8.29 ms
+[1762062032.587462] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=28 ttl=52 time=8.34 ms
+[1762062033.588895] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=29 ttl=52 time=8.13 ms
+[1762062034.590336] 64 bytes from 104.21.69.19 (104.21.69.19): icmp_seq=30 ttl=52 time=8.07 ms
+
+--- topicbee.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 7.907/8.353/12.099/0.714 ms

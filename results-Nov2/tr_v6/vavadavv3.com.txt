@@ -1,0 +1,1 @@
+traceroute6: vavadavv3.com: Temporary failure in name resolution

@@ -1,0 +1,35 @@
+PING betmexico.mx (3.160.22.112) 56(84) bytes of data.
+[1762450963.539969] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=1 ttl=243 time=5.97 ms
+[1762450964.516169] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=2 ttl=243 time=6.82 ms
+[1762450965.579342] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=3 ttl=243 time=68.8 ms
+[1762450966.585270] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=4 ttl=243 time=73.7 ms
+[1762450967.565201] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=5 ttl=243 time=51.6 ms
+[1762450968.524445] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=6 ttl=243 time=8.42 ms
+[1762450969.529061] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=7 ttl=243 time=11.1 ms
+[1762450970.525501] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=8 ttl=243 time=5.99 ms
+[1762450971.556217] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=9 ttl=243 time=35.4 ms
+[1762450972.534089] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=10 ttl=243 time=11.7 ms
+[1762450973.530429] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=11 ttl=243 time=5.80 ms
+[1762450974.535416] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=12 ttl=243 time=9.59 ms
+[1762450975.536082] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=13 ttl=243 time=8.33 ms
+[1762450976.535570] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=14 ttl=243 time=6.06 ms
+[1762450977.552460] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=15 ttl=243 time=21.5 ms
+[1762450978.538843] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=16 ttl=243 time=6.06 ms
+[1762450979.540143] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=17 ttl=243 time=5.91 ms
+[1762450980.541468] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=18 ttl=243 time=5.95 ms
+[1762450981.542563] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=19 ttl=243 time=5.80 ms
+[1762450982.564233] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=20 ttl=243 time=25.2 ms
+[1762450983.547646] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=21 ttl=243 time=7.06 ms
+[1762450984.564114] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=22 ttl=243 time=22.1 ms
+[1762450985.575175] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=23 ttl=243 time=31.6 ms
+[1762450986.555101] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=24 ttl=243 time=9.58 ms
+[1762450987.553493] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=25 ttl=243 time=6.04 ms
+[1762450988.554645] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=26 ttl=243 time=5.79 ms
+[1762450989.563198] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=27 ttl=243 time=13.2 ms
+[1762450990.557470] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=28 ttl=243 time=5.93 ms
+[1762450991.602216] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=29 ttl=243 time=49.3 ms
+[1762450992.569275] 64 bytes from server-3-160-22-112.cmh68.r.cloudfront.net (3.160.22.112): icmp_seq=30 ttl=243 time=14.7 ms
+
+--- betmexico.mx ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 5.792/18.160/73.665/18.844 ms

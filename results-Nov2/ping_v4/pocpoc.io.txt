@@ -1,0 +1,35 @@
+PING pocpoc.io (104.26.15.167) 56(84) bytes of data.
+[1762057253.892024] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=1 ttl=52 time=8.85 ms
+[1762057254.881884] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=2 ttl=52 time=11.4 ms
+[1762057255.880969] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=3 ttl=52 time=8.69 ms
+[1762057256.890910] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=4 ttl=52 time=17.5 ms
+[1762057257.883990] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=5 ttl=52 time=8.75 ms
+[1762057258.886102] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=6 ttl=52 time=8.89 ms
+[1762057259.887333] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=7 ttl=52 time=8.94 ms
+[1762057260.888728] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=8 ttl=52 time=8.92 ms
+[1762057261.890065] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=9 ttl=52 time=8.89 ms
+[1762057262.891211] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=10 ttl=52 time=8.81 ms
+[1762057263.893368] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=11 ttl=52 time=8.79 ms
+[1762057264.895685] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=12 ttl=52 time=8.87 ms
+[1762057265.896822] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=13 ttl=52 time=8.88 ms
+[1762057266.898169] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=14 ttl=52 time=8.91 ms
+[1762057267.899157] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=15 ttl=52 time=8.68 ms
+[1762057268.902782] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=16 ttl=52 time=10.4 ms
+[1762057269.902912] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=17 ttl=52 time=8.78 ms
+[1762057270.905023] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=18 ttl=52 time=8.75 ms
+[1762057271.907649] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=19 ttl=52 time=8.81 ms
+[1762057272.911723] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=20 ttl=52 time=11.9 ms
+[1762057273.908782] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=21 ttl=52 time=8.74 ms
+[1762057274.913658] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=22 ttl=52 time=11.8 ms
+[1762057275.930920] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=23 ttl=52 time=26.8 ms
+[1762057276.913864] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=24 ttl=52 time=8.73 ms
+[1762057277.918911] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=25 ttl=52 time=11.7 ms
+[1762057278.918106] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=26 ttl=52 time=8.85 ms
+[1762057279.919373] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=27 ttl=52 time=8.87 ms
+[1762057280.920009] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=28 ttl=52 time=8.48 ms
+[1762057281.921905] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=29 ttl=52 time=8.79 ms
+[1762057282.923584] 64 bytes from 104.26.15.167 (104.26.15.167): icmp_seq=30 ttl=52 time=8.60 ms
+
+--- pocpoc.io ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.477/10.123/26.815/3.578 ms

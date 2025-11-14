@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 19:32:24 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"x-server":["02"],
+"x-cache":["CMS"],
+"content-encoding":["gzip"],
+"content-security-policy":["base-uri https://www.uni-jena.de; frame-ancestors *.uni-jena.de blupassionsystem.de; form-action 'self' *.readspeaker.com; upgrade-insecure-requests; default-src 'none'; connect-src 'self' *.uni-jena.de *.readspeaker.com; font-src 'self' *.uni-jena.de data:; frame-src *; img-src 'self' *.uni-jena.de; manifest-src https://www.uni-jena.de; media-src 'self' *.uni-jena.de; script-src 'self' *.uni-jena.de *.readspeaker.com; style-src 'self' 'unsafe-inline' *.uni-jena.de *.readspeaker.com;"],
+"strict-transport-security":["max-age=31536000"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["no-referrer-when-downgrade"],
+"permissions-policy":["camera=(), microphone=(), midi=(), usb=(), geolocation=(), gyroscope=(), payment=(), interest-cohort=()"],
+"x-status":["HIT"],
+"alt-svc":["h3=\":443\"; ma=86400, h3-29=\":443\"; ma=86400, h3-27=\":443; ma=86400"],
+"x-zone":["Content"]
+}

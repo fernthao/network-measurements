@@ -1,0 +1,35 @@
+PING hosting.cl (201.148.105.100) 56(84) bytes of data.
+[1762058875.185812] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=1 ttl=46 time=234 ms
+[1762058875.574748] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=2 ttl=46 time=309 ms
+[1762058876.497354] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=3 ttl=46 time=230 ms
+[1762058877.499467] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=4 ttl=46 time=230 ms
+[1762058878.503816] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=5 ttl=46 time=233 ms
+[1762058879.501536] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=6 ttl=46 time=230 ms
+[1762058880.503433] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=7 ttl=46 time=230 ms
+[1762058881.504195] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=8 ttl=46 time=230 ms
+[1762058882.527794] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=9 ttl=46 time=251 ms
+[1762058883.507643] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=10 ttl=46 time=230 ms
+[1762058884.509497] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=11 ttl=46 time=230 ms
+[1762058885.511723] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=12 ttl=46 time=230 ms
+[1762058886.512685] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=13 ttl=46 time=230 ms
+[1762058887.513593] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=14 ttl=46 time=230 ms
+[1762058888.519820] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=15 ttl=46 time=234 ms
+[1762058889.517000] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=16 ttl=46 time=230 ms
+[1762058890.518819] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=17 ttl=46 time=231 ms
+[1762058891.519643] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=18 ttl=46 time=230 ms
+[1762058892.561989] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=19 ttl=46 time=270 ms
+[1762058893.523073] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=20 ttl=46 time=230 ms
+[1762058894.525977] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=21 ttl=46 time=232 ms
+[1762058895.524874] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=22 ttl=46 time=230 ms
+[1762058896.526656] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=23 ttl=46 time=230 ms
+[1762058897.529899] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=24 ttl=46 time=231 ms
+[1762058898.529906] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=25 ttl=46 time=230 ms
+[1762058899.531838] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=26 ttl=46 time=230 ms
+[1762058900.532687] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=27 ttl=46 time=230 ms
+[1762058901.533775] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=28 ttl=46 time=230 ms
+[1762058902.535443] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=29 ttl=46 time=230 ms
+[1762058903.537222] 64 bytes from ip-100-36-241.dedicados.cl (201.148.105.100): icmp_seq=30 ttl=46 time=230 ms
+
+--- hosting.cl ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 229.503/234.937/308.511/15.869 ms

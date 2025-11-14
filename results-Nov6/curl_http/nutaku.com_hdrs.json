@@ -1,0 +1,11 @@
+{"date":["Thu, 06 Nov 2025 20:45:03 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"set-cookie":["route=1762461904.329.34.614051|97956b72bfbf7fab22f88563ba4bba67; Expires=Thu, 06-Nov-25 20:50:03 GMT; Max-Age=300; Path=/; Secure; HttpOnly; SameSite=None","ASLBSA=0003a8643f25df07c83f374bd48ce11a6ca459ee24989c5442a745e176697a268b38; Path=/; Secure; HttpOnly;","ASLBSACORS=0003a8643f25df07c83f374bd48ce11a6ca459ee24989c5442a745e176697a268b38; SameSite=none; Path=/; Secure; HttpOnly;"],
+"cache-control":["no-cache, no-store, max-age=0"],
+"x-azure-ref":["20251106T204503Z-r159bd89668hbqj4hC1CHIxuew0000000a600000000079hg"],
+"x-cache":["CONFIG_NOCACHE"],
+"x-frame-options":["SAMEORIGIN"],
+"accept-ch":["Sec-CH-UA,Sec-CH-UA-Arch,Sec-CH-UA-Full-Version,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Model,Sec-CH-UA-Platform,Sec-CH-UA-Platform-Version"],
+"alt-svc":["h3=\":443\"; ma=3600"],
+"strict-transport-security":["max-age=300; includeSubDomains"]
+}

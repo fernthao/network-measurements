@@ -1,0 +1,9 @@
+{"date":["Thu, 06 Nov 2025 19:54:39 GMT"],
+"cf-ray":["99a724d9cc7deb07-ORD"],
+"access-control-allow-origin":["*"],
+"cache-control":["no-cache"],
+"access-control-allow-credentials":["true"],
+"access-control-allow-methods":["GET, POST, OPTIONS"],
+"server":["cloudflare"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

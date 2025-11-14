@@ -1,0 +1,35 @@
+PING tv9marathi.com (18.238.25.99) 56(84) bytes of data.
+[1762056809.724329] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=1 ttl=244 time=51.1 ms
+[1762056810.666418] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=2 ttl=244 time=5.87 ms
+[1762056811.667650] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=3 ttl=244 time=5.82 ms
+[1762056812.669600] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=4 ttl=244 time=5.74 ms
+[1762056813.671817] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=5 ttl=244 time=5.90 ms
+[1762056814.672866] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=6 ttl=244 time=5.78 ms
+[1762056815.674811] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=7 ttl=244 time=5.74 ms
+[1762056816.677088] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=8 ttl=244 time=5.96 ms
+[1762056817.678010] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=9 ttl=244 time=5.91 ms
+[1762056818.679155] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=10 ttl=244 time=5.84 ms
+[1762056819.680395] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=11 ttl=244 time=5.98 ms
+[1762056820.681599] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=12 ttl=244 time=5.88 ms
+[1762056821.682741] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=13 ttl=244 time=5.80 ms
+[1762056822.684788] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=14 ttl=244 time=5.77 ms
+[1762056823.687051] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=15 ttl=244 time=5.95 ms
+[1762056824.688479] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=16 ttl=244 time=6.05 ms
+[1762056825.689739] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=17 ttl=244 time=5.93 ms
+[1762056826.690993] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=18 ttl=244 time=5.96 ms
+[1762056827.771007] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=19 ttl=244 time=84.8 ms
+[1762056828.693950] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=20 ttl=244 time=5.85 ms
+[1762056829.701686] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=21 ttl=244 time=12.4 ms
+[1762056830.698695] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=22 ttl=244 time=7.83 ms
+[1762056831.698898] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=23 ttl=244 time=5.92 ms
+[1762056832.699932] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=24 ttl=244 time=5.82 ms
+[1762056833.814847] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=25 ttl=244 time=119 ms
+[1762056834.703975] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=26 ttl=244 time=5.88 ms
+[1762056835.705037] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=27 ttl=244 time=5.88 ms
+[1762056836.707297] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=28 ttl=244 time=5.97 ms
+[1762056837.708577] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=29 ttl=244 time=5.94 ms
+[1762056838.709854] 64 bytes from server-18-238-25-99.cmh68.r.cloudfront.net (18.238.25.99): icmp_seq=30 ttl=244 time=5.99 ms
+
+--- tv9marathi.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 5.738/14.063/118.606/25.176 ms

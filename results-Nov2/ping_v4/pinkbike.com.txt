@@ -1,0 +1,35 @@
+PING pinkbike.com (198.90.5.100) 56(84) bytes of data.
+[1762059861.044059] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=1 ttl=49 time=55.4 ms
+[1762059862.020579] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=2 ttl=49 time=55.2 ms
+[1762059863.022686] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=3 ttl=49 time=56.8 ms
+[1762059864.022090] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=4 ttl=49 time=55.2 ms
+[1762059865.022690] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=5 ttl=49 time=55.3 ms
+[1762059866.023314] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=6 ttl=49 time=55.4 ms
+[1762059867.023864] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=7 ttl=49 time=55.2 ms
+[1762059868.024472] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=8 ttl=49 time=55.2 ms
+[1762059869.026870] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=9 ttl=49 time=57.0 ms
+[1762059870.025363] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=10 ttl=49 time=55.2 ms
+[1762059871.025835] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=11 ttl=49 time=55.2 ms
+[1762059872.026364] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=12 ttl=49 time=55.2 ms
+[1762059873.027129] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=13 ttl=49 time=55.3 ms
+[1762059874.031897] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=14 ttl=49 time=59.4 ms
+[1762059875.028403] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=15 ttl=49 time=55.2 ms
+[1762059876.055809] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=16 ttl=49 time=82.1 ms
+[1762059877.029564] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=17 ttl=49 time=55.4 ms
+[1762059878.030203] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=18 ttl=49 time=55.4 ms
+[1762059879.030584] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=19 ttl=49 time=55.1 ms
+[1762059880.031115] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=20 ttl=49 time=55.2 ms
+[1762059881.031256] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=21 ttl=49 time=55.4 ms
+[1762059882.031928] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=22 ttl=49 time=55.4 ms
+[1762059883.036703] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=23 ttl=49 time=59.4 ms
+[1762059884.033337] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=24 ttl=49 time=55.2 ms
+[1762059885.033911] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=25 ttl=49 time=55.2 ms
+[1762059886.042963] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=26 ttl=49 time=63.6 ms
+[1762059887.035695] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=27 ttl=49 time=55.4 ms
+[1762059888.036416] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=28 ttl=49 time=55.4 ms
+[1762059889.037180] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=29 ttl=49 time=55.4 ms
+[1762059890.050990] 64 bytes from 198.90.5.100 (198.90.5.100): icmp_seq=30 ttl=49 time=68.4 ms
+
+--- pinkbike.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29018ms
+rtt min/avg/max/mdev = 55.117/57.273/82.119/5.421 ms

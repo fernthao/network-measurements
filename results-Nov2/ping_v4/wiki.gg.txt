@@ -1,0 +1,35 @@
+PING wiki.gg (104.18.5.26) 56(84) bytes of data.
+[1762051085.278043] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=1 ttl=52 time=8.97 ms
+[1762051086.264577] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=2 ttl=52 time=9.03 ms
+[1762051087.266906] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=3 ttl=52 time=10.1 ms
+[1762051088.267463] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=4 ttl=52 time=9.13 ms
+[1762051089.268569] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=5 ttl=52 time=8.74 ms
+[1762051090.270808] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=6 ttl=52 time=8.77 ms
+[1762051091.272024] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=7 ttl=52 time=8.86 ms
+[1762051092.273196] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=8 ttl=52 time=8.75 ms
+[1762051093.274273] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=9 ttl=52 time=8.81 ms
+[1762051094.278145] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=10 ttl=52 time=10.5 ms
+[1762051095.314184] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=11 ttl=52 time=44.6 ms
+[1762051096.295192] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=12 ttl=52 time=23.8 ms
+[1762051097.282460] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=13 ttl=52 time=8.92 ms
+[1762051098.283615] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=14 ttl=52 time=8.93 ms
+[1762051099.285100] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=15 ttl=52 time=9.06 ms
+[1762051100.341053] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=16 ttl=52 time=63.6 ms
+[1762051101.296136] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=17 ttl=52 time=16.8 ms
+[1762051102.290261] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=18 ttl=52 time=8.68 ms
+[1762051103.292443] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=19 ttl=52 time=8.77 ms
+[1762051104.293663] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=20 ttl=52 time=8.76 ms
+[1762051105.294626] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=21 ttl=52 time=8.58 ms
+[1762051106.296568] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=22 ttl=52 time=8.60 ms
+[1762051107.312020] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=23 ttl=52 time=22.1 ms
+[1762051108.299945] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=24 ttl=52 time=8.61 ms
+[1762051109.301932] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=25 ttl=52 time=8.73 ms
+[1762051110.305167] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=26 ttl=52 time=9.93 ms
+[1762051111.305520] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=27 ttl=52 time=8.91 ms
+[1762051112.308040] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=28 ttl=52 time=10.2 ms
+[1762051113.308282] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=29 ttl=52 time=8.82 ms
+[1762051114.309410] 64 bytes from 104.18.5.26 (104.18.5.26): icmp_seq=30 ttl=52 time=8.71 ms
+
+--- wiki.gg ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 8.583/13.221/63.581/11.790 ms

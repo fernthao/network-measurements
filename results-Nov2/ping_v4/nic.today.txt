@@ -1,0 +1,35 @@
+PING nic.today (75.2.38.108) 56(84) bytes of data.
+[1762060824.303362] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=1 ttl=244 time=8.01 ms
+[1762060825.293654] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=2 ttl=244 time=7.98 ms
+[1762060826.294625] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=3 ttl=244 time=7.65 ms
+[1762060827.296952] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=4 ttl=244 time=7.84 ms
+[1762060828.298139] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=5 ttl=244 time=7.84 ms
+[1762060829.299867] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=6 ttl=244 time=8.41 ms
+[1762060830.300878] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=7 ttl=244 time=7.74 ms
+[1762060831.302902] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=8 ttl=244 time=7.69 ms
+[1762060832.305113] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=9 ttl=244 time=7.89 ms
+[1762060833.306217] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=10 ttl=244 time=7.79 ms
+[1762060834.308931] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=11 ttl=244 time=8.38 ms
+[1762060835.310037] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=12 ttl=244 time=7.79 ms
+[1762060836.312013] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=13 ttl=244 time=7.69 ms
+[1762060837.314275] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=14 ttl=244 time=7.92 ms
+[1762060838.315525] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=15 ttl=244 time=7.91 ms
+[1762060839.316673] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=16 ttl=244 time=7.82 ms
+[1762060840.317904] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=17 ttl=244 time=7.92 ms
+[1762060841.319975] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=18 ttl=244 time=8.66 ms
+[1762060842.320850] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=19 ttl=244 time=7.61 ms
+[1762060843.322853] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=20 ttl=244 time=7.70 ms
+[1762060844.324937] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=21 ttl=244 time=7.79 ms
+[1762060845.330822] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=22 ttl=244 time=11.6 ms
+[1762060846.328786] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=23 ttl=244 time=7.66 ms
+[1762060847.330657] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=24 ttl=244 time=7.59 ms
+[1762060848.338966] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=25 ttl=244 time=14.0 ms
+[1762060849.334088] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=26 ttl=244 time=7.82 ms
+[1762060850.335268] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=27 ttl=244 time=7.82 ms
+[1762060851.337431] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=28 ttl=244 time=7.81 ms
+[1762060852.338461] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=29 ttl=244 time=7.79 ms
+[1762060853.340528] 64 bytes from ab8ed37e3b3f98a7a.awsglobalaccelerator.com (75.2.38.108): icmp_seq=30 ttl=244 time=7.74 ms
+
+--- nic.today ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 7.586/8.196/13.994/1.292 ms

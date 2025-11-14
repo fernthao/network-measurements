@@ -1,0 +1,9 @@
+{"date":["Thu, 06 Nov 2025 21:34:15 GMT"],
+"content-type":["text/html;charset=UTF-8"],
+"server":["istio-envoy"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"x-powered-by":["Brightspot"],
+"vary":["Accept-Encoding"],
+"x-envoy-upstream-service-time":["253"],
+"x-envoy-decorator-operation":["brightspot-frontend-verify.cst-web.svc.cluster.local:80/*"]
+}

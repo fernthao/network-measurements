@@ -1,0 +1,1 @@
+traceroute6: svk-native.ru: No address associated with hostname

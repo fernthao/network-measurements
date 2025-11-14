@@ -1,0 +1,35 @@
+PING jive.com (40.76.10.58) 56(84) bytes of data.
+[1762455744.476660] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=1 ttl=106 time=26.0 ms
+[1762455745.457106] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=2 ttl=106 time=26.0 ms
+[1762455746.470000] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=3 ttl=106 time=37.8 ms
+[1762455747.459350] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=4 ttl=106 time=25.9 ms
+[1762455748.479875] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=5 ttl=106 time=45.3 ms
+[1762455749.481137] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=6 ttl=106 time=44.8 ms
+[1762455750.474018] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=7 ttl=106 time=36.4 ms
+[1762455751.465205] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=8 ttl=106 time=25.9 ms
+[1762455752.466025] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=9 ttl=106 time=25.9 ms
+[1762455753.469910] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=10 ttl=106 time=28.5 ms
+[1762455754.480906] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=11 ttl=106 time=37.7 ms
+[1762455755.470926] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=12 ttl=106 time=25.7 ms
+[1762455756.487966] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=13 ttl=106 time=40.7 ms
+[1762455757.475104] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=14 ttl=106 time=25.8 ms
+[1762455758.476416] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=15 ttl=106 time=25.9 ms
+[1762455759.507037] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=16 ttl=106 time=55.1 ms
+[1762455760.479255] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=17 ttl=106 time=25.9 ms
+[1762455761.482972] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=18 ttl=106 time=28.2 ms
+[1762455762.482119] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=19 ttl=106 time=25.8 ms
+[1762455763.483374] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=20 ttl=106 time=25.8 ms
+[1762455764.515164] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=21 ttl=106 time=56.3 ms
+[1762455765.486402] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=22 ttl=106 time=25.9 ms
+[1762455766.496852] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=23 ttl=106 time=34.9 ms
+[1762455767.489098] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=24 ttl=106 time=25.8 ms
+[1762455768.490155] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=25 ttl=106 time=25.8 ms
+[1762455769.492158] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=26 ttl=106 time=25.6 ms
+[1762455770.494248] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=27 ttl=106 time=25.7 ms
+[1762455771.496869] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=28 ttl=106 time=26.3 ms
+[1762455772.512909] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=29 ttl=106 time=40.7 ms
+[1762455773.500259] 64 bytes from 40.76.10.58 (40.76.10.58): icmp_seq=30 ttl=106 time=25.9 ms
+
+--- jive.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 25.587/31.736/56.291/8.971 ms

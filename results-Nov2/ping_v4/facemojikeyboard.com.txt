@@ -1,0 +1,35 @@
+PING facemojikeyboard.com (34.0.227.30) 56(84) bytes of data.
+[1762047015.979187] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=1 ttl=105 time=263 ms
+[1762047016.968822] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=2 ttl=105 time=280 ms
+[1762047017.974626] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=3 ttl=105 time=284 ms
+[1762047018.955650] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=4 ttl=105 time=263 ms
+[1762047019.960799] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=5 ttl=105 time=267 ms
+[1762047020.957798] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=6 ttl=105 time=263 ms
+[1762047021.958835] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=7 ttl=105 time=263 ms
+[1762047022.960013] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=8 ttl=105 time=263 ms
+[1762047023.961766] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=9 ttl=105 time=264 ms
+[1762047024.962842] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=10 ttl=105 time=263 ms
+[1762047025.993708] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=11 ttl=105 time=293 ms
+[1762047026.966810] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=12 ttl=105 time=264 ms
+[1762047027.977831] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=13 ttl=105 time=274 ms
+[1762047028.967549] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=14 ttl=105 time=263 ms
+[1762047030.047874] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=15 ttl=105 time=341 ms
+[1762047030.969879] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=16 ttl=105 time=263 ms
+[1762047031.971184] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=17 ttl=105 time=263 ms
+[1762047033.017856] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=18 ttl=105 time=309 ms
+[1762047033.972853] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=19 ttl=105 time=263 ms
+[1762047034.973826] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=20 ttl=105 time=263 ms
+[1762047035.974845] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=21 ttl=105 time=263 ms
+[1762047036.977721] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=22 ttl=105 time=265 ms
+[1762047037.976864] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=23 ttl=105 time=263 ms
+[1762047038.981689] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=24 ttl=105 time=267 ms
+[1762047039.979634] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=25 ttl=105 time=263 ms
+[1762047040.988847] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=26 ttl=105 time=271 ms
+[1762047041.994818] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=27 ttl=105 time=276 ms
+[1762047042.995755] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=28 ttl=105 time=276 ms
+[1762047043.984975] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=29 ttl=105 time=264 ms
+[1762047044.984659] 64 bytes from 30.227.0.34.bc.googleusercontent.com (34.0.227.30): icmp_seq=30 ttl=105 time=263 ms
+
+--- facemojikeyboard.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29034ms
+rtt min/avg/max/mdev = 262.608/271.182/341.124/16.633 ms

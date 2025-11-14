@@ -1,0 +1,32 @@
+PING airbnb.cn (106.15.81.69) 56(84) bytes of data.
+[1762053055.469342] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=1 ttl=75 time=212 ms
+[1762053056.270931] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=2 ttl=75 time=214 ms
+[1762053058.276418] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=4 ttl=75 time=212 ms
+[1762053059.278198] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=5 ttl=75 time=213 ms
+[1762053060.271142] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=6 ttl=75 time=204 ms
+[1762053061.281542] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=7 ttl=75 time=212 ms
+[1762053062.283184] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=8 ttl=75 time=212 ms
+[1762053063.285959] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=9 ttl=75 time=214 ms
+[1762053064.286708] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=10 ttl=75 time=212 ms
+[1762053065.287243] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=11 ttl=75 time=211 ms
+[1762053066.289550] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=12 ttl=75 time=212 ms
+[1762053067.306024] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=13 ttl=75 time=227 ms
+[1762053068.307110] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=14 ttl=75 time=227 ms
+[1762053070.308479] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=16 ttl=75 time=212 ms
+[1762053071.314048] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=17 ttl=75 time=216 ms
+[1762053072.302664] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=18 ttl=75 time=203 ms
+[1762053074.340842] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=20 ttl=75 time=213 ms
+[1762053075.342329] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=21 ttl=75 time=212 ms
+[1762053076.399071] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=22 ttl=75 time=268 ms
+[1762053077.348002] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=23 ttl=75 time=215 ms
+[1762053078.340926] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=24 ttl=75 time=207 ms
+[1762053079.352130] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=25 ttl=75 time=217 ms
+[1762053080.347677] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=26 ttl=75 time=211 ms
+[1762053081.351088] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=27 ttl=75 time=213 ms
+[1762053082.351541] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=28 ttl=75 time=212 ms
+[1762053083.346718] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=29 ttl=75 time=206 ms
+[1762053084.354148] 64 bytes from 106.15.81.69 (106.15.81.69): icmp_seq=30 ttl=75 time=212 ms
+
+--- airbnb.cn ping statistics ---
+30 packets transmitted, 27 received, 10% packet loss, time 29086ms
+rtt min/avg/max/mdev = 203.452/214.869/267.603/11.524 ms

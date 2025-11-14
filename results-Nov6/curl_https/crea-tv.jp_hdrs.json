@@ -1,0 +1,8 @@
+{"server":["openresty"],
+"date":["Thu, 06 Nov 2025 20:48:14 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"set-cookie":["vicomm_sid=IMPACT-VMSVR2500011g3wneqh3wlnsc0d2f; path=/; HttpOnly; expires=Fri, 07-Nov-2025 20:48:14 GMT; domain=.crea-tv.jp; samesite=none; secure;","usertop_type=1; path=/; HttpOnly; expires=Fri, 07-Nov-2025 20:48:14 GMT; domain=.crea-tv.jp; samesite=none; secure;"],
+"expires":["-1"],
+"pragma":["no-cache"],
+"cache-control":["private, no-cache, must-revalidate"]
+}

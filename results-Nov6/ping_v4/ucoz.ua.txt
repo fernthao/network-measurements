@@ -1,0 +1,35 @@
+PING ucoz.ua (195.216.243.60) 56(84) bytes of data.
+[1762468184.229124] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=1 ttl=46 time=173 ms
+[1762468184.419633] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=2 ttl=46 time=190 ms
+[1762468185.404529] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=3 ttl=46 time=174 ms
+[1762468186.397679] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=4 ttl=46 time=165 ms
+[1762468187.398243] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=5 ttl=46 time=164 ms
+[1762468188.475625] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=6 ttl=46 time=240 ms
+[1762468189.400414] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=7 ttl=46 time=164 ms
+[1762468190.433611] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=8 ttl=46 time=195 ms
+[1762468191.415563] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=9 ttl=46 time=176 ms
+[1762468192.405711] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=10 ttl=46 time=164 ms
+[1762468193.412711] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=11 ttl=46 time=170 ms
+[1762468194.407722] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=12 ttl=46 time=164 ms
+[1762468195.408324] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=13 ttl=46 time=163 ms
+[1762468196.410909] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=14 ttl=46 time=164 ms
+[1762468197.423567] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=15 ttl=46 time=175 ms
+[1762468198.414944] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=16 ttl=46 time=165 ms
+[1762468199.422708] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=17 ttl=46 time=172 ms
+[1762468200.424617] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=18 ttl=46 time=172 ms
+[1762468201.424524] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=19 ttl=46 time=170 ms
+[1762468202.421540] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=20 ttl=46 time=165 ms
+[1762468203.421486] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=21 ttl=46 time=164 ms
+[1762468204.492459] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=22 ttl=46 time=233 ms
+[1762468205.435628] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=23 ttl=46 time=174 ms
+[1762468206.430879] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=24 ttl=46 time=168 ms
+[1762468207.428431] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=25 ttl=46 time=164 ms
+[1762468208.440555] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=26 ttl=46 time=175 ms
+[1762468209.445492] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=27 ttl=46 time=179 ms
+[1762468210.442720] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=28 ttl=46 time=174 ms
+[1762468211.434471] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=29 ttl=46 time=164 ms
+[1762468212.435521] 64 bytes from s60.ucoz.net (195.216.243.60): icmp_seq=30 ttl=46 time=164 ms
+
+--- ucoz.ua ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29977ms
+rtt min/avg/max/mdev = 163.461/174.736/240.019/18.138 ms

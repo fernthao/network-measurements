@@ -1,0 +1,31 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-06T20:45:52.740Z
+    response_time: !!timestamp 2025-11-06T20:45:52.740Z
+    message_size: 72b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 20595
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 2
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'kilat77.gdn. IN A'
+      ANSWER_SECTION:
+        - 'kilat77.gdn. 261 IN A 104.18.7.53'
+        - 'kilat77.gdn. 261 IN A 104.18.6.53'

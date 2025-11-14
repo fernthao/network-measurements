@@ -1,0 +1,35 @@
+PING vettix.org (108.156.172.110) 56(84) bytes of data.
+[1762060235.432473] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=1 ttl=243 time=6.44 ms
+[1762060236.430969] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=2 ttl=243 time=6.12 ms
+[1762060237.432339] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=3 ttl=243 time=6.05 ms
+[1762060238.433524] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=4 ttl=243 time=5.84 ms
+[1762060239.447014] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=5 ttl=243 time=18.1 ms
+[1762060240.436635] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=6 ttl=243 time=6.09 ms
+[1762060241.439867] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=7 ttl=243 time=7.84 ms
+[1762060242.439180] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=8 ttl=243 time=5.96 ms
+[1762060243.440519] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=9 ttl=243 time=5.94 ms
+[1762060244.441863] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=10 ttl=243 time=5.83 ms
+[1762060245.442903] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=11 ttl=243 time=5.84 ms
+[1762060246.445260] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=12 ttl=243 time=5.97 ms
+[1762060247.446335] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=13 ttl=243 time=6.05 ms
+[1762060248.447861] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=14 ttl=243 time=6.06 ms
+[1762060249.449252] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=15 ttl=243 time=5.97 ms
+[1762060250.450424] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=16 ttl=243 time=5.92 ms
+[1762060251.450998] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=17 ttl=243 time=5.80 ms
+[1762060252.453770] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=18 ttl=243 time=7.49 ms
+[1762060253.453771] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=19 ttl=243 time=5.76 ms
+[1762060254.455811] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=20 ttl=243 time=5.78 ms
+[1762060255.458163] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=21 ttl=243 time=6.04 ms
+[1762060256.459490] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=22 ttl=243 time=6.04 ms
+[1762060257.460786] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=23 ttl=243 time=5.95 ms
+[1762060258.461922] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=24 ttl=243 time=5.82 ms
+[1762060259.464088] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=25 ttl=243 time=5.90 ms
+[1762060260.465356] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=26 ttl=243 time=6.02 ms
+[1762060261.466516] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=27 ttl=243 time=5.84 ms
+[1762060262.467626] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=28 ttl=243 time=5.81 ms
+[1762060263.470010] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=29 ttl=243 time=6.05 ms
+[1762060264.472844] 64 bytes from server-108-156-172-110.cmh68.r.cloudfront.net (108.156.172.110): icmp_seq=30 ttl=243 time=7.53 ms
+
+--- vettix.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 5.756/6.528/18.131/2.215 ms

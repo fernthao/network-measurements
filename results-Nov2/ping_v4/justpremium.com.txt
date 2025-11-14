@@ -1,0 +1,5 @@
+PING justpremium.com (34.240.143.69) 56(84) bytes of data.
+
+--- justpremium.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29694ms
+

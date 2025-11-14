@@ -1,0 +1,5 @@
+PING world-nuclear.org (20.108.28.124) 56(84) bytes of data.
+
+--- world-nuclear.org ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29680ms
+

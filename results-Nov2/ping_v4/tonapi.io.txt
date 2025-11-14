@@ -1,0 +1,35 @@
+PING tonapi.io (104.18.34.88) 56(84) bytes of data.
+[1762057713.770035] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=1 ttl=52 time=8.92 ms
+[1762057714.757107] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=2 ttl=52 time=8.73 ms
+[1762057715.759268] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=3 ttl=52 time=8.71 ms
+[1762057716.761502] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=4 ttl=52 time=8.81 ms
+[1762057717.773639] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=5 ttl=52 time=19.8 ms
+[1762057718.763671] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=6 ttl=52 time=8.75 ms
+[1762057719.765613] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=7 ttl=52 time=8.62 ms
+[1762057720.767756] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=8 ttl=52 time=8.78 ms
+[1762057721.797747] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=9 ttl=52 time=37.7 ms
+[1762057722.771253] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=10 ttl=52 time=8.89 ms
+[1762057723.772291] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=11 ttl=52 time=8.77 ms
+[1762057724.774521] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=12 ttl=52 time=8.78 ms
+[1762057725.775700] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=13 ttl=52 time=8.84 ms
+[1762057726.776909] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=14 ttl=52 time=8.78 ms
+[1762057727.779079] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=15 ttl=52 time=8.73 ms
+[1762057728.781264] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=16 ttl=52 time=8.86 ms
+[1762057729.782250] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=17 ttl=52 time=8.72 ms
+[1762057730.799745] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=18 ttl=52 time=24.2 ms
+[1762057731.786130] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=19 ttl=52 time=8.98 ms
+[1762057732.787402] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=20 ttl=52 time=8.91 ms
+[1762057733.788650] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=21 ttl=52 time=8.88 ms
+[1762057734.789783] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=22 ttl=52 time=8.76 ms
+[1762057735.791106] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=23 ttl=52 time=8.94 ms
+[1762057736.792506] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=24 ttl=52 time=9.03 ms
+[1762057737.793510] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=25 ttl=52 time=8.69 ms
+[1762057738.795873] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=26 ttl=52 time=8.94 ms
+[1762057739.797136] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=27 ttl=52 time=8.80 ms
+[1762057740.798021] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=28 ttl=52 time=8.63 ms
+[1762057741.800358] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=29 ttl=52 time=8.89 ms
+[1762057742.830830] 64 bytes from 104.18.34.88 (104.18.34.88): icmp_seq=30 ttl=52 time=38.0 ms
+
+--- tonapi.io ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.620/11.629/38.049/7.763 ms

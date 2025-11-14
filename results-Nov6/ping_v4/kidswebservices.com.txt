@@ -1,0 +1,35 @@
+PING kidswebservices.com (3.160.5.58) 56(84) bytes of data.
+[1762467324.549577] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=1 ttl=243 time=19.2 ms
+[1762467325.521712] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=2 ttl=243 time=5.94 ms
+[1762467326.522948] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=3 ttl=243 time=5.94 ms
+[1762467327.528374] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=4 ttl=243 time=10.2 ms
+[1762467328.525425] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=5 ttl=243 time=5.75 ms
+[1762467329.527769] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=6 ttl=243 time=6.02 ms
+[1762467330.541543] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=7 ttl=243 time=18.5 ms
+[1762467331.530836] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=8 ttl=243 time=6.03 ms
+[1762467332.554517] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=9 ttl=243 time=28.4 ms
+[1762467333.553462] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=10 ttl=243 time=25.6 ms
+[1762467334.537182] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=11 ttl=243 time=7.47 ms
+[1762467335.537421] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=12 ttl=243 time=5.97 ms
+[1762467336.538391] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=13 ttl=243 time=5.69 ms
+[1762467337.540566] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=14 ttl=243 time=5.82 ms
+[1762467338.542750] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=15 ttl=243 time=5.87 ms
+[1762467339.543987] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=16 ttl=243 time=5.95 ms
+[1762467340.545142] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=17 ttl=243 time=5.82 ms
+[1762467341.551452] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=18 ttl=243 time=9.98 ms
+[1762467342.548922] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=19 ttl=243 time=6.14 ms
+[1762467343.550479] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=20 ttl=243 time=6.20 ms
+[1762467344.560396] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=21 ttl=243 time=14.6 ms
+[1762467345.609418] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=22 ttl=243 time=61.7 ms
+[1762467346.615529] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=23 ttl=243 time=65.9 ms
+[1762467347.556785] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=24 ttl=243 time=6.01 ms
+[1762467348.557936] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=25 ttl=243 time=5.88 ms
+[1762467349.559353] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=26 ttl=243 time=6.11 ms
+[1762467350.569456] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=27 ttl=243 time=14.8 ms
+[1762467351.567364] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=28 ttl=243 time=10.6 ms
+[1762467352.605558] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=29 ttl=243 time=46.9 ms
+[1762467353.604657] 64 bytes from server-3-160-5-58.cmh68.r.cloudfront.net (3.160.5.58): icmp_seq=30 ttl=243 time=44.8 ms
+
+--- kidswebservices.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 5.686/15.790/65.868/16.745 ms

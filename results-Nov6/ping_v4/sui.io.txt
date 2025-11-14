@@ -1,0 +1,35 @@
+PING sui.io (172.64.155.29) 56(84) bytes of data.
+[1762463568.878457] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=1 ttl=52 time=11.0 ms
+[1762463569.860514] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=2 ttl=52 time=9.79 ms
+[1762463570.861736] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=3 ttl=52 time=8.89 ms
+[1762463571.862909] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=4 ttl=52 time=8.85 ms
+[1762463572.864240] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=5 ttl=52 time=9.00 ms
+[1762463573.897416] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=6 ttl=52 time=40.9 ms
+[1762463574.866314] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=7 ttl=52 time=8.74 ms
+[1762463575.883413] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=8 ttl=52 time=23.8 ms
+[1762463576.870569] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=9 ttl=52 time=8.87 ms
+[1762463577.871521] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=10 ttl=52 time=8.71 ms
+[1762463578.873415] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=11 ttl=52 time=8.61 ms
+[1762463579.875662] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=12 ttl=52 time=8.82 ms
+[1762463580.877789] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=13 ttl=52 time=8.79 ms
+[1762463581.909486] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=14 ttl=52 time=38.3 ms
+[1762463582.881521] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=15 ttl=52 time=8.74 ms
+[1762463583.883597] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=16 ttl=52 time=8.79 ms
+[1762463584.885790] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=17 ttl=52 time=8.82 ms
+[1762463585.894645] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=18 ttl=52 time=16.5 ms
+[1762463586.888886] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=19 ttl=52 time=8.90 ms
+[1762463587.898417] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=20 ttl=52 time=17.2 ms
+[1762463588.891552] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=21 ttl=52 time=8.81 ms
+[1762463589.895465] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=22 ttl=52 time=10.6 ms
+[1762463590.908573] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=23 ttl=52 time=21.8 ms
+[1762463591.897450] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=24 ttl=52 time=8.66 ms
+[1762463592.937366] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=25 ttl=52 time=46.6 ms
+[1762463593.940549] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=26 ttl=52 time=47.9 ms
+[1762463594.902464] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=27 ttl=52 time=8.78 ms
+[1762463595.933458] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=28 ttl=52 time=37.7 ms
+[1762463596.910381] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=29 ttl=52 time=12.7 ms
+[1762463597.909497] 64 bytes from 172.64.155.29 (172.64.155.29): icmp_seq=30 ttl=52 time=9.80 ms
+
+--- sui.io ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 8.610/16.178/47.873/12.398 ms

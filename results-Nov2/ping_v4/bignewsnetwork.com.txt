@@ -1,0 +1,35 @@
+PING bignewsnetwork.com (172.67.68.112) 56(84) bytes of data.
+[1762061359.630446] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=1 ttl=52 time=8.89 ms
+[1762061360.618621] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=2 ttl=52 time=8.97 ms
+[1762061361.619585] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=3 ttl=52 time=8.66 ms
+[1762061362.621916] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=4 ttl=52 time=8.85 ms
+[1762061363.623147] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=5 ttl=52 time=8.91 ms
+[1762061364.624286] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=6 ttl=52 time=8.74 ms
+[1762061365.632072] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=7 ttl=52 time=15.4 ms
+[1762061366.626971] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=8 ttl=52 time=8.85 ms
+[1762061367.628341] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=9 ttl=52 time=8.97 ms
+[1762061368.629551] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=10 ttl=52 time=8.80 ms
+[1762061369.630848] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=11 ttl=52 time=8.87 ms
+[1762061370.631956] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=12 ttl=52 time=8.78 ms
+[1762061371.634248] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=13 ttl=52 time=8.88 ms
+[1762061372.635526] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=14 ttl=52 time=8.96 ms
+[1762061373.648194] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=15 ttl=52 time=20.2 ms
+[1762061374.638025] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=16 ttl=52 time=8.83 ms
+[1762061375.639183] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=17 ttl=52 time=8.85 ms
+[1762061376.640559] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=18 ttl=52 time=8.93 ms
+[1762061377.641703] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=19 ttl=52 time=8.85 ms
+[1762061378.657077] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=20 ttl=52 time=23.0 ms
+[1762061379.645233] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=21 ttl=52 time=9.02 ms
+[1762061380.673206] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=22 ttl=52 time=35.7 ms
+[1762061381.648197] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=23 ttl=52 time=8.74 ms
+[1762061382.650207] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=24 ttl=52 time=8.79 ms
+[1762061383.653119] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=25 ttl=52 time=9.59 ms
+[1762061384.654347] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=26 ttl=52 time=8.92 ms
+[1762061385.655304] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=27 ttl=52 time=8.72 ms
+[1762061386.657531] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=28 ttl=52 time=8.96 ms
+[1762061387.658597] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=29 ttl=52 time=8.88 ms
+[1762061388.660702] 64 bytes from 172.67.68.112 (172.67.68.112): icmp_seq=30 ttl=52 time=8.88 ms
+
+--- bignewsnetwork.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.663/10.845/35.710/5.699 ms

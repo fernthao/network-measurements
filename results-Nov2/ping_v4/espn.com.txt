@@ -1,0 +1,35 @@
+PING espn.com (108.156.172.38) 56(84) bytes of data.
+[1762044565.039697] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=1 ttl=244 time=24.2 ms
+[1762044566.022887] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=2 ttl=244 time=7.92 ms
+[1762044567.021812] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=3 ttl=244 time=5.64 ms
+[1762044568.023747] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=4 ttl=244 time=5.74 ms
+[1762044569.025687] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=5 ttl=244 time=5.71 ms
+[1762044570.034715] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=6 ttl=244 time=12.7 ms
+[1762044571.029922] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=7 ttl=244 time=5.83 ms
+[1762044572.067856] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=8 ttl=244 time=41.6 ms
+[1762044573.065712] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=9 ttl=244 time=37.5 ms
+[1762044574.035836] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=10 ttl=244 time=5.82 ms
+[1762044575.041638] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=11 ttl=244 time=10.5 ms
+[1762044576.038799] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=12 ttl=244 time=5.79 ms
+[1762044577.040814] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=13 ttl=244 time=5.76 ms
+[1762044578.042823] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=14 ttl=244 time=5.74 ms
+[1762044579.045008] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=15 ttl=244 time=5.79 ms
+[1762044580.047813] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=16 ttl=244 time=7.44 ms
+[1762044581.047860] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=17 ttl=244 time=5.73 ms
+[1762044582.054755] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=18 ttl=244 time=10.5 ms
+[1762044583.069843] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=19 ttl=244 time=23.8 ms
+[1762044584.053867] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=20 ttl=244 time=5.82 ms
+[1762044585.058026] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=21 ttl=244 time=7.87 ms
+[1762044586.057327] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=22 ttl=244 time=5.95 ms
+[1762044587.058510] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=23 ttl=244 time=5.84 ms
+[1762044588.079748] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=24 ttl=244 time=26.0 ms
+[1762044589.061620] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=25 ttl=244 time=6.60 ms
+[1762044590.093726] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=26 ttl=244 time=36.8 ms
+[1762044591.087832] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=27 ttl=244 time=28.8 ms
+[1762044592.066107] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=28 ttl=244 time=5.84 ms
+[1762044593.073916] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=29 ttl=244 time=11.5 ms
+[1762044594.077997] 64 bytes from server-108-156-172-38.cmh68.r.cloudfront.net (108.156.172.38): icmp_seq=30 ttl=244 time=13.8 ms
+
+--- espn.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 5.643/12.951/41.644/10.826 ms

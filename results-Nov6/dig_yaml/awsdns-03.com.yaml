@@ -1,0 +1,28 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-06T16:39:42.961Z
+    response_time: !!timestamp 2025-11-06T16:39:42.961Z
+    message_size: 42b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 44609
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 0
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'awsdns-03.com. IN A'

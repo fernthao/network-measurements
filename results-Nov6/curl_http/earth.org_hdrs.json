@@ -1,0 +1,15 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 22:18:21 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"strict-transport-security":["max-age=31536000"],
+"vary":["Accept-Encoding","Cookie"],
+"last-modified":["Thu, 06 Nov 2025 22:15:57 GMT"],
+"cache-control":["max-age=156, must-revalidate"],
+"x-nananana":["Batcache-Hit"],
+"host-header":["wpcloud"],
+"x-pingback":["https://earth.org/xmlrpc.php"],
+"link":["<https://earth.org/wp-json/>; rel=\"https://api.w.org/\"","<https://earth.org/wp-json/wp/v2/pages/5>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\"","<https://earth.org/>; rel=shortlink"],
+"x-ac":["31.mdw _atomic_dca MISS"],
+"alt-svc":["h3=\":443\"; ma=86400"],
+"server-timing":["a8c-cdn, dc;desc=mdw, cache;desc=MISS;dur=36.0"]
+}

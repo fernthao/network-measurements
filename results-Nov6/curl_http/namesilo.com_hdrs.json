@@ -1,0 +1,13 @@
+{"date":["Thu, 06 Nov 2025 18:28:58 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"x-frame-options":["SAMEORIGIN"],
+"referrer-policy":["same-origin"],
+"cache-control":["private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"],
+"expires":["Thu, 01 Jan 1970 00:00:01 GMT"],
+"set-cookie":["__cf_bm=Mll_aIUnncOCY.XecK4QlvDoQAMg.gGfJrSRpav_wK0-1762453738-1.0.1.1-YurSMdjq_zqzgEhJBbsE9gbqgpTXcBZ4uBD6E9c2zUoDEh0ltHUfLn2ntQroqjNjzums1X2z6ZjcyT9clRCT1vNS_zbbWZmHo4B8bzG17UN1zuY5lKdjzSbzUMdPJesn; path=/; expires=Thu, 06-Nov-25 18:58:58 GMT; domain=.namesilo.com; HttpOnly"],
+"speculation-rules":["\"/cdn-cgi/speculation\""],
+"server":["cloudflare"],
+"cf-ray":["99a6a75aecd2fa25-ORD"]
+}

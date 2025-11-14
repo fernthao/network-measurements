@@ -1,0 +1,35 @@
+PING diariopanorama.com (172.67.162.134) 56(84) bytes of data.
+[1762062173.326606] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=1 ttl=52 time=9.20 ms
+[1762062174.312678] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=2 ttl=52 time=9.73 ms
+[1762062175.313901] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=3 ttl=52 time=8.76 ms
+[1762062176.315050] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=4 ttl=52 time=8.78 ms
+[1762062177.317365] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=5 ttl=52 time=8.89 ms
+[1762062178.320877] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=6 ttl=52 time=11.1 ms
+[1762062179.320107] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=7 ttl=52 time=8.79 ms
+[1762062180.321249] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=8 ttl=52 time=8.75 ms
+[1762062181.323409] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=9 ttl=52 time=8.74 ms
+[1762062182.324608] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=10 ttl=52 time=8.88 ms
+[1762062183.325838] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=11 ttl=52 time=8.83 ms
+[1762062184.327056] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=12 ttl=52 time=8.88 ms
+[1762062185.328125] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=13 ttl=52 time=8.75 ms
+[1762062186.330295] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=14 ttl=52 time=8.75 ms
+[1762062187.333997] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=15 ttl=52 time=11.3 ms
+[1762062188.333380] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=16 ttl=52 time=8.94 ms
+[1762062189.334573] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=17 ttl=52 time=8.80 ms
+[1762062190.335750] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=18 ttl=52 time=8.82 ms
+[1762062191.336777] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=19 ttl=52 time=8.65 ms
+[1762062192.339146] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=20 ttl=52 time=8.90 ms
+[1762062193.345762] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=21 ttl=52 time=14.3 ms
+[1762062194.342182] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=22 ttl=52 time=8.93 ms
+[1762062195.343507] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=23 ttl=52 time=8.91 ms
+[1762062196.344956] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=24 ttl=52 time=8.99 ms
+[1762062197.346167] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=25 ttl=52 time=8.83 ms
+[1762062198.347565] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=26 ttl=52 time=9.04 ms
+[1762062199.348594] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=27 ttl=52 time=8.81 ms
+[1762062200.350745] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=28 ttl=52 time=8.75 ms
+[1762062201.351826] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=29 ttl=52 time=8.73 ms
+[1762062202.352952] 64 bytes from 172.67.162.134 (172.67.162.134): icmp_seq=30 ttl=52 time=8.86 ms
+
+--- diariopanorama.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 8.649/9.209/14.257/1.115 ms

@@ -1,0 +1,2 @@
+publicbikesystem.net: No address associated with hostname
+Cannot handle "host" cmdline arg `publicbikesystem.net' on position 1 (argc 6)

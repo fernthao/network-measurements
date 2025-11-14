@@ -1,0 +1,35 @@
+PING alfavita.gr (104.26.7.146) 56(84) bytes of data.
+[1762049736.412596] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=1 ttl=52 time=9.02 ms
+[1762049737.398974] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=2 ttl=52 time=8.18 ms
+[1762049738.400637] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=3 ttl=52 time=8.23 ms
+[1762049739.402269] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=4 ttl=52 time=8.16 ms
+[1762049740.403941] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=5 ttl=52 time=8.23 ms
+[1762049741.405571] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=6 ttl=52 time=8.27 ms
+[1762049742.406976] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=7 ttl=52 time=8.05 ms
+[1762049743.408709] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=8 ttl=52 time=8.26 ms
+[1762049744.410270] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=9 ttl=52 time=8.15 ms
+[1762049745.411900] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=10 ttl=52 time=8.23 ms
+[1762049746.413629] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=11 ttl=52 time=8.24 ms
+[1762049747.415233] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=12 ttl=52 time=8.27 ms
+[1762049748.416804] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=13 ttl=52 time=8.24 ms
+[1762049749.418150] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=14 ttl=52 time=8.05 ms
+[1762049750.419545] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=15 ttl=52 time=8.04 ms
+[1762049751.421224] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=16 ttl=52 time=8.15 ms
+[1762049752.424057] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=17 ttl=52 time=9.48 ms
+[1762049753.424687] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=18 ttl=52 time=8.15 ms
+[1762049754.442064] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=19 ttl=52 time=24.0 ms
+[1762049755.427249] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=20 ttl=52 time=7.88 ms
+[1762049756.429260] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=21 ttl=52 time=8.59 ms
+[1762049757.430911] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=22 ttl=52 time=8.28 ms
+[1762049758.432316] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=23 ttl=52 time=8.08 ms
+[1762049759.433901] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=24 ttl=52 time=8.23 ms
+[1762049760.435468] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=25 ttl=52 time=8.13 ms
+[1762049761.439148] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=26 ttl=52 time=10.2 ms
+[1762049762.449043] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=27 ttl=52 time=18.5 ms
+[1762049763.440725] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=28 ttl=52 time=8.26 ms
+[1762049764.442457] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=29 ttl=52 time=8.24 ms
+[1762049765.453325] 64 bytes from 104.26.7.146 (104.26.7.146): icmp_seq=30 ttl=52 time=17.4 ms
+
+--- alfavita.gr ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 7.876/9.507/23.962/3.631 ms

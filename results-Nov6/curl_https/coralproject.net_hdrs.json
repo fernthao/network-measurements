@@ -1,0 +1,14 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 20:57:46 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"vary":["Accept-Encoding"],
+"cf-edge-cache":["cache,platform=wordpress"],
+"x-hacker":["If you're reading this, you should visit https://join.a8c.com/viphacker and apply to join the fun, mention this header."],
+"x-powered-by":["WordPress VIP <https://wpvip.com>"],
+"host-header":["a9130478a60e5f9135f765b23f26593b"],
+"link":["<https://coralproject.net/wp-json/>; rel=\"https://api.w.org/\"","<https://coralproject.net/wp-json/wp/v2/pages/1352>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\"","<https://coralproject.net/>; rel=shortlink"],
+"x-rq":["mdw2 181 253 80"],
+"accept-ranges":["bytes"],
+"cache-control":["max-age=300, must-revalidate"],
+"x-cache":["HIT"]
+}

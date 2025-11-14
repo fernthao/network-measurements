@@ -1,0 +1,35 @@
+PING sinonim.org (46.36.217.250) 56(84) bytes of data.
+[1762056103.682911] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=1 ttl=47 time=113 ms
+[1762056103.795810] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=2 ttl=47 time=113 ms
+[1762056104.797745] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=3 ttl=47 time=113 ms
+[1762056105.799945] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=4 ttl=47 time=113 ms
+[1762056106.801100] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=5 ttl=47 time=113 ms
+[1762056107.802108] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=6 ttl=47 time=113 ms
+[1762056108.804002] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=7 ttl=47 time=113 ms
+[1762056109.806045] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=8 ttl=47 time=113 ms
+[1762056110.807114] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=9 ttl=47 time=113 ms
+[1762056111.808254] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=10 ttl=47 time=113 ms
+[1762056112.809128] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=11 ttl=47 time=113 ms
+[1762056113.812696] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=12 ttl=47 time=114 ms
+[1762056114.812789] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=13 ttl=47 time=113 ms
+[1762056115.813804] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=14 ttl=47 time=113 ms
+[1762056116.814743] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=15 ttl=47 time=113 ms
+[1762056117.817089] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=16 ttl=47 time=113 ms
+[1762056118.817854] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=17 ttl=47 time=113 ms
+[1762056119.819844] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=18 ttl=47 time=113 ms
+[1762056120.820859] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=19 ttl=47 time=113 ms
+[1762056121.833626] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=20 ttl=47 time=123 ms
+[1762056122.829490] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=21 ttl=47 time=118 ms
+[1762056123.827034] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=22 ttl=47 time=113 ms
+[1762056124.828286] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=23 ttl=47 time=113 ms
+[1762056125.829417] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=24 ttl=47 time=113 ms
+[1762056126.830844] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=25 ttl=47 time=113 ms
+[1762056127.832260] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=26 ttl=47 time=113 ms
+[1762056128.833137] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=27 ttl=47 time=113 ms
+[1762056129.834057] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=28 ttl=47 time=113 ms
+[1762056130.836694] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=29 ttl=47 time=113 ms
+[1762056131.837627] 64 bytes from seef09e06.fastvps-server.com (46.36.217.250): icmp_seq=30 ttl=47 time=113 ms
+
+--- sinonim.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29882ms
+rtt min/avg/max/mdev = 112.645/113.479/123.431/2.057 ms

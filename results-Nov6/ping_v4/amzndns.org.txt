@@ -1,0 +1,1 @@
+ping: amzndns.org: No address associated with hostname

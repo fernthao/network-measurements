@@ -1,0 +1,11 @@
+{"server":["nginx"],
+"content-type":["text/html; charset=UTF-8"],
+"vary":["Accept-Encoding"],
+"x-powered-by":["PHP/7.4.33"],
+"cache-control":["no-cache, private"],
+"date":["Thu, 06 Nov 2025 20:44:09 GMT"],
+"set-cookie":["XSRF-TOKEN=eyJpdiI6IkZJUldBZjFCdUQwZmQ3cGhheGE2enc9PSIsInZhbHVlIjoiNUE0bTZKZkRKaWdyU3djY05WS2lranduTk5ML0hJaFRQR1dlcG1vMVYwTkJnM3c5ajJMQXk3VWhSVjYveXRnNDJDc0E1Wks0MDlOa0h3K21MQzBZQUJ0U1VUdXVRVG9hN2dLeDhNRUZaVWRvdUR3V0NJWTkyZUo4MWc0ejZsVW0iLCJtYWMiOiJlOThlOGI1Njk4MDU3OTZhZTJjOTRkZmJmYjk5NGFhZTUzOWM1N2VmZjBmM2MwZjhiNDcwNGVkNDZmOTU4NTk5IiwidGFnIjoiIn0%3D; expires=Thu, 06-Nov-2025 22:44:09 GMT; Max-Age=7200; path=/; samesite=lax","laravel_session=eyJpdiI6IjI5M01SSEx1anpzYnBNcS9CQ0dnTFE9PSIsInZhbHVlIjoiRWxhd1dENlJlRkdpWEowL0ZPOEIvS1dhelVCRVF3cGg4WndRT05hVTdUa0l0Q3Y5cjVQeTZlV2hTZ1UrRXphNXgxaDBxQnBzRHUzWWJ4dUtCNlRuMHZ0OWZsVmlNSThQL3FsSUh5VkhrUCtKeVZJSm5oU2RQZU1UMzJrOWFYRzgiLCJtYWMiOiIzYzQ3NGRkYmNjODY0MDE1ZmM1N2YzNmViOGViYjQ2NmJjYzZlMDg2OWRjYjA2ZjQ2YjdhOGI1NjQ5Y2UwNGVkIiwidGFnIjoiIn0%3D; expires=Thu, 06-Nov-2025 22:44:09 GMT; Max-Age=7200; path=/; httponly; samesite=lax"],
+"strict-transport-security":["max-age=63072000"],
+"x-frame-options":["sameorigin"],
+"content-security-policy":["frame-ancestors 'self' http://tutorialcorreo.xsi.es http://correo.natural.es http://correo.mundored.com http://mundored.com https://correo.nuevecomanueve.es"]
+}

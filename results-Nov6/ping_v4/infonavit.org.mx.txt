@@ -1,0 +1,5 @@
+PING infonavit.org.mx (201.144.89.124) 56(84) bytes of data.
+
+--- infonavit.org.mx ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29699ms
+

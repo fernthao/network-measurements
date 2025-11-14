@@ -1,0 +1,1 @@
+traceroute6: traffichaus.com: No address associated with hostname

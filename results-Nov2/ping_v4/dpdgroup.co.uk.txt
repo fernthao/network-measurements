@@ -1,0 +1,35 @@
+PING dpdgroup.co.uk (23.210.244.140) 56(84) bytes of data.
+[1762054569.200345] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=1 ttl=52 time=17.0 ms
+[1762054570.185744] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=2 ttl=52 time=14.1 ms
+[1762054571.187193] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=3 ttl=52 time=14.1 ms
+[1762054572.188668] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=4 ttl=52 time=14.2 ms
+[1762054573.189966] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=5 ttl=52 time=14.0 ms
+[1762054574.191552] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=6 ttl=52 time=14.2 ms
+[1762054575.193094] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=7 ttl=52 time=14.3 ms
+[1762054576.194484] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=8 ttl=52 time=14.1 ms
+[1762054577.196008] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=9 ttl=52 time=14.2 ms
+[1762054578.197699] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=10 ttl=52 time=14.4 ms
+[1762054579.199036] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=11 ttl=52 time=14.1 ms
+[1762054580.200547] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=12 ttl=52 time=14.2 ms
+[1762054581.201992] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=13 ttl=52 time=14.1 ms
+[1762054582.203133] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=14 ttl=52 time=14.0 ms
+[1762054583.205787] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=15 ttl=52 time=15.4 ms
+[1762054584.206347] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=16 ttl=52 time=14.3 ms
+[1762054585.207727] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=17 ttl=52 time=14.1 ms
+[1762054586.209207] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=18 ttl=52 time=14.2 ms
+[1762054587.221758] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=19 ttl=52 time=25.3 ms
+[1762054588.212030] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=20 ttl=52 time=14.1 ms
+[1762054589.213339] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=21 ttl=52 time=14.0 ms
+[1762054590.214661] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=22 ttl=52 time=14.1 ms
+[1762054591.216125] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=23 ttl=52 time=14.2 ms
+[1762054592.217648] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=24 ttl=52 time=14.3 ms
+[1762054593.219063] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=25 ttl=52 time=14.1 ms
+[1762054594.220403] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=26 ttl=52 time=14.1 ms
+[1762054595.221801] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=27 ttl=52 time=14.1 ms
+[1762054596.223488] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=28 ttl=52 time=14.4 ms
+[1762054597.224920] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=29 ttl=52 time=14.1 ms
+[1762054598.226376] 64 bytes from a23-210-244-140.deploy.static.akamaitechnologies.com (23.210.244.140): icmp_seq=30 ttl=52 time=14.1 ms
+
+--- dpdgroup.co.uk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 13.972/14.666/25.301/2.051 ms

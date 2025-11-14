@@ -1,0 +1,12 @@
+{"server":["nginx/1.26.1"],
+"date":["Thu, 06 Nov 2025 16:50:36 GMT"],
+"content-type":["text/html;charset=utf-8"],
+"access-control-allow-origin":["*"],
+"access-control-allow-methods":["GET"],
+"access-control-allow-headers":["Content-Type"],
+"access-control-allow-credentials":["true"],
+"x-robots-tag":["index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"],
+"x-powered-by":["Nuxt"],
+"via":["1.1 google"],
+"transfer-encoding":["chunked"]
+}

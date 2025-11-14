@@ -1,0 +1,34 @@
+PING flipsnack.com (108.156.184.48) 56(84) bytes of data.
+[1762447590.233992] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=1 ttl=244 time=14.3 ms
+[1762447591.213300] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=2 ttl=244 time=5.82 ms
+[1762447592.216553] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=3 ttl=244 time=7.96 ms
+[1762447593.218533] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=4 ttl=244 time=8.65 ms
+[1762447594.227682] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=5 ttl=244 time=15.9 ms
+[1762447595.219018] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=6 ttl=244 time=5.98 ms
+[1762447596.246685] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=7 ttl=244 time=32.4 ms
+[1762447597.248551] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=8 ttl=244 time=32.5 ms
+[1762447598.242583] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=9 ttl=244 time=24.7 ms
+[1762447599.225710] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=10 ttl=244 time=5.84 ms
+[1762447600.227069] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=11 ttl=244 time=5.97 ms
+[1762447601.229606] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=12 ttl=244 time=7.22 ms
+[1762447602.253669] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=13 ttl=244 time=29.7 ms
+[1762447603.231663] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=14 ttl=244 time=5.77 ms
+[1762447604.233723] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=15 ttl=244 time=5.86 ms
+[1762447605.235681] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=16 ttl=244 time=5.74 ms
+[1762447606.243598] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=17 ttl=244 time=11.7 ms
+[1762447607.239739] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=18 ttl=244 time=5.83 ms
+[1762447608.270655] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=19 ttl=244 time=35.6 ms
+[1762447609.242919] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=20 ttl=244 time=5.88 ms
+[1762447610.259505] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=21 ttl=244 time=21.4 ms
+[1762447611.245628] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=22 ttl=244 time=5.80 ms
+[1762447612.247776] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=23 ttl=244 time=5.85 ms
+[1762447613.290827] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=24 ttl=244 time=47.7 ms
+[1762447614.269783] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=25 ttl=244 time=24.7 ms
+[1762447615.252751] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=26 ttl=244 time=5.74 ms
+[1762447616.290713] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=27 ttl=244 time=41.7 ms
+[1762447617.265593] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=28 ttl=244 time=14.6 ms
+[1762447619.292530] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=30 ttl=244 time=12.3 ms
+
+--- flipsnack.com ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29075ms
+rtt min/avg/max/mdev = 5.736/15.624/47.724/12.354 ms

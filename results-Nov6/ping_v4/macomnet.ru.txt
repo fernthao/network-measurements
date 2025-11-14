@@ -1,0 +1,35 @@
+PING macomnet.ru (91.189.114.9) 56(84) bytes of data.
+[1762445624.402707] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=1 ttl=48 time=156 ms
+[1762445625.250164] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=2 ttl=48 time=149 ms
+[1762445626.251644] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=3 ttl=48 time=149 ms
+[1762445627.261377] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=4 ttl=48 time=158 ms
+[1762445628.257480] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=5 ttl=48 time=152 ms
+[1762445629.256071] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=6 ttl=48 time=149 ms
+[1762445630.257672] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=7 ttl=48 time=149 ms
+[1762445631.288594] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=8 ttl=48 time=179 ms
+[1762445632.278630] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=9 ttl=48 time=167 ms
+[1762445633.262036] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=10 ttl=48 time=149 ms
+[1762445634.317522] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=11 ttl=48 time=203 ms
+[1762445635.265002] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=12 ttl=48 time=149 ms
+[1762445636.269515] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=13 ttl=48 time=152 ms
+[1762445637.268115] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=14 ttl=48 time=149 ms
+[1762445638.269565] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=15 ttl=48 time=149 ms
+[1762445639.273515] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=16 ttl=48 time=152 ms
+[1762445640.314624] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=17 ttl=48 time=191 ms
+[1762445641.274280] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=18 ttl=48 time=150 ms
+[1762445642.276010] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=19 ttl=48 time=150 ms
+[1762445643.277659] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=20 ttl=48 time=150 ms
+[1762445644.289606] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=21 ttl=48 time=160 ms
+[1762445645.286574] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=22 ttl=48 time=156 ms
+[1762445646.281255] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=23 ttl=48 time=149 ms
+[1762445647.402419] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=24 ttl=48 time=269 ms
+[1762445648.336558] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=25 ttl=48 time=202 ms
+[1762445649.288444] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=26 ttl=48 time=153 ms
+[1762445650.286170] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=27 ttl=48 time=150 ms
+[1762445651.291504] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=28 ttl=48 time=153 ms
+[1762445652.289236] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=29 ttl=48 time=150 ms
+[1762445653.301414] 64 bytes from wcarp.hosting.nic.ru (91.189.114.9): icmp_seq=30 ttl=48 time=160 ms
+
+--- macomnet.ru ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 149.320/161.837/269.003/24.947 ms

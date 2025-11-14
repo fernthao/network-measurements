@@ -1,0 +1,35 @@
+PING ruta1000.com.ar (104.21.15.40) 56(84) bytes of data.
+[1762451644.758335] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=1 ttl=52 time=24.3 ms
+[1762451645.748214] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=2 ttl=52 time=27.6 ms
+[1762451646.730500] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=3 ttl=52 time=8.09 ms
+[1762451647.731868] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=4 ttl=52 time=8.07 ms
+[1762451648.752183] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=5 ttl=52 time=27.0 ms
+[1762451649.751084] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=6 ttl=52 time=24.6 ms
+[1762451650.736628] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=7 ttl=52 time=8.24 ms
+[1762451651.761212] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=8 ttl=52 time=31.3 ms
+[1762451652.758236] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=9 ttl=52 time=26.8 ms
+[1762451653.746214] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=10 ttl=52 time=12.7 ms
+[1762451654.743641] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=11 ttl=52 time=8.10 ms
+[1762451655.744917] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=12 ttl=52 time=8.06 ms
+[1762451656.757292] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=13 ttl=52 time=19.1 ms
+[1762451657.747630] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=14 ttl=52 time=8.05 ms
+[1762451658.749024] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=15 ttl=52 time=8.10 ms
+[1762451659.750600] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=16 ttl=52 time=8.26 ms
+[1762451660.752134] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=17 ttl=52 time=8.27 ms
+[1762451661.753792] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=18 ttl=52 time=8.33 ms
+[1762451662.771296] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=19 ttl=52 time=24.2 ms
+[1762451663.756694] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=20 ttl=52 time=8.16 ms
+[1762451664.758279] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=21 ttl=52 time=8.21 ms
+[1762451665.759814] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=22 ttl=52 time=8.24 ms
+[1762451666.775199] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=23 ttl=52 time=22.1 ms
+[1762451667.805340] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=24 ttl=52 time=50.8 ms
+[1762451668.763787] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=25 ttl=52 time=8.21 ms
+[1762451669.787262] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=26 ttl=52 time=30.2 ms
+[1762451670.766658] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=27 ttl=52 time=8.08 ms
+[1762451671.793299] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=28 ttl=52 time=33.2 ms
+[1762451672.769635] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=29 ttl=52 time=8.11 ms
+[1762451673.771737] 64 bytes from 104.21.15.40 (104.21.15.40): icmp_seq=30 ttl=52 time=8.77 ms
+
+--- ruta1000.com.ar ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.049/16.438/50.837/10.975 ms

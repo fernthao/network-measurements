@@ -1,0 +1,35 @@
+PING deseretnews.com (104.20.47.234) 56(84) bytes of data.
+[1762059503.540908] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=1 ttl=52 time=8.85 ms
+[1762059504.529066] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=2 ttl=52 time=8.81 ms
+[1762059505.530365] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=3 ttl=52 time=8.93 ms
+[1762059506.531757] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=4 ttl=52 time=8.99 ms
+[1762059507.532769] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=5 ttl=52 time=8.69 ms
+[1762059508.535014] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=6 ttl=52 time=8.82 ms
+[1762059509.536227] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=7 ttl=52 time=8.81 ms
+[1762059510.537376] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=8 ttl=52 time=8.79 ms
+[1762059511.538829] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=9 ttl=52 time=9.05 ms
+[1762059512.542709] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=10 ttl=52 time=11.6 ms
+[1762059513.541710] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=11 ttl=52 time=8.76 ms
+[1762059514.543986] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=12 ttl=52 time=8.84 ms
+[1762059515.545220] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=13 ttl=52 time=8.84 ms
+[1762059516.546288] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=14 ttl=52 time=8.80 ms
+[1762059517.548374] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=15 ttl=52 time=8.80 ms
+[1762059518.549446] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=16 ttl=52 time=8.73 ms
+[1762059519.551395] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=17 ttl=52 time=8.69 ms
+[1762059520.553858] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=18 ttl=52 time=9.08 ms
+[1762059521.554804] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=19 ttl=52 time=8.65 ms
+[1762059522.557021] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=20 ttl=52 time=8.78 ms
+[1762059523.558142] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=21 ttl=52 time=8.84 ms
+[1762059524.559809] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=22 ttl=52 time=9.43 ms
+[1762059525.561019] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=23 ttl=52 time=8.84 ms
+[1762059526.563080] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=24 ttl=52 time=9.78 ms
+[1762059527.564249] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=25 ttl=52 time=8.83 ms
+[1762059528.565457] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=26 ttl=52 time=8.95 ms
+[1762059529.569986] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=27 ttl=52 time=12.0 ms
+[1762059530.568105] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=28 ttl=52 time=8.71 ms
+[1762059531.570296] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=29 ttl=52 time=8.85 ms
+[1762059532.571499] 64 bytes from 104.20.47.234 (104.20.47.234): icmp_seq=30 ttl=52 time=8.84 ms
+
+--- deseretnews.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.650/9.078/12.029/0.760 ms

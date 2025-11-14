@@ -1,0 +1,35 @@
+PING librarything.com (104.20.45.66) 56(84) bytes of data.
+[1762453564.177017] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=1 ttl=52 time=24.5 ms
+[1762453565.163372] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=2 ttl=52 time=23.0 ms
+[1762453566.172248] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=3 ttl=52 time=30.6 ms
+[1762453567.151673] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=4 ttl=52 time=8.16 ms
+[1762453568.177355] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=5 ttl=52 time=32.4 ms
+[1762453569.154576] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=6 ttl=52 time=7.99 ms
+[1762453570.156053] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=7 ttl=52 time=8.17 ms
+[1762453571.195279] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=8 ttl=52 time=45.9 ms
+[1762453572.197466] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=9 ttl=52 time=46.9 ms
+[1762453573.184264] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=10 ttl=52 time=32.6 ms
+[1762453574.184471] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=11 ttl=52 time=31.0 ms
+[1762453575.167239] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=12 ttl=52 time=12.5 ms
+[1762453576.166200] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=13 ttl=52 time=9.65 ms
+[1762453577.167452] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=14 ttl=52 time=8.90 ms
+[1762453578.217295] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=15 ttl=52 time=57.6 ms
+[1762453579.170220] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=16 ttl=52 time=8.85 ms
+[1762453580.171497] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=17 ttl=52 time=8.08 ms
+[1762453581.180329] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=18 ttl=52 time=15.5 ms
+[1762453582.174768] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=19 ttl=52 time=8.18 ms
+[1762453583.180294] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=20 ttl=52 time=12.2 ms
+[1762453584.177378] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=21 ttl=52 time=7.95 ms
+[1762453585.189275] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=22 ttl=52 time=18.7 ms
+[1762453586.219176] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=23 ttl=52 time=46.7 ms
+[1762453587.182443] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=24 ttl=52 time=7.99 ms
+[1762453588.183568] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=25 ttl=52 time=7.92 ms
+[1762453589.184056] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=26 ttl=52 time=7.96 ms
+[1762453590.189191] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=27 ttl=52 time=11.9 ms
+[1762453591.186632] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=28 ttl=52 time=8.16 ms
+[1762453592.190046] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=29 ttl=52 time=10.1 ms
+[1762453593.189831] 64 bytes from 104.20.45.66 (104.20.45.66): icmp_seq=30 ttl=52 time=8.55 ms
+
+--- librarything.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 7.918/18.950/57.564/14.459 ms

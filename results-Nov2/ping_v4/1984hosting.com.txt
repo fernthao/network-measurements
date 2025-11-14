@@ -1,0 +1,35 @@
+PING 1984hosting.com (185.112.145.81) 56(84) bytes of data.
+[1762056310.215670] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=1 ttl=45 time=127 ms
+[1762056311.084156] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=2 ttl=45 time=127 ms
+[1762056312.084505] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=3 ttl=45 time=127 ms
+[1762056313.090792] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=4 ttl=45 time=133 ms
+[1762056314.091639] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=5 ttl=45 time=134 ms
+[1762056315.086144] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=6 ttl=45 time=127 ms
+[1762056316.086562] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=7 ttl=45 time=127 ms
+[1762056317.087204] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=8 ttl=45 time=127 ms
+[1762056318.087858] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=9 ttl=45 time=127 ms
+[1762056319.088428] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=10 ttl=45 time=127 ms
+[1762056320.088787] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=11 ttl=45 time=127 ms
+[1762056321.089219] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=12 ttl=45 time=127 ms
+[1762056322.089797] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=13 ttl=45 time=127 ms
+[1762056323.090361] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=14 ttl=45 time=127 ms
+[1762056324.090892] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=15 ttl=45 time=127 ms
+[1762056325.091437] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=16 ttl=45 time=127 ms
+[1762056326.094883] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=17 ttl=45 time=130 ms
+[1762056327.092465] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=18 ttl=45 time=127 ms
+[1762056328.093085] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=19 ttl=45 time=127 ms
+[1762056329.095962] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=20 ttl=45 time=130 ms
+[1762056330.094858] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=21 ttl=45 time=128 ms
+[1762056331.095605] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=22 ttl=45 time=127 ms
+[1762056332.146949] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=23 ttl=45 time=178 ms
+[1762056333.096522] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=24 ttl=45 time=127 ms
+[1762056334.097083] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=25 ttl=45 time=127 ms
+[1762056335.097885] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=26 ttl=45 time=127 ms
+[1762056336.098416] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=27 ttl=45 time=127 ms
+[1762056337.098895] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=28 ttl=45 time=127 ms
+[1762056338.116810] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=29 ttl=45 time=145 ms
+[1762056339.110919] 64 bytes from management.1984hosting.com (185.112.145.81): icmp_seq=30 ttl=45 time=138 ms
+
+--- 1984hosting.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29017ms
+rtt min/avg/max/mdev = 127.078/130.452/177.956/9.591 ms

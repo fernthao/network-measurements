@@ -1,0 +1,1 @@
+traceroute6: mobile.bg: No address associated with hostname

@@ -1,0 +1,16 @@
+{"content-type":["text/html; charset=utf-8"],
+"server":["openresty"],
+"etag":["W/\"47575-d2BvqeJRAQaSIRx7gwv95eWS9P0\""],
+"x-arc-pb-mx-id":["00000000"],
+"x-arc-pb-request-id":["a002fd20-5c6b-4d80-b7cc-07b02ae62f6b"],
+"last-modified":["Thu, 06 Nov 2025 21:37:00 GMT"],
+"x-edgeconnect-cache-status":["1"],
+"x-akamai-transformed":["9 56013 0 pmb=mRUM,2"],
+"cache-control":["private, max-age=60"],
+"expires":["Thu, 06 Nov 2025 21:38:56 GMT"],
+"date":["Thu, 06 Nov 2025 21:37:56 GMT"],
+"server-timing":["cdn-cache; desc=HIT","edge; dur=169","origin; dur=0","ak_p; desc=\"1762465075926_389546382_776076966_16880_22578_19_65_15\";dur=1"],
+"content-security-policy":["upgrade-insecure-requests"],
+"x-arc-ttl":["-1"],
+"x-arc-request-id":["0.8e013817.1762465075.2e41fea6"]
+}

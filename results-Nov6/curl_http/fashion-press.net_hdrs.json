@@ -1,0 +1,18 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 19:45:22 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"content-length":["213061"],
+"vary":["Accept-Encoding","Accept"],
+"x-frame-options":["SAMEORIGIN","SAMEORIGIN"],
+"x-xss-protection":["0"],
+"x-content-type-options":["nosniff"],
+"x-permitted-cross-domain-policies":["none"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"link":["</assets/application-bcf2eba95ad70679cd5862deb1ffbe2c68b297c9d366b5b7fe2b2b48fe5c28b7.css>; rel=preload; as=style; nopush,</assets/application-858bbd350ef0a13ae97ed5bef97da18101fd960501affcb7d93acf3474dd4197.js>; rel=preload; as=script; nopush"],
+"etag":["W/\"ca3d2ea8d8c5d283ba996cc119e962e0\""],
+"cache-control":["max-age=0, private, must-revalidate"],
+"set-cookie":["_fp_session=XdUlLwj8Z7sjdk1cNOVNSWZvQuNKdv9MfUrodUPhRYzYIdox2e37FOsCO2HyMOtd2MpP4KxnwOE8dzTkXhHuwUW4HlYfBJEZbfILw%2BcRL9eb83i1btKVyObS1bQwZLZAnanhNTGA4%2B8Ahx14UR875HxVU11O8fvIAm0q0iW1%2Bv2b8BUxaldAX00wg7OPPx6EXZ5KcvUKdcj%2F6FsH5QzjWTplK7C3K17Ws8UuL2LRBDl0JEoWtOM0seF68p%2BYQouUqvD1fH2kbXfKAbcGTvcjckBYrw%3D%3D--svlAJIYbe7aQZyeY--X4nomX%2FvQXj5mp1qObsnEQ%3D%3D; path=/; secure; HttpOnly; SameSite=Lax","app_uid=mX7xaWkM+tIwf58dFAYCAg==; expires=Fri, 06-Nov-26 19:45:22 GMT; domain=www.fashion-press.net; path=/"],
+"x-request-id":["f5c722df-0eee-42a2-91d7-8f1e6069ee96"],
+"x-runtime":["0.086892"],
+"strict-transport-security":["max-age=63072000; includeSubDomains"]
+}

@@ -1,0 +1,12 @@
+{"date":["Thu, 06 Nov 2025 22:06:07 GMT"],
+"content-type":["text/html"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"server":["nginx"],
+"vary":["Accept-Encoding"],
+"x-powered-by":["PHP/5.5.14"],
+"set-cookie":["PHPSESSID=ekfpvlrd64dehfttc65nk2mu45; path=/","azv=deleted; expires=Thu, 01-Jan-1970 00:00:01 GMT; Max-Age=0; path=/","azid=deleted; expires=Thu, 01-Jan-1970 00:00:01 GMT; Max-Age=0; path=/","locale=en_US; expires=Sun, 05-Nov-2028 22:06:07 GMT; Max-Age=94608000; path=/","offercountdown=1762466767; expires=Fri, 07-Nov-2025 22:06:07 GMT; Max-Age=86400; path=/","wid=N82F45FSTJ8QZNQWGNR7ES94R5Q598W9; expires=Mon, 23-Jan-2034 22:06:07 GMT; Max-Age=259200000; path=/","locale=en_US; expires=Sun, 05-Nov-2028 22:06:07 GMT; Max-Age=94608000; path=/"],
+"expires":["Thu, 19 Nov 1981 08:52:00 GMT"],
+"cache-control":["no-store, no-cache, must-revalidate, post-check=0, pre-check=0"],
+"pragma":["no-cache"]
+}

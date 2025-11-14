@@ -1,0 +1,35 @@
+PING eskimo.com (66.114.134.193) 56(84) bytes of data.
+[1762059253.264462] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=1 ttl=43 time=60.7 ms
+[1762059254.056886] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=2 ttl=43 time=60.3 ms
+[1762059255.057384] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=3 ttl=43 time=60.2 ms
+[1762059256.058873] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=4 ttl=43 time=61.2 ms
+[1762059257.058409] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=5 ttl=43 time=60.2 ms
+[1762059258.065620] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=6 ttl=43 time=67.0 ms
+[1762059259.059103] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=7 ttl=43 time=60.3 ms
+[1762059260.082909] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=8 ttl=43 time=83.5 ms
+[1762059261.061262] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=9 ttl=43 time=61.0 ms
+[1762059262.061829] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=10 ttl=43 time=60.3 ms
+[1762059263.063329] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=11 ttl=43 time=60.3 ms
+[1762059264.064791] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=12 ttl=43 time=60.2 ms
+[1762059265.066256] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=13 ttl=43 time=60.3 ms
+[1762059266.079900] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=14 ttl=43 time=72.3 ms
+[1762059267.074831] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=15 ttl=43 time=65.5 ms
+[1762059268.071241] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=16 ttl=43 time=60.2 ms
+[1762059269.073316] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=17 ttl=43 time=60.9 ms
+[1762059270.074970] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=18 ttl=43 time=61.4 ms
+[1762059271.077460] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=19 ttl=43 time=62.2 ms
+[1762059272.077089] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=20 ttl=43 time=60.4 ms
+[1762059273.079752] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=21 ttl=43 time=61.5 ms
+[1762059274.082214] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=22 ttl=43 time=62.2 ms
+[1762059275.081790] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=23 ttl=43 time=60.3 ms
+[1762059276.083221] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=24 ttl=43 time=60.2 ms
+[1762059277.086203] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=25 ttl=43 time=61.7 ms
+[1762059278.088596] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=26 ttl=43 time=62.1 ms
+[1762059279.089774] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=27 ttl=43 time=61.9 ms
+[1762059280.100734] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=28 ttl=43 time=71.6 ms
+[1762059281.092070] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=29 ttl=43 time=61.0 ms
+[1762059282.110871] 64 bytes from inuvik.eskimo.com (66.114.134.193): icmp_seq=30 ttl=43 time=78.5 ms
+
+--- eskimo.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29036ms
+rtt min/avg/max/mdev = 60.186/63.326/83.546/5.661 ms

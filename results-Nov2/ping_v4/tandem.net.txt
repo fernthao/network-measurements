@@ -1,0 +1,5 @@
+PING tandem.net (3.70.106.43) 56(84) bytes of data.
+
+--- tandem.net ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29686ms
+

@@ -1,0 +1,35 @@
+PING infojobs.net (3.160.22.118) 56(84) bytes of data.
+[1762046426.068900] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=1 ttl=243 time=5.88 ms
+[1762046427.056281] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=2 ttl=243 time=6.03 ms
+[1762046428.061870] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=3 ttl=243 time=10.2 ms
+[1762046429.080851] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=4 ttl=243 time=27.5 ms
+[1762046430.061464] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=5 ttl=243 time=6.14 ms
+[1762046431.081042] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=6 ttl=243 time=24.7 ms
+[1762046432.167014] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=7 ttl=243 time=109 ms
+[1762046433.065416] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=8 ttl=243 time=6.06 ms
+[1762046434.069474] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=9 ttl=243 time=8.68 ms
+[1762046435.120797] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=10 ttl=243 time=57.8 ms
+[1762046436.071364] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=11 ttl=243 time=7.33 ms
+[1762046437.108953] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=12 ttl=243 time=43.1 ms
+[1762046438.078643] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=13 ttl=243 time=11.3 ms
+[1762046439.081642] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=14 ttl=243 time=12.6 ms
+[1762046440.077073] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=15 ttl=243 time=6.01 ms
+[1762046441.078509] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=16 ttl=243 time=6.12 ms
+[1762046442.105824] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=17 ttl=243 time=31.8 ms
+[1762046443.081243] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=18 ttl=243 time=6.12 ms
+[1762046444.082902] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=19 ttl=243 time=6.19 ms
+[1762046445.105948] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=20 ttl=243 time=27.7 ms
+[1762046446.086279] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=21 ttl=243 time=5.90 ms
+[1762046447.140819] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=22 ttl=243 time=59.1 ms
+[1762046448.089799] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=23 ttl=243 time=6.63 ms
+[1762046449.101319] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=24 ttl=243 time=16.0 ms
+[1762046450.096811] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=25 ttl=243 time=9.98 ms
+[1762046451.094285] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=26 ttl=243 time=5.95 ms
+[1762046452.112647] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=27 ttl=243 time=23.0 ms
+[1762046453.097589] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=28 ttl=243 time=6.73 ms
+[1762046454.103847] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=29 ttl=243 time=11.0 ms
+[1762046455.100297] 64 bytes from server-3-160-22-118.cmh68.r.cloudfront.net (3.160.22.118): icmp_seq=30 ttl=243 time=6.05 ms
+
+--- infojobs.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 5.880/19.032/109.466/22.331 ms

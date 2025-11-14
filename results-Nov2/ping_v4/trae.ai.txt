@@ -1,0 +1,35 @@
+PING a675.t.akamai.net (23.212.6.232) 56(84) bytes of data.
+[1762052201.102838] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=1 ttl=51 time=14.6 ms
+[1762052202.083080] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=2 ttl=51 time=15.0 ms
+[1762052203.084008] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=3 ttl=51 time=14.6 ms
+[1762052204.086072] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=4 ttl=51 time=14.6 ms
+[1762052205.088092] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=5 ttl=51 time=14.7 ms
+[1762052206.090100] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=6 ttl=51 time=14.7 ms
+[1762052207.092182] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=7 ttl=51 time=14.8 ms
+[1762052208.097994] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=8 ttl=51 time=18.4 ms
+[1762052209.143045] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=9 ttl=51 time=61.8 ms
+[1762052210.097918] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=10 ttl=51 time=14.6 ms
+[1762052211.099869] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=11 ttl=51 time=14.7 ms
+[1762052212.101876] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=12 ttl=51 time=14.7 ms
+[1762052213.107022] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=13 ttl=51 time=17.8 ms
+[1762052214.104919] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=14 ttl=51 time=14.6 ms
+[1762052215.127985] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=15 ttl=51 time=35.7 ms
+[1762052216.108745] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=16 ttl=51 time=14.5 ms
+[1762052217.110781] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=17 ttl=51 time=14.7 ms
+[1762052218.112744] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=18 ttl=51 time=14.8 ms
+[1762052219.114920] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=19 ttl=51 time=14.8 ms
+[1762052220.115776] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=20 ttl=51 time=14.6 ms
+[1762052221.117974] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=21 ttl=51 time=15.0 ms
+[1762052222.122101] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=22 ttl=51 time=17.8 ms
+[1762052223.120092] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=23 ttl=51 time=14.7 ms
+[1762052224.122166] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=24 ttl=51 time=14.7 ms
+[1762052225.124287] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=25 ttl=51 time=14.8 ms
+[1762052226.125366] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=26 ttl=51 time=14.6 ms
+[1762052227.127430] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=27 ttl=51 time=14.7 ms
+[1762052228.129517] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=28 ttl=51 time=14.7 ms
+[1762052229.131991] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=29 ttl=51 time=15.2 ms
+[1762052230.135097] 64 bytes from a23-212-6-232.deploy.static.akamaitechnologies.com (23.212.6.232): icmp_seq=30 ttl=51 time=16.8 ms
+
+--- a675.t.akamai.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 14.511/17.389/61.764/9.083 ms

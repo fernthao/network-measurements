@@ -1,0 +1,12 @@
+{"accept-ranges":["bytes"],
+"age":["0"],
+"cache-control":["public,max-age=0,must-revalidate"],
+"cache-status":["\"Netlify Edge\"; fwd=miss"],
+"content-type":["text/html; charset=UTF-8"],
+"date":["Thu, 06 Nov 2025 16:55:31 GMT"],
+"etag":["\"d0a575929e00d542a651b19b23222e22-ssl\""],
+"server":["Netlify"],
+"strict-transport-security":["max-age=31536000"],
+"x-nf-request-id":["01K9D1GH3HQK99JSY8NCKECC0W"],
+"content-length":["452392"]
+}

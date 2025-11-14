@@ -1,0 +1,34 @@
+PING accedo.tv (18.238.25.12) 56(84) bytes of data.
+[1762458375.153695] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=1 ttl=243 time=38.7 ms
+[1762458376.130224] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=2 ttl=243 time=17.2 ms
+[1762458377.141079] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=3 ttl=243 time=26.5 ms
+[1762458378.129298] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=4 ttl=243 time=12.8 ms
+[1762458380.227264] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=6 ttl=243 time=82.9 ms
+[1762458381.174404] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=7 ttl=243 time=28.8 ms
+[1762458382.155961] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=8 ttl=243 time=9.25 ms
+[1762458383.180035] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=9 ttl=243 time=31.8 ms
+[1762458384.168130] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=10 ttl=243 time=17.8 ms
+[1762458385.158387] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=11 ttl=243 time=5.92 ms
+[1762458386.197108] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=12 ttl=243 time=43.2 ms
+[1762458387.161197] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=13 ttl=243 time=5.77 ms
+[1762458388.170157] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=14 ttl=243 time=12.5 ms
+[1762458389.225429] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=15 ttl=243 time=65.7 ms
+[1762458390.201010] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=16 ttl=243 time=40.3 ms
+[1762458391.170114] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=17 ttl=243 time=7.68 ms
+[1762458392.174104] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=18 ttl=243 time=9.55 ms
+[1762458393.183102] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=19 ttl=243 time=16.6 ms
+[1762458394.186014] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=20 ttl=243 time=17.9 ms
+[1762458395.194403] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=21 ttl=243 time=24.9 ms
+[1762458396.220168] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=22 ttl=243 time=49.4 ms
+[1762458397.237198] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=23 ttl=243 time=64.5 ms
+[1762458398.180507] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=24 ttl=243 time=6.05 ms
+[1762458399.188413] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=25 ttl=243 time=12.5 ms
+[1762458400.183711] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=26 ttl=243 time=5.92 ms
+[1762458401.211045] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=27 ttl=243 time=31.9 ms
+[1762458402.200126] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=28 ttl=243 time=19.7 ms
+[1762458403.190186] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=29 ttl=243 time=7.59 ms
+[1762458404.190475] 64 bytes from server-18-238-25-12.cmh68.r.cloudfront.net (18.238.25.12): icmp_seq=30 ttl=243 time=5.94 ms
+
+--- accedo.tv ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29073ms
+rtt min/avg/max/mdev = 5.767/24.807/82.928/20.063 ms

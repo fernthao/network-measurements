@@ -1,0 +1,2 @@
+mbimg.org: No address associated with hostname
+Cannot handle "host" cmdline arg `mbimg.org' on position 1 (argc 7)

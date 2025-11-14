@@ -1,0 +1,35 @@
+PING nero.com (193.24.239.210) 56(84) bytes of data.
+[1762058914.955785] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=1 ttl=48 time=112 ms
+[1762058915.067887] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=2 ttl=48 time=112 ms
+[1762058916.067660] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=3 ttl=48 time=111 ms
+[1762058917.068255] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=4 ttl=48 time=111 ms
+[1762058918.068851] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=5 ttl=48 time=111 ms
+[1762058919.069540] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=6 ttl=48 time=111 ms
+[1762058920.071687] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=7 ttl=48 time=113 ms
+[1762058921.070248] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=8 ttl=48 time=111 ms
+[1762058922.082259] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=9 ttl=48 time=123 ms
+[1762058923.070723] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=10 ttl=48 time=111 ms
+[1762058924.071389] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=11 ttl=48 time=111 ms
+[1762058925.072161] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=12 ttl=48 time=111 ms
+[1762058926.073100] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=13 ttl=48 time=112 ms
+[1762058927.073761] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=14 ttl=48 time=111 ms
+[1762058928.074447] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=15 ttl=48 time=111 ms
+[1762058929.075434] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=16 ttl=48 time=112 ms
+[1762058930.076230] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=17 ttl=48 time=111 ms
+[1762058931.116937] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=18 ttl=48 time=151 ms
+[1762058932.077880] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=19 ttl=48 time=112 ms
+[1762058933.078615] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=20 ttl=48 time=111 ms
+[1762058934.115310] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=21 ttl=48 time=147 ms
+[1762058935.080069] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=22 ttl=48 time=112 ms
+[1762058936.095011] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=23 ttl=48 time=126 ms
+[1762058937.126885] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=24 ttl=48 time=157 ms
+[1762058938.082404] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=25 ttl=48 time=111 ms
+[1762058939.083299] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=26 ttl=48 time=112 ms
+[1762058940.084306] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=27 ttl=48 time=112 ms
+[1762058941.084917] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=28 ttl=48 time=111 ms
+[1762058942.085490] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=29 ttl=48 time=111 ms
+[1762058943.105024] 64 bytes from web2.nero.com (193.24.239.210): icmp_seq=30 ttl=48 time=130 ms
+
+--- nero.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29181ms
+rtt min/avg/max/mdev = 111.228/117.025/156.587/12.494 ms

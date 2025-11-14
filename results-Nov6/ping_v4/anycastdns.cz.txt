@@ -1,0 +1,35 @@
+PING anycastdns.cz (185.82.212.80) 56(84) bytes of data.
+[1762452773.381673] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=1 ttl=47 time=113 ms
+[1762452773.888834] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=2 ttl=47 time=114 ms
+[1762452774.897789] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=3 ttl=47 time=122 ms
+[1762452775.917738] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=4 ttl=47 time=140 ms
+[1762452776.908823] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=5 ttl=47 time=129 ms
+[1762452777.893841] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=6 ttl=47 time=113 ms
+[1762452778.900731] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=7 ttl=47 time=119 ms
+[1762452779.900871] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=8 ttl=47 time=117 ms
+[1762452780.910859] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=9 ttl=47 time=126 ms
+[1762452781.901766] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=10 ttl=47 time=115 ms
+[1762452782.903804] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=11 ttl=47 time=115 ms
+[1762452783.906166] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=12 ttl=47 time=116 ms
+[1762452784.959792] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=13 ttl=47 time=168 ms
+[1762452785.908857] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=14 ttl=47 time=116 ms
+[1762452786.906898] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=15 ttl=47 time=113 ms
+[1762452787.912835] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=16 ttl=47 time=118 ms
+[1762452788.909946] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=17 ttl=47 time=113 ms
+[1762452789.936003] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=18 ttl=47 time=138 ms
+[1762452790.914816] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=19 ttl=47 time=116 ms
+[1762452791.913988] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=20 ttl=47 time=113 ms
+[1762452792.923882] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=21 ttl=47 time=122 ms
+[1762452793.918242] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=22 ttl=47 time=114 ms
+[1762452794.931777] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=23 ttl=47 time=126 ms
+[1762452795.974844] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=24 ttl=47 time=168 ms
+[1762452796.944893] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=25 ttl=47 time=137 ms
+[1762452797.921849] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=26 ttl=47 time=113 ms
+[1762452798.951845] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=27 ttl=47 time=141 ms
+[1762452799.926075] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=28 ttl=47 time=113 ms
+[1762452800.927156] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=29 ttl=47 time=113 ms
+[1762452801.928926] 64 bytes from 80.ry.cz (185.82.212.80): icmp_seq=30 ttl=47 time=114 ms
+
+--- anycastdns.cz ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 112.766/123.062/168.412/14.804 ms

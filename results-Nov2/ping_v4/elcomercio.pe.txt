@@ -1,0 +1,35 @@
+PING elcomercio.pe (184.25.113.140) 56(84) bytes of data.
+[1762047370.325551] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=1 ttl=52 time=14.3 ms
+[1762047371.313215] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=2 ttl=52 time=14.3 ms
+[1762047372.341953] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=3 ttl=52 time=41.3 ms
+[1762047373.316759] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=4 ttl=52 time=14.4 ms
+[1762047374.331796] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=5 ttl=52 time=27.6 ms
+[1762047375.320400] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=6 ttl=52 time=14.2 ms
+[1762047376.321810] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=7 ttl=52 time=14.1 ms
+[1762047377.323425] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=8 ttl=52 time=14.2 ms
+[1762047378.324812] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=9 ttl=52 time=14.1 ms
+[1762047379.345847] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=10 ttl=52 time=33.6 ms
+[1762047380.328371] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=11 ttl=52 time=14.2 ms
+[1762047381.329943] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=12 ttl=52 time=14.2 ms
+[1762047382.331570] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=13 ttl=52 time=14.2 ms
+[1762047383.333771] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=14 ttl=52 time=14.5 ms
+[1762047384.335451] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=15 ttl=52 time=14.3 ms
+[1762047385.360980] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=16 ttl=52 time=38.1 ms
+[1762047386.338364] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=17 ttl=52 time=14.2 ms
+[1762047387.340151] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=18 ttl=52 time=14.3 ms
+[1762047388.341255] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=19 ttl=52 time=14.3 ms
+[1762047389.343074] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=20 ttl=52 time=14.3 ms
+[1762047390.352858] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=21 ttl=52 time=22.1 ms
+[1762047391.349007] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=22 ttl=52 time=16.6 ms
+[1762047392.349018] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=23 ttl=52 time=14.6 ms
+[1762047393.357819] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=24 ttl=52 time=21.5 ms
+[1762047394.352441] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=25 ttl=52 time=14.3 ms
+[1762047395.354104] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=26 ttl=52 time=14.3 ms
+[1762047396.355794] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=27 ttl=52 time=14.4 ms
+[1762047397.357840] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=28 ttl=52 time=14.8 ms
+[1762047398.359511] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=29 ttl=52 time=14.3 ms
+[1762047399.361159] 64 bytes from a184-25-113-140.deploy.static.akamaitechnologies.com (184.25.113.140): icmp_seq=30 ttl=52 time=14.3 ms
+
+--- elcomercio.pe ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 14.064/17.663/41.319/7.359 ms

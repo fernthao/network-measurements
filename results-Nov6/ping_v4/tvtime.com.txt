@@ -1,0 +1,35 @@
+PING tvtime.com (3.170.131.83) 56(84) bytes of data.
+[1762467513.703546] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=1 ttl=244 time=5.88 ms
+[1762467514.702802] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=2 ttl=244 time=5.91 ms
+[1762467515.704052] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=3 ttl=244 time=5.92 ms
+[1762467516.705305] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=4 ttl=244 time=5.93 ms
+[1762467517.706666] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=5 ttl=244 time=5.97 ms
+[1762467518.708446] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=6 ttl=244 time=6.44 ms
+[1762467519.726440] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=7 ttl=244 time=22.7 ms
+[1762467520.711530] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=8 ttl=244 time=5.78 ms
+[1762467521.713745] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=9 ttl=244 time=5.97 ms
+[1762467522.714974] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=10 ttl=244 time=5.91 ms
+[1762467523.716136] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=11 ttl=244 time=5.86 ms
+[1762467524.728484] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=12 ttl=244 time=16.0 ms
+[1762467525.727368] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=13 ttl=244 time=13.6 ms
+[1762467526.723509] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=14 ttl=244 time=7.79 ms
+[1762467527.767451] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=15 ttl=244 time=49.6 ms
+[1762467528.725680] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=16 ttl=244 time=5.93 ms
+[1762467529.727372] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=17 ttl=244 time=6.32 ms
+[1762467530.728587] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=18 ttl=244 time=5.91 ms
+[1762467531.732418] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=19 ttl=244 time=8.49 ms
+[1762467532.731629] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=20 ttl=244 time=5.89 ms
+[1762467533.737267] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=21 ttl=244 time=10.4 ms
+[1762467534.734471] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=22 ttl=244 time=5.87 ms
+[1762467535.735684] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=23 ttl=244 time=5.77 ms
+[1762467536.737059] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=24 ttl=244 time=6.10 ms
+[1762467537.757637] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=25 ttl=244 time=25.3 ms
+[1762467538.739876] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=26 ttl=244 time=5.93 ms
+[1762467539.741276] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=27 ttl=244 time=6.01 ms
+[1762467540.742383] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=28 ttl=244 time=5.83 ms
+[1762467541.765306] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=29 ttl=244 time=26.6 ms
+[1762467542.752512] 64 bytes from server-3-170-131-83.cmh68.r.cloudfront.net (3.170.131.83): icmp_seq=30 ttl=244 time=11.9 ms
+
+--- tvtime.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 5.765/10.382/49.615/9.350 ms

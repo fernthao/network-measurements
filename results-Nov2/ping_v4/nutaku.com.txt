@@ -1,0 +1,35 @@
+PING nutaku.com (66.254.114.205) 56(84) bytes of data.
+[1762057342.676870] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=1 ttl=51 time=12.6 ms
+[1762057343.541847] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=2 ttl=51 time=13.6 ms
+[1762057344.542922] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=3 ttl=51 time=12.7 ms
+[1762057345.563867] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=4 ttl=51 time=31.6 ms
+[1762057346.547023] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=5 ttl=51 time=12.7 ms
+[1762057347.549178] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=6 ttl=51 time=12.6 ms
+[1762057348.551056] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=7 ttl=51 time=12.5 ms
+[1762057349.552975] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=8 ttl=51 time=12.6 ms
+[1762057350.554829] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=9 ttl=51 time=12.6 ms
+[1762057351.556937] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=10 ttl=51 time=12.7 ms
+[1762057352.559057] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=11 ttl=51 time=12.7 ms
+[1762057353.560952] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=12 ttl=51 time=12.5 ms
+[1762057354.564742] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=13 ttl=51 time=14.4 ms
+[1762057355.564780] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=14 ttl=51 time=12.7 ms
+[1762057356.566753] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=15 ttl=51 time=12.6 ms
+[1762057357.568895] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=16 ttl=51 time=12.7 ms
+[1762057358.570047] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=17 ttl=51 time=12.7 ms
+[1762057359.570906] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=18 ttl=51 time=12.5 ms
+[1762057360.609836] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=19 ttl=51 time=49.5 ms
+[1762057361.574920] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=20 ttl=51 time=12.8 ms
+[1762057362.577040] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=21 ttl=51 time=12.7 ms
+[1762057363.621752] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=22 ttl=51 time=56.3 ms
+[1762057364.579959] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=23 ttl=51 time=12.8 ms
+[1762057365.581118] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=24 ttl=51 time=12.7 ms
+[1762057366.582278] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=25 ttl=51 time=12.8 ms
+[1762057367.599952] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=26 ttl=51 time=29.2 ms
+[1762057368.585006] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=27 ttl=51 time=12.6 ms
+[1762057369.586908] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=28 ttl=51 time=12.6 ms
+[1762057370.588959] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=29 ttl=51 time=12.7 ms
+[1762057371.672917] 64 bytes from reflectededge.reflected.net (66.254.114.205): icmp_seq=30 ttl=51 time=94.6 ms
+
+--- nutaku.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29052ms
+rtt min/avg/max/mdev = 12.482/19.345/94.576/17.579 ms

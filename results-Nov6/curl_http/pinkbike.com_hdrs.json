@@ -1,0 +1,11 @@
+{"date":["Thu, 06 Nov 2025 21:44:24 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"x-frame-options":["SAMEORIGIN"],
+"referrer-policy":["same-origin"],
+"cache-control":["private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"],
+"expires":["Thu, 01 Jan 1970 00:00:01 GMT"],
+"set-cookie":["__cf_bm=PMAJ6hKAJUsAEVQwMMZmx4Tma3YhaK9m7LkpkTDlu0c-1762465464-1.0.1.1-Y3HhA6sPCQthZ6ByHYG5Uc5swC66nWW1nyyDEbuy_yve.4X6c9fsf07pLsL46D_6VI18FWxjeMJkEhpK9oLHForCgtofM6YfV9oaTCbPP3c; path=/; expires=Thu, 06-Nov-25 22:14:24 GMT; domain=.pinkbike.com; HttpOnly; Secure; SameSite=None"],
+"strict-transport-security":["max-age=15552000; includeSubDomains; preload"],
+"server":["cloudflare"],
+"cf-ray":["99a7c59f1a0ce7fc-ORD"]
+}

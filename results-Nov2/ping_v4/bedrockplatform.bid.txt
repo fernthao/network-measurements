@@ -1,0 +1,1 @@
+ping: bedrockplatform.bid: No address associated with hostname

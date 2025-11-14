@@ -1,0 +1,35 @@
+PING halowaypoint.com (20.49.104.55) 56(84) bytes of data.
+[1762060429.680166] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=1 ttl=107 time=42.3 ms
+[1762060430.644282] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=2 ttl=107 time=25.8 ms
+[1762060431.645606] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=3 ttl=107 time=25.8 ms
+[1762060432.646838] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=4 ttl=107 time=25.8 ms
+[1762060433.648011] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=5 ttl=107 time=25.8 ms
+[1762060434.649416] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=6 ttl=107 time=25.9 ms
+[1762060435.652998] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=7 ttl=107 time=28.2 ms
+[1762060436.652182] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=8 ttl=107 time=25.8 ms
+[1762060437.653399] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=9 ttl=107 time=25.9 ms
+[1762060438.654697] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=10 ttl=107 time=26.0 ms
+[1762060439.655967] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=11 ttl=107 time=26.0 ms
+[1762060440.657254] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=12 ttl=107 time=25.9 ms
+[1762060441.658539] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=13 ttl=107 time=26.0 ms
+[1762060442.659870] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=14 ttl=107 time=25.9 ms
+[1762060443.661166] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=15 ttl=107 time=25.9 ms
+[1762060444.662523] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=16 ttl=107 time=26.0 ms
+[1762060445.663963] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=17 ttl=107 time=26.0 ms
+[1762060446.665320] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=18 ttl=107 time=25.9 ms
+[1762060447.666641] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=19 ttl=107 time=26.1 ms
+[1762060448.667841] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=20 ttl=107 time=25.9 ms
+[1762060449.669269] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=21 ttl=107 time=26.0 ms
+[1762060450.670519] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=22 ttl=107 time=25.9 ms
+[1762060451.671991] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=23 ttl=107 time=26.0 ms
+[1762060452.675340] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=24 ttl=107 time=27.9 ms
+[1762060453.674484] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=25 ttl=107 time=25.8 ms
+[1762060454.675690] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=26 ttl=107 time=25.8 ms
+[1762060455.717787] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=27 ttl=107 time=66.8 ms
+[1762060456.678919] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=28 ttl=107 time=25.8 ms
+[1762060457.680257] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=29 ttl=107 time=25.9 ms
+[1762060458.681883] 64 bytes from 20.49.104.55 (20.49.104.55): icmp_seq=30 ttl=107 time=26.2 ms
+
+--- halowaypoint.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29039ms
+rtt min/avg/max/mdev = 25.751/27.974/66.796/7.792 ms

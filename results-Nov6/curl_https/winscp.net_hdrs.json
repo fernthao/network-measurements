@@ -1,0 +1,10 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 18:55:04 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"x-powered-by":["PHP/8.3.27","PleskLin"],
+"vary":["Accept-Encoding"],
+"x-frame-options":["SAMEORIGIN","SAMEORIGIN"],
+"access-control-allow-origin":["*"]
+}

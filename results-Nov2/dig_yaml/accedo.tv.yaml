@@ -1,0 +1,33 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-02T03:44:13.132Z
+    response_time: !!timestamp 2025-11-02T03:44:13.132Z
+    message_size: 102b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 19230
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 4
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'accedo.tv. IN A'
+      ANSWER_SECTION:
+        - 'accedo.tv. 17 IN A 18.238.25.12'
+        - 'accedo.tv. 17 IN A 18.238.25.90'
+        - 'accedo.tv. 17 IN A 18.238.25.77'
+        - 'accedo.tv. 17 IN A 18.238.25.45'

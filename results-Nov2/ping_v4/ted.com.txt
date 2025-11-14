@@ -1,0 +1,35 @@
+PING ted.com (98.90.9.130) 56(84) bytes of data.
+[1762044707.366613] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=1 ttl=241 time=19.9 ms
+[1762044708.338573] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=2 ttl=241 time=19.7 ms
+[1762044709.340657] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=3 ttl=241 time=19.8 ms
+[1762044710.342653] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=4 ttl=241 time=19.8 ms
+[1762044711.344742] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=5 ttl=241 time=19.8 ms
+[1762044712.346566] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=6 ttl=241 time=19.6 ms
+[1762044713.348628] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=7 ttl=241 time=19.8 ms
+[1762044714.350719] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=8 ttl=241 time=19.8 ms
+[1762044715.352860] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=9 ttl=241 time=19.8 ms
+[1762044716.354212] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=10 ttl=241 time=20.1 ms
+[1762044717.355275] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=11 ttl=241 time=19.7 ms
+[1762044718.357632] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=12 ttl=241 time=20.0 ms
+[1762044719.358971] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=13 ttl=241 time=19.9 ms
+[1762044720.359867] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=14 ttl=241 time=19.8 ms
+[1762044721.361953] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=15 ttl=241 time=19.8 ms
+[1762044722.364142] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=16 ttl=241 time=19.9 ms
+[1762044723.365178] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=17 ttl=241 time=19.8 ms
+[1762044724.367211] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=18 ttl=241 time=19.8 ms
+[1762044725.369451] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=19 ttl=241 time=20.0 ms
+[1762044726.370670] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=20 ttl=241 time=20.0 ms
+[1762044727.371888] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=21 ttl=241 time=19.9 ms
+[1762044728.372990] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=22 ttl=241 time=19.7 ms
+[1762044729.375360] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=23 ttl=241 time=20.1 ms
+[1762044730.376634] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=24 ttl=241 time=19.9 ms
+[1762044731.377636] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=25 ttl=241 time=19.7 ms
+[1762044732.379574] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=26 ttl=241 time=19.7 ms
+[1762044733.381545] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=27 ttl=241 time=19.7 ms
+[1762044734.383937] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=28 ttl=241 time=19.9 ms
+[1762044735.385254] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=29 ttl=241 time=20.0 ms
+[1762044736.386428] 64 bytes from ec2-98-90-9-130.compute-1.amazonaws.com (98.90.9.130): icmp_seq=30 ttl=241 time=19.8 ms
+
+--- ted.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 19.618/19.845/20.122/0.121 ms

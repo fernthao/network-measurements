@@ -1,0 +1,35 @@
+PING gcore.com (92.38.145.145) 56(84) bytes of data.
+[1762049281.343523] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=1 ttl=51 time=36.1 ms
+[1762049282.304694] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=2 ttl=51 time=11.0 ms
+[1762049283.311142] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=3 ttl=51 time=16.0 ms
+[1762049284.309935] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=4 ttl=51 time=13.5 ms
+[1762049285.309391] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=5 ttl=51 time=11.1 ms
+[1762049286.310687] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=6 ttl=51 time=11.1 ms
+[1762049287.312041] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=7 ttl=51 time=11.1 ms
+[1762049288.313501] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=8 ttl=51 time=10.9 ms
+[1762049289.318651] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=9 ttl=51 time=14.8 ms
+[1762049290.316960] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=10 ttl=51 time=12.1 ms
+[1762049291.317595] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=11 ttl=51 time=11.2 ms
+[1762049292.319483] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=12 ttl=51 time=11.4 ms
+[1762049293.320848] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=13 ttl=51 time=11.0 ms
+[1762049294.322425] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=14 ttl=51 time=11.1 ms
+[1762049295.324355] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=15 ttl=51 time=11.6 ms
+[1762049296.326244] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=16 ttl=51 time=11.5 ms
+[1762049297.327951] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=17 ttl=51 time=11.3 ms
+[1762049298.332995] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=18 ttl=51 time=14.6 ms
+[1762049299.331685] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=19 ttl=51 time=11.2 ms
+[1762049300.334365] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=20 ttl=51 time=12.3 ms
+[1762049301.335151] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=21 ttl=51 time=11.3 ms
+[1762049302.336861] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=22 ttl=51 time=11.2 ms
+[1762049303.343750] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=23 ttl=51 time=16.6 ms
+[1762049304.346988] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=24 ttl=51 time=17.8 ms
+[1762049305.341454] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=25 ttl=51 time=11.0 ms
+[1762049306.344964] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=26 ttl=51 time=13.2 ms
+[1762049307.344462] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=27 ttl=51 time=11.2 ms
+[1762049308.345938] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=28 ttl=51 time=11.1 ms
+[1762049309.347868] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=29 ttl=51 time=11.4 ms
+[1762049310.359149] 64 bytes from 92.38.145.145 (92.38.145.145): icmp_seq=30 ttl=51 time=20.8 ms
+
+--- gcore.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 10.885/13.341/36.066/4.841 ms

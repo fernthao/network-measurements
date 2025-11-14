@@ -1,0 +1,2 @@
+fastcloudcdn.net: No address associated with hostname
+Cannot handle "host" cmdline arg `fastcloudcdn.net' on position 1 (argc 7)

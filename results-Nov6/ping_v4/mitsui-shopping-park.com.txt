@@ -1,0 +1,35 @@
+PING mitsui-shopping-park.com (23.215.11.229) 56(84) bytes of data.
+[1762453831.758653] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=1 ttl=46 time=8.84 ms
+[1762453832.748409] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=2 ttl=46 time=21.5 ms
+[1762453833.762250] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=3 ttl=46 time=33.5 ms
+[1762453834.810231] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=4 ttl=46 time=79.7 ms
+[1762453835.802438] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=5 ttl=46 time=70.0 ms
+[1762453836.769253] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=6 ttl=46 time=35.6 ms
+[1762453837.744099] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=7 ttl=46 time=8.53 ms
+[1762453838.748357] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=8 ttl=46 time=11.0 ms
+[1762453839.768301] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=9 ttl=46 time=29.6 ms
+[1762453840.762482] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=10 ttl=46 time=21.9 ms
+[1762453841.762279] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=11 ttl=46 time=20.5 ms
+[1762453842.753382] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=12 ttl=46 time=9.78 ms
+[1762453843.765367] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=13 ttl=46 time=19.7 ms
+[1762453844.758221] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=14 ttl=46 time=10.6 ms
+[1762453845.795347] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=15 ttl=46 time=45.8 ms
+[1762453846.761395] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=16 ttl=46 time=9.76 ms
+[1762453847.762388] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=17 ttl=46 time=8.68 ms
+[1762453848.764485] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=18 ttl=46 time=8.82 ms
+[1762453849.787357] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=19 ttl=46 time=29.6 ms
+[1762453850.786320] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=20 ttl=46 time=26.7 ms
+[1762453851.771195] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=21 ttl=46 time=9.62 ms
+[1762453852.772102] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=22 ttl=46 time=8.65 ms
+[1762453853.832275] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=23 ttl=46 time=66.9 ms
+[1762453854.812332] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=24 ttl=46 time=45.8 ms
+[1762453855.809356] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=25 ttl=46 time=40.8 ms
+[1762453856.808511] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=26 ttl=46 time=37.9 ms
+[1762453857.840688] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=27 ttl=46 time=68.8 ms
+[1762453858.791405] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=28 ttl=46 time=17.5 ms
+[1762453859.789375] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=29 ttl=46 time=13.7 ms
+[1762453860.800251] 64 bytes from a23-215-11-229.deploy.static.akamaitechnologies.com (23.215.11.229): icmp_seq=30 ttl=46 time=22.6 ms
+
+--- mitsui-shopping-park.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29053ms
+rtt min/avg/max/mdev = 8.533/28.070/79.671/20.494 ms

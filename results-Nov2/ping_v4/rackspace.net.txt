@@ -1,0 +1,5 @@
+PING rackspace.net (207.97.209.147) 56(84) bytes of data.
+
+--- rackspace.net ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29679ms
+

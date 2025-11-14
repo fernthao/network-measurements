@@ -1,0 +1,35 @@
+PING myshoptet.com (185.184.254.10) 56(84) bytes of data.
+[1762052765.484339] 64 bytes from 185.184.254.10: icmp_seq=1 ttl=49 time=141 ms
+[1762052765.598008] 64 bytes from 185.184.254.10: icmp_seq=2 ttl=49 time=113 ms
+[1762052766.665851] 64 bytes from 185.184.254.10: icmp_seq=3 ttl=49 time=180 ms
+[1762052767.598964] 64 bytes from 185.184.254.10: icmp_seq=4 ttl=49 time=111 ms
+[1762052768.630930] 64 bytes from 185.184.254.10: icmp_seq=5 ttl=49 time=142 ms
+[1762052769.643020] 64 bytes from 185.184.254.10: icmp_seq=6 ttl=49 time=152 ms
+[1762052770.609936] 64 bytes from 185.184.254.10: icmp_seq=7 ttl=49 time=118 ms
+[1762052771.610136] 64 bytes from 185.184.254.10: icmp_seq=8 ttl=49 time=116 ms
+[1762052772.606139] 64 bytes from 185.184.254.10: icmp_seq=9 ttl=49 time=111 ms
+[1762052773.607291] 64 bytes from 185.184.254.10: icmp_seq=10 ttl=49 time=111 ms
+[1762052774.609966] 64 bytes from 185.184.254.10: icmp_seq=11 ttl=49 time=112 ms
+[1762052775.610161] 64 bytes from 185.184.254.10: icmp_seq=12 ttl=49 time=111 ms
+[1762052776.611358] 64 bytes from 185.184.254.10: icmp_seq=13 ttl=49 time=111 ms
+[1762052777.660901] 64 bytes from 185.184.254.10: icmp_seq=14 ttl=49 time=159 ms
+[1762052778.613710] 64 bytes from 185.184.254.10: icmp_seq=15 ttl=49 time=111 ms
+[1762052779.629018] 64 bytes from 185.184.254.10: icmp_seq=16 ttl=49 time=124 ms
+[1762052780.705990] 64 bytes from 185.184.254.10: icmp_seq=17 ttl=49 time=200 ms
+[1762052781.622988] 64 bytes from 185.184.254.10: icmp_seq=18 ttl=49 time=115 ms
+[1762052782.637953] 64 bytes from 185.184.254.10: icmp_seq=19 ttl=49 time=129 ms
+[1762052783.628954] 64 bytes from 185.184.254.10: icmp_seq=20 ttl=49 time=118 ms
+[1762052784.623117] 64 bytes from 185.184.254.10: icmp_seq=21 ttl=49 time=111 ms
+[1762052785.625283] 64 bytes from 185.184.254.10: icmp_seq=22 ttl=49 time=112 ms
+[1762052786.680002] 64 bytes from 185.184.254.10: icmp_seq=23 ttl=49 time=166 ms
+[1762052787.627116] 64 bytes from 185.184.254.10: icmp_seq=24 ttl=49 time=111 ms
+[1762052788.628268] 64 bytes from 185.184.254.10: icmp_seq=25 ttl=49 time=111 ms
+[1762052789.657022] 64 bytes from 185.184.254.10: icmp_seq=26 ttl=49 time=139 ms
+[1762052790.630257] 64 bytes from 185.184.254.10: icmp_seq=27 ttl=49 time=111 ms
+[1762052791.631509] 64 bytes from 185.184.254.10: icmp_seq=28 ttl=49 time=111 ms
+[1762052792.646001] 64 bytes from 185.184.254.10: icmp_seq=29 ttl=49 time=125 ms
+[1762052793.633328] 64 bytes from 185.184.254.10: icmp_seq=30 ttl=49 time=111 ms
+
+--- myshoptet.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 30160ms
+rtt min/avg/max/mdev = 110.664/126.410/199.697/23.041 ms

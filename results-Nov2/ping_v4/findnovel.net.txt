@@ -1,0 +1,35 @@
+PING findnovel.net (104.21.32.22) 56(84) bytes of data.
+[1762051452.303346] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=1 ttl=52 time=8.32 ms
+[1762051453.291846] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=2 ttl=52 time=8.21 ms
+[1762051454.293364] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=3 ttl=52 time=8.22 ms
+[1762051455.295019] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=4 ttl=52 time=8.36 ms
+[1762051456.308016] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=5 ttl=52 time=19.8 ms
+[1762051457.300881] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=6 ttl=52 time=10.7 ms
+[1762051458.311054] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=7 ttl=52 time=18.9 ms
+[1762051459.301643] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=8 ttl=52 time=8.32 ms
+[1762051460.304069] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=9 ttl=52 time=9.09 ms
+[1762051461.327047] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=10 ttl=52 time=30.8 ms
+[1762051462.306679] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=11 ttl=52 time=8.36 ms
+[1762051463.308236] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=12 ttl=52 time=8.28 ms
+[1762051464.309571] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=13 ttl=52 time=8.16 ms
+[1762051465.311070] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=14 ttl=52 time=8.24 ms
+[1762051466.312360] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=15 ttl=52 time=8.04 ms
+[1762051467.313801] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=16 ttl=52 time=8.16 ms
+[1762051468.315260] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=17 ttl=52 time=8.20 ms
+[1762051469.316578] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=18 ttl=52 time=8.14 ms
+[1762051470.334135] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=19 ttl=52 time=24.2 ms
+[1762051471.337995] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=20 ttl=52 time=26.5 ms
+[1762051472.321509] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=21 ttl=52 time=8.26 ms
+[1762051473.331969] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=22 ttl=52 time=17.2 ms
+[1762051474.324325] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=23 ttl=52 time=8.19 ms
+[1762051475.325692] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=24 ttl=52 time=8.10 ms
+[1762051476.327195] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=25 ttl=52 time=8.21 ms
+[1762051477.328665] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=26 ttl=52 time=8.21 ms
+[1762051478.329991] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=27 ttl=52 time=8.05 ms
+[1762051479.338088] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=28 ttl=52 time=14.8 ms
+[1762051480.333496] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=29 ttl=52 time=8.11 ms
+[1762051481.346968] 64 bytes from 104.21.32.22 (104.21.32.22): icmp_seq=30 ttl=52 time=20.2 ms
+
+--- findnovel.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.044/11.879/30.781/6.381 ms

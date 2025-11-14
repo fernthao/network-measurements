@@ -1,0 +1,15 @@
+{"content-type":["text/html; charset=utf-8"],
+"content-length":["531073"],
+"date":["Thu, 06 Nov 2025 20:30:55 GMT"],
+"server":["nginx/1.18.0 (Ubuntu)"],
+"x-powered-by":["Express"],
+"access-control-allow-origin":["https://www.tv9marathi.com"],
+"access-control-allow-methods":["GET, OPTIONS"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"vary":["Accept-Encoding"],
+"x-cache":["Hit from cloudfront"],
+"via":["1.1 8558d1ba2a2dab6b2b795204a93d7f80.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P5"],
+"x-amz-cf-id":["MDB5fQ3LgHNnYhl_NVBr3pYlqywMGimsGAY63QTDAWeYRKPuJdKtPQ=="],
+"age":["3"]
+}

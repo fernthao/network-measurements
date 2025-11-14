@@ -1,0 +1,15 @@
+{"date":["Thu, 06 Nov 2025 19:23:33 GMT"],
+"server":["Apache"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1; mode=block"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"last-modified":["Mon, 09 Jun 2025 10:13:12 GMT"],
+"accept-ranges":["bytes"],
+"content-length":["2881"],
+"content-type":["text/html"],
+"strict-transport-security":["max-age=604800"],
+"content-security-policy":["default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; frame-src 'none'; frame-ancestors 'none'; form-action 'none'"],
+"cache-control":["public, max-age=43200"],
+"permissions-policy":["microphone=(), accelerometer=(), battery=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), payment=(), usb=(), vr=(), wake-lock=()"]
+}

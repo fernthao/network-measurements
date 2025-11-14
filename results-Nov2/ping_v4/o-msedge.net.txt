@@ -1,0 +1,1 @@
+ping: o-msedge.net: No address associated with hostname

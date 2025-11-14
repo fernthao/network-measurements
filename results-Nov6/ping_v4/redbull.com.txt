@@ -1,0 +1,35 @@
+PING redbull.com (23.48.99.13) 56(84) bytes of data.
+[1762446683.753869] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=1 ttl=52 time=21.0 ms
+[1762446684.748182] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=2 ttl=52 time=29.0 ms
+[1762446685.750166] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=3 ttl=52 time=29.7 ms
+[1762446686.762216] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=4 ttl=52 time=39.8 ms
+[1762446687.749151] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=5 ttl=52 time=24.7 ms
+[1762446688.751154] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=6 ttl=52 time=24.8 ms
+[1762446689.742366] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=7 ttl=52 time=14.0 ms
+[1762446690.773206] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=8 ttl=52 time=43.5 ms
+[1762446691.759110] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=9 ttl=52 time=27.6 ms
+[1762446692.747188] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=10 ttl=52 time=13.9 ms
+[1762446693.750209] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=11 ttl=52 time=14.8 ms
+[1762446694.751452] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=12 ttl=52 time=14.0 ms
+[1762446695.760203] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=13 ttl=52 time=21.4 ms
+[1762446696.754468] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=14 ttl=52 time=14.0 ms
+[1762446697.763175] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=15 ttl=52 time=21.5 ms
+[1762446698.757345] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=16 ttl=52 time=14.0 ms
+[1762446699.764087] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=17 ttl=52 time=19.5 ms
+[1762446700.760446] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=18 ttl=52 time=14.0 ms
+[1762446701.763079] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=19 ttl=52 time=15.3 ms
+[1762446702.765002] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=20 ttl=52 time=15.8 ms
+[1762446703.788971] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=21 ttl=52 time=37.8 ms
+[1762446704.774033] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=22 ttl=52 time=21.0 ms
+[1762446705.768512] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=23 ttl=52 time=14.2 ms
+[1762446706.770155] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=24 ttl=52 time=14.2 ms
+[1762446707.777165] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=25 ttl=52 time=19.7 ms
+[1762446708.773966] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=26 ttl=52 time=14.6 ms
+[1762446709.776018] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=27 ttl=52 time=14.8 ms
+[1762446710.778205] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=28 ttl=52 time=14.9 ms
+[1762446711.788056] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=29 ttl=52 time=23.5 ms
+[1762446712.790138] 64 bytes from a23-48-99-13.deploy.static.akamaitechnologies.com (23.48.99.13): icmp_seq=30 ttl=52 time=23.8 ms
+
+--- redbull.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 13.903/21.033/43.523/8.111 ms

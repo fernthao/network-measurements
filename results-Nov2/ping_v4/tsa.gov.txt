@@ -1,0 +1,35 @@
+PING tsa.gov (23.12.25.183) 56(84) bytes of data.
+[1762048755.153363] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=1 ttl=52 time=51.7 ms
+[1762048756.123846] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=2 ttl=52 time=46.2 ms
+[1762048757.142979] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=3 ttl=52 time=63.8 ms
+[1762048758.094482] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=4 ttl=52 time=14.2 ms
+[1762048759.095953] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=5 ttl=52 time=14.2 ms
+[1762048760.112036] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=6 ttl=52 time=28.8 ms
+[1762048761.099975] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=7 ttl=52 time=14.6 ms
+[1762048762.113984] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=8 ttl=52 time=26.7 ms
+[1762048763.103442] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=9 ttl=52 time=14.2 ms
+[1762048764.108903] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=10 ttl=52 time=18.3 ms
+[1762048765.106451] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=11 ttl=52 time=14.2 ms
+[1762048766.109036] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=12 ttl=52 time=15.3 ms
+[1762048767.110023] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=13 ttl=52 time=14.8 ms
+[1762048768.118923] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=14 ttl=52 time=21.6 ms
+[1762048769.113399] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=15 ttl=52 time=14.2 ms
+[1762048770.115026] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=16 ttl=52 time=14.3 ms
+[1762048771.126002] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=17 ttl=52 time=23.6 ms
+[1762048772.122056] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=18 ttl=52 time=17.7 ms
+[1762048773.120567] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=19 ttl=52 time=14.2 ms
+[1762048774.122181] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=20 ttl=52 time=14.3 ms
+[1762048775.128126] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=21 ttl=52 time=18.6 ms
+[1762048776.125627] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=22 ttl=52 time=14.2 ms
+[1762048777.127072] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=23 ttl=52 time=14.1 ms
+[1762048778.128663] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=24 ttl=52 time=14.3 ms
+[1762048779.130213] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=25 ttl=52 time=14.2 ms
+[1762048780.143019] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=26 ttl=52 time=25.5 ms
+[1762048781.133518] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=27 ttl=52 time=14.1 ms
+[1762048782.134722] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=28 ttl=52 time=13.9 ms
+[1762048783.136303] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=29 ttl=52 time=14.3 ms
+[1762048784.161041] 64 bytes from a23-12-25-183.deploy.static.akamaitechnologies.com (23.12.25.183): icmp_seq=30 ttl=52 time=37.4 ms
+
+--- tsa.gov ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 13.937/21.242/63.840/12.433 ms

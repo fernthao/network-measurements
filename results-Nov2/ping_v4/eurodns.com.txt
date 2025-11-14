@@ -1,0 +1,35 @@
+PING eurodns.com (80.92.65.210) 56(84) bytes of data.
+[1762046469.467165] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=1 ttl=50 time=98.5 ms
+[1762046470.348719] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=2 ttl=50 time=125 ms
+[1762046471.323073] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=3 ttl=50 time=98.1 ms
+[1762046472.326693] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=4 ttl=50 time=100 ms
+[1762046473.326038] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=5 ttl=50 time=98.2 ms
+[1762046474.327488] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=6 ttl=50 time=98.2 ms
+[1762046475.329542] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=7 ttl=50 time=98.9 ms
+[1762046476.349939] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=8 ttl=50 time=118 ms
+[1762046477.337729] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=9 ttl=50 time=104 ms
+[1762046478.345864] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=10 ttl=50 time=111 ms
+[1762046479.351790] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=11 ttl=50 time=116 ms
+[1762046480.371843] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=12 ttl=50 time=134 ms
+[1762046481.339645] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=13 ttl=50 time=101 ms
+[1762046482.346770] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=14 ttl=50 time=106 ms
+[1762046483.345778] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=15 ttl=50 time=103 ms
+[1762046484.343174] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=16 ttl=50 time=98.1 ms
+[1762046485.349781] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=17 ttl=50 time=103 ms
+[1762046486.371782] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=18 ttl=50 time=124 ms
+[1762046487.348366] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=19 ttl=50 time=98.2 ms
+[1762046488.350808] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=20 ttl=50 time=99.1 ms
+[1762046489.351838] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=21 ttl=50 time=98.7 ms
+[1762046490.353570] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=22 ttl=50 time=98.3 ms
+[1762046491.355270] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=23 ttl=50 time=98.3 ms
+[1762046492.356849] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=24 ttl=50 time=98.2 ms
+[1762046493.364778] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=25 ttl=50 time=105 ms
+[1762046494.392993] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=26 ttl=50 time=131 ms
+[1762046495.362933] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=27 ttl=50 time=99.6 ms
+[1762046496.371744] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=28 ttl=50 time=106 ms
+[1762046497.365392] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=29 ttl=50 time=98.3 ms
+[1762046498.367196] 64 bytes from 80-92-65-210.ip.dclux.com (80.92.65.210): icmp_seq=30 ttl=50 time=98.4 ms
+
+--- eurodns.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 98.141/105.461/133.855/10.437 ms

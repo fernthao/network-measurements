@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 17:07:04 GMT"],
+"x-request-id":["20f81eaf-2cf9-401c-bda0-06e3d8964a2a"],
+"content-type":["text/html;charset=UTF-8"],
+"content-language":["en"],
+"x-frame-options":["SAMEORIGIN"],
+"cache-control":["no-store"],
+"pragma":["no-cache"],
+"p3p":["CP=\"CAO DSP COR CURa ADMa DEVa PSAa PSDa IVAi IVDi CONi OUR OTRi IND PHY ONL UNI FIN COM NAV INT DEM STA\"","CP=\"CAO DSP COR CURa ADMa DEVa PSAa PSDa IVAi IVDi CONi OUR OTRi IND PHY ONL UNI FIN COM NAV INT DEM STA\""],
+"set-cookie":["userId=4ab84022-62c5-4006-aa44-92ba6634ca35;Path=/;Domain=.scoop.it;Secure;SameSite=None;Expires=Sun, 04-Nov-2035 05:07:04 GMT","hp=1;Path=/"],
+"content-length":["29453"],
+"server":["volt-adc"],
+"x-envoy-upstream-service-time":["325"],
+"x-volterra-location":["b-dc12-ash"]
+}

@@ -1,0 +1,7 @@
+{"server":["ddos-guard"],
+"set-cookie":["__ddg8_=T8hrMxZ4eoXyPfkz; Domain=.lifehacker.ru; Path=/; Expires=Thu, 06-Nov-2025 18:26:41 GMT","__ddg10_=1762452401; Domain=.lifehacker.ru; Path=/; Expires=Thu, 06-Nov-2025 18:26:41 GMT","__ddg9_=129.22.23.206; Domain=.lifehacker.ru; Path=/; Expires=Thu, 06-Nov-2025 18:26:41 GMT","__ddg1_=bq5KW2zros2S3L4EgyLX; Domain=.lifehacker.ru; HttpOnly; Path=/; Expires=Fri, 06-Nov-2026 18:06:41 GMT"],
+"content-security-policy":["upgrade-insecure-requests;"],
+"date":["Thu, 06 Nov 2025 18:06:41 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"access-control-allow-origin":["*"]
+}

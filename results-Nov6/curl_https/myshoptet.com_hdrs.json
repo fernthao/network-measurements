@@ -1,0 +1,15 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 18:59:11 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"content-length":["270662"],
+"last-modified":["Thu, 06 Nov 2025 12:34:32 GMT"],
+"etag":["\"690c95d8-42146\""],
+"accept-ranges":["bytes"],
+"content-security-policy":["frame-ancestors 'none'; report-uri https://shoptetwww.report-uri.com/r/t/csp/enforce; report-to default"],
+"report-to":["{\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://shoptetwww.report-uri.com/a/t/g\"}],\"include_subdomains\":true}"],
+"x-frame-options":["DENY"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"permissions-policy":["geolocation=(),microphone=(),camera=()"],
+"strict-transport-security":["max-age=31536000"]
+}

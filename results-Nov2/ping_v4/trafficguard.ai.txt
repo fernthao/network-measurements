@@ -1,0 +1,35 @@
+PING trafficguard.ai (198.202.211.1) 56(84) bytes of data.
+[1762053376.904493] 64 bytes from 198.202.211.1: icmp_seq=1 ttl=52 time=8.93 ms
+[1762053377.608507] 64 bytes from 198.202.211.1: icmp_seq=2 ttl=52 time=8.83 ms
+[1762053378.609666] 64 bytes from 198.202.211.1: icmp_seq=3 ttl=52 time=8.74 ms
+[1762053379.611096] 64 bytes from 198.202.211.1: icmp_seq=4 ttl=52 time=9.01 ms
+[1762053380.612088] 64 bytes from 198.202.211.1: icmp_seq=5 ttl=52 time=8.73 ms
+[1762053381.614259] 64 bytes from 198.202.211.1: icmp_seq=6 ttl=52 time=8.80 ms
+[1762053382.615670] 64 bytes from 198.202.211.1: icmp_seq=7 ttl=52 time=9.00 ms
+[1762053383.616969] 64 bytes from 198.202.211.1: icmp_seq=8 ttl=52 time=8.99 ms
+[1762053384.618159] 64 bytes from 198.202.211.1: icmp_seq=9 ttl=52 time=8.81 ms
+[1762053385.619256] 64 bytes from 198.202.211.1: icmp_seq=10 ttl=52 time=8.81 ms
+[1762053386.621558] 64 bytes from 198.202.211.1: icmp_seq=11 ttl=52 time=8.87 ms
+[1762053387.623008] 64 bytes from 198.202.211.1: icmp_seq=12 ttl=52 time=9.00 ms
+[1762053388.624234] 64 bytes from 198.202.211.1: icmp_seq=13 ttl=52 time=8.82 ms
+[1762053389.631883] 64 bytes from 198.202.211.1: icmp_seq=14 ttl=52 time=15.4 ms
+[1762053390.628799] 64 bytes from 198.202.211.1: icmp_seq=15 ttl=52 time=11.6 ms
+[1762053391.627650] 64 bytes from 198.202.211.1: icmp_seq=16 ttl=52 time=8.60 ms
+[1762053392.632961] 64 bytes from 198.202.211.1: icmp_seq=17 ttl=52 time=11.9 ms
+[1762053393.630985] 64 bytes from 198.202.211.1: icmp_seq=18 ttl=52 time=8.66 ms
+[1762053394.633435] 64 bytes from 198.202.211.1: icmp_seq=19 ttl=52 time=8.78 ms
+[1762053395.635485] 64 bytes from 198.202.211.1: icmp_seq=20 ttl=52 time=8.79 ms
+[1762053396.651007] 64 bytes from 198.202.211.1: icmp_seq=21 ttl=52 time=22.1 ms
+[1762053397.642103] 64 bytes from 198.202.211.1: icmp_seq=22 ttl=52 time=11.7 ms
+[1762053398.641202] 64 bytes from 198.202.211.1: icmp_seq=23 ttl=52 time=8.69 ms
+[1762053399.643455] 64 bytes from 198.202.211.1: icmp_seq=24 ttl=52 time=8.81 ms
+[1762053400.644637] 64 bytes from 198.202.211.1: icmp_seq=25 ttl=52 time=8.85 ms
+[1762053401.649083] 64 bytes from 198.202.211.1: icmp_seq=26 ttl=52 time=12.0 ms
+[1762053402.647295] 64 bytes from 198.202.211.1: icmp_seq=27 ttl=52 time=8.88 ms
+[1762053403.648503] 64 bytes from 198.202.211.1: icmp_seq=28 ttl=52 time=8.87 ms
+[1762053404.649517] 64 bytes from 198.202.211.1: icmp_seq=29 ttl=52 time=8.69 ms
+[1762053405.651829] 64 bytes from 198.202.211.1: icmp_seq=30 ttl=52 time=8.89 ms
+
+--- trafficguard.ai ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.597/9.886/22.147/2.723 ms

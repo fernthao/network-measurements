@@ -1,0 +1,1 @@
+traceroute6: adlook.tech: No address associated with hostname

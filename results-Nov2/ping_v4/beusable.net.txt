@@ -1,0 +1,5 @@
+PING beusable.net (3.38.12.47) 56(84) bytes of data.
+
+--- beusable.net ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29690ms
+

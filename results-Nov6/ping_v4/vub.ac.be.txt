@@ -1,0 +1,5 @@
+PING vub.ac.be (134.184.255.4) 56(84) bytes of data.
+
+--- vub.ac.be ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29693ms
+

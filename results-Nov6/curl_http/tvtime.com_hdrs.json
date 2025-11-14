@@ -1,0 +1,13 @@
+{"content-type":["text/html; charset=utf-8"],
+"date":["Thu, 06 Nov 2025 21:32:33 GMT"],
+"x-powered-by":["Next.js"],
+"cache-control":["private, no-cache, no-store, max-age=0, must-revalidate"],
+"link":["<https://tvtime.com/>; rel=\"alternate\"; hreflang=\"en\", <https://tvtime.com/ar>; rel=\"alternate\"; hreflang=\"ar\", <https://tvtime.com/de>; rel=\"alternate\"; hreflang=\"de\", <https://tvtime.com/es>; rel=\"alternate\"; hreflang=\"es\", <https://tvtime.com/fr>; rel=\"alternate\"; hreflang=\"fr\", <https://tvtime.com/it>; rel=\"alternate\"; hreflang=\"it\", <https://tvtime.com/ja>; rel=\"alternate\"; hreflang=\"ja\", <https://tvtime.com/ko>; rel=\"alternate\"; hreflang=\"ko\", <https://tvtime.com/nl>; rel=\"alternate\"; hreflang=\"nl\", <https://tvtime.com/pl>; rel=\"alternate\"; hreflang=\"pl\", <https://tvtime.com/pt>; rel=\"alternate\"; hreflang=\"pt\", <https://tvtime.com/pt-BR>; rel=\"alternate\"; hreflang=\"pt-BR\", <https://tvtime.com/ru>; rel=\"alternate\"; hreflang=\"ru\", <https://tvtime.com/tr>; rel=\"alternate\"; hreflang=\"tr\", <https://tvtime.com/>; rel=\"alternate\"; hreflang=\"x-default\"","</_next/static/media/968c529aef8f703d-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\""],
+"x-middleware-rewrite":["/en"],
+"vary":["Accept-Encoding"],
+"x-cache":["Hit from cloudfront"],
+"via":["1.1 bc306636e1759139b8066a7c70577220.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P6"],
+"x-amz-cf-id":["6fz5jU8aIqQfvDfCFg5XWFJC8ZPUKE2Y4lvoPq8QbOGTYx07fYKOIg=="],
+"age":["2804"]
+}

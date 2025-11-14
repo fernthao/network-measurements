@@ -1,0 +1,1 @@
+traceroute6: xiaomi.com: No address associated with hostname

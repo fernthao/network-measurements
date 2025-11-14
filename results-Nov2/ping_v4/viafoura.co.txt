@@ -1,0 +1,35 @@
+PING viafoura.co (52.217.124.229) 56(84) bytes of data.
+[1762046514.700671] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=1 ttl=240 time=19.9 ms
+[1762046515.676595] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=2 ttl=240 time=19.7 ms
+[1762046516.678590] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=3 ttl=240 time=19.7 ms
+[1762046517.680376] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=4 ttl=240 time=19.6 ms
+[1762046518.682261] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=5 ttl=240 time=19.5 ms
+[1762046519.684092] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=6 ttl=240 time=19.6 ms
+[1762046520.685803] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=7 ttl=240 time=19.5 ms
+[1762046521.687814] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=8 ttl=240 time=19.8 ms
+[1762046522.688837] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=9 ttl=240 time=19.6 ms
+[1762046523.690894] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=10 ttl=240 time=19.7 ms
+[1762046524.692936] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=11 ttl=240 time=19.7 ms
+[1762046525.694716] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=12 ttl=240 time=19.6 ms
+[1762046526.695574] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=13 ttl=240 time=19.5 ms
+[1762046527.697386] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=14 ttl=240 time=19.7 ms
+[1762046528.699229] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=15 ttl=240 time=19.6 ms
+[1762046529.705309] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=16 ttl=240 time=23.8 ms
+[1762046530.703292] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=17 ttl=240 time=19.7 ms
+[1762046531.705323] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=18 ttl=240 time=19.8 ms
+[1762046532.707367] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=19 ttl=240 time=19.7 ms
+[1762046533.709169] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=20 ttl=240 time=19.5 ms
+[1762046534.711029] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=21 ttl=240 time=19.6 ms
+[1762046535.712729] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=22 ttl=240 time=19.4 ms
+[1762046536.714666] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=23 ttl=240 time=19.7 ms
+[1762046537.715670] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=24 ttl=240 time=19.5 ms
+[1762046538.717439] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=25 ttl=240 time=19.5 ms
+[1762046539.719590] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=26 ttl=240 time=19.9 ms
+[1762046540.720722] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=27 ttl=240 time=19.9 ms
+[1762046541.721453] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=28 ttl=240 time=19.6 ms
+[1762046542.723495] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=29 ttl=240 time=19.8 ms
+[1762046543.725375] 64 bytes from s3-website-us-east-1.amazonaws.com (52.217.124.229): icmp_seq=30 ttl=240 time=19.5 ms
+
+--- viafoura.co ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 19.433/19.783/23.792/0.755 ms

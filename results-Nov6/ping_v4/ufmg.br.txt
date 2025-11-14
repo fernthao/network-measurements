@@ -1,0 +1,35 @@
+PING ufmg.br (150.164.250.1) 56(84) bytes of data.
+[1762451290.628906] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=1 ttl=41 time=143 ms
+[1762451291.464151] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=2 ttl=41 time=143 ms
+[1762451292.465402] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=3 ttl=41 time=143 ms
+[1762451293.466952] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=4 ttl=41 time=143 ms
+[1762451294.468576] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=5 ttl=41 time=143 ms
+[1762451295.470185] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=6 ttl=41 time=143 ms
+[1762451296.471466] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=7 ttl=41 time=143 ms
+[1762451297.473039] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=8 ttl=41 time=143 ms
+[1762451298.474726] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=9 ttl=41 time=143 ms
+[1762451299.476110] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=10 ttl=41 time=143 ms
+[1762451300.477518] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=11 ttl=41 time=143 ms
+[1762451301.479071] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=12 ttl=41 time=143 ms
+[1762451302.480442] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=13 ttl=41 time=143 ms
+[1762451303.482134] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=14 ttl=41 time=143 ms
+[1762451304.483667] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=15 ttl=41 time=143 ms
+[1762451305.485156] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=16 ttl=41 time=143 ms
+[1762451306.486622] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=17 ttl=41 time=143 ms
+[1762451307.487898] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=18 ttl=41 time=143 ms
+[1762451308.489565] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=19 ttl=41 time=143 ms
+[1762451309.490938] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=20 ttl=41 time=143 ms
+[1762451310.492353] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=21 ttl=41 time=143 ms
+[1762451311.493859] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=22 ttl=41 time=143 ms
+[1762451312.495248] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=23 ttl=41 time=143 ms
+[1762451313.496674] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=24 ttl=41 time=143 ms
+[1762451314.498249] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=25 ttl=41 time=143 ms
+[1762451315.499686] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=26 ttl=41 time=143 ms
+[1762451316.501054] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=27 ttl=41 time=143 ms
+[1762451317.502255] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=28 ttl=41 time=143 ms
+[1762451318.503679] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=29 ttl=41 time=143 ms
+[1762451319.505000] 64 bytes from gestaprod.lcc.ufmg.br (150.164.250.1): icmp_seq=30 ttl=41 time=143 ms
+
+--- ufmg.br ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 143.000/143.179/143.335/0.092 ms

@@ -1,0 +1,35 @@
+PING red-dot.org (194.107.129.69) 56(84) bytes of data.
+[1762059095.141714] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=1 ttl=43 time=96.2 ms
+[1762059096.029884] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=2 ttl=43 time=96.0 ms
+[1762059097.032009] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=3 ttl=43 time=97.6 ms
+[1762059098.030246] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=4 ttl=43 time=95.8 ms
+[1762059099.030114] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=5 ttl=43 time=95.6 ms
+[1762059100.031683] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=6 ttl=43 time=96.2 ms
+[1762059101.032084] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=7 ttl=43 time=96.0 ms
+[1762059102.065999] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=8 ttl=43 time=130 ms
+[1762059103.033391] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=9 ttl=43 time=96.1 ms
+[1762059104.033827] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=10 ttl=43 time=96.1 ms
+[1762059105.036728] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=11 ttl=43 time=98.7 ms
+[1762059106.034973] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=12 ttl=43 time=96.0 ms
+[1762059107.035306] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=13 ttl=43 time=96.1 ms
+[1762059108.044806] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=14 ttl=43 time=105 ms
+[1762059109.035961] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=15 ttl=43 time=95.9 ms
+[1762059110.036365] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=16 ttl=43 time=96.2 ms
+[1762059111.036683] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=17 ttl=43 time=96.1 ms
+[1762059112.037122] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=18 ttl=43 time=96.2 ms
+[1762059113.037333] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=19 ttl=43 time=96.0 ms
+[1762059114.037551] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=20 ttl=43 time=95.9 ms
+[1762059115.037677] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=21 ttl=43 time=95.8 ms
+[1762059116.038753] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=22 ttl=43 time=95.9 ms
+[1762059117.038780] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=23 ttl=43 time=95.9 ms
+[1762059118.039021] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=24 ttl=43 time=96.1 ms
+[1762059119.039290] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=25 ttl=43 time=96.1 ms
+[1762059120.039410] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=26 ttl=43 time=95.9 ms
+[1762059121.039855] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=27 ttl=43 time=96.2 ms
+[1762059122.040790] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=28 ttl=43 time=96.6 ms
+[1762059123.041145] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=29 ttl=43 time=96.1 ms
+[1762059124.041150] 64 bytes from dus5.rdrouter.prod.rz.red-dot.de (194.107.129.69): icmp_seq=30 ttl=43 time=95.8 ms
+
+--- red-dot.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29011ms
+rtt min/avg/max/mdev = 95.618/97.599/129.597/6.190 ms

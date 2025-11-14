@@ -1,0 +1,34 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-06T20:29:18.244Z
+    response_time: !!timestamp 2025-11-06T20:29:18.244Z
+    message_size: 183b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 20239
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 5
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'wcsapi.com. IN A'
+      ANSWER_SECTION:
+        - 'wcsapi.com. 557 IN CNAME wcs.chinanetcenter.com.'
+        - 'wcs.chinanetcenter.com. 3555 IN CNAME wcsweb.biz.matocloud.com.'
+        - 'wcsweb.biz.matocloud.com. 555 IN CNAME wcs.chinanetcenter.com.wscdns.com.'
+        - 'wcs.chinanetcenter.com.wscdns.com. 17 IN A 157.185.179.34'
+        - 'wcs.chinanetcenter.com.wscdns.com. 17 IN A 163.171.232.18'

@@ -1,0 +1,35 @@
+PING bbva.com (23.12.23.165) 56(84) bytes of data.
+[1762052588.025963] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=1 ttl=52 time=14.3 ms
+[1762052589.013932] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=2 ttl=52 time=15.6 ms
+[1762052590.013378] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=3 ttl=52 time=14.2 ms
+[1762052591.013923] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=4 ttl=52 time=14.1 ms
+[1762052592.014352] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=5 ttl=52 time=14.2 ms
+[1762052593.036938] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=6 ttl=52 time=35.3 ms
+[1762052594.028863] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=7 ttl=52 time=25.5 ms
+[1762052595.018423] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=8 ttl=52 time=14.2 ms
+[1762052596.019828] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=9 ttl=52 time=14.1 ms
+[1762052597.077902] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=10 ttl=52 time=70.7 ms
+[1762052598.023498] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=11 ttl=52 time=14.2 ms
+[1762052599.025071] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=12 ttl=52 time=14.1 ms
+[1762052600.026766] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=13 ttl=52 time=14.3 ms
+[1762052601.056751] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=14 ttl=52 time=42.7 ms
+[1762052602.030252] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=15 ttl=52 time=14.3 ms
+[1762052603.050915] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=16 ttl=52 time=33.4 ms
+[1762052604.033936] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=17 ttl=52 time=14.7 ms
+[1762052605.059844] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=18 ttl=52 time=39.6 ms
+[1762052606.036252] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=19 ttl=52 time=13.9 ms
+[1762052607.037815] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=20 ttl=52 time=14.2 ms
+[1762052608.039427] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=21 ttl=52 time=14.2 ms
+[1762052609.040603] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=22 ttl=52 time=13.9 ms
+[1762052610.041960] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=23 ttl=52 time=14.0 ms
+[1762052611.043250] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=24 ttl=52 time=14.0 ms
+[1762052612.044521] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=25 ttl=52 time=14.0 ms
+[1762052613.045754] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=26 ttl=52 time=14.0 ms
+[1762052614.047109] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=27 ttl=52 time=14.0 ms
+[1762052615.048407] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=28 ttl=52 time=14.0 ms
+[1762052616.049611] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=29 ttl=52 time=13.9 ms
+[1762052617.051330] 64 bytes from a23-12-23-165.deploy.static.akamaitechnologies.com (23.12.23.165): icmp_seq=30 ttl=52 time=14.3 ms
+
+--- bbva.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29039ms
+rtt min/avg/max/mdev = 13.923/19.603/70.681/12.540 ms

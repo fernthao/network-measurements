@@ -1,0 +1,5 @@
+PING adult-chess.com (35.157.171.17) 56(84) bytes of data.
+
+--- adult-chess.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29705ms
+

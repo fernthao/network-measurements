@@ -1,0 +1,35 @@
+PING ncore.pro (185.225.226.168) 56(84) bytes of data.
+[1762451062.044229] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=1 ttl=46 time=218 ms
+[1762451062.818285] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=2 ttl=46 time=128 ms
+[1762451063.813953] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=3 ttl=46 time=122 ms
+[1762451064.815678] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=4 ttl=46 time=122 ms
+[1762451065.817405] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=5 ttl=46 time=122 ms
+[1762451066.838375] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=6 ttl=46 time=142 ms
+[1762451067.821129] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=7 ttl=46 time=122 ms
+[1762451068.822976] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=8 ttl=46 time=123 ms
+[1762451069.828113] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=9 ttl=46 time=126 ms
+[1762451070.831449] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=10 ttl=46 time=128 ms
+[1762451071.833075] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=11 ttl=46 time=128 ms
+[1762451072.835319] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=12 ttl=46 time=129 ms
+[1762451073.853271] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=13 ttl=46 time=146 ms
+[1762451074.834249] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=14 ttl=46 time=125 ms
+[1762451075.836282] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=15 ttl=46 time=125 ms
+[1762451076.835777] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=16 ttl=46 time=123 ms
+[1762451077.837492] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=17 ttl=46 time=124 ms
+[1762451078.838337] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=18 ttl=46 time=123 ms
+[1762451079.845409] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=19 ttl=46 time=128 ms
+[1762451080.841722] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=20 ttl=46 time=123 ms
+[1762451081.842811] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=21 ttl=46 time=123 ms
+[1762451082.854218] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=22 ttl=46 time=133 ms
+[1762451083.845237] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=23 ttl=46 time=123 ms
+[1762451084.848073] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=24 ttl=46 time=124 ms
+[1762451085.898099] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=25 ttl=46 time=172 ms
+[1762451086.889923] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=26 ttl=46 time=163 ms
+[1762451087.860118] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=27 ttl=46 time=131 ms
+[1762451088.852959] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=28 ttl=46 time=122 ms
+[1762451089.876223] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=29 ttl=46 time=144 ms
+[1762451090.888182] 64 bytes from 168.226.225.185.vikhost.com (185.225.226.168): icmp_seq=30 ttl=46 time=155 ms
+
+--- ncore.pro ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 122.386/133.832/217.822/20.054 ms

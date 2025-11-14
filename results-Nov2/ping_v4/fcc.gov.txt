@@ -1,0 +1,35 @@
+PING fcc.gov (23.76.36.95) 56(84) bytes of data.
+[1762045919.419046] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=1 ttl=46 time=24.8 ms
+[1762045920.394855] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=2 ttl=46 time=24.6 ms
+[1762045921.396806] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=3 ttl=46 time=24.7 ms
+[1762045922.398810] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=4 ttl=46 time=24.8 ms
+[1762045923.400881] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=5 ttl=46 time=24.8 ms
+[1762045924.431789] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=6 ttl=46 time=53.6 ms
+[1762045925.543979] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=7 ttl=46 time=164 ms
+[1762045926.405811] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=8 ttl=46 time=24.7 ms
+[1762045927.407695] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=9 ttl=46 time=24.6 ms
+[1762045928.423756] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=10 ttl=46 time=38.8 ms
+[1762045929.411980] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=11 ttl=46 time=24.9 ms
+[1762045930.460741] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=12 ttl=46 time=72.5 ms
+[1762045931.415557] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=13 ttl=46 time=25.6 ms
+[1762045932.454695] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=14 ttl=46 time=62.9 ms
+[1762045933.420743] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=15 ttl=46 time=27.8 ms
+[1762045934.419864] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=16 ttl=46 time=24.8 ms
+[1762045935.427792] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=17 ttl=46 time=31.6 ms
+[1762045936.422738] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=18 ttl=46 time=24.7 ms
+[1762045937.424757] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=19 ttl=46 time=24.7 ms
+[1762045938.426768] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=20 ttl=46 time=24.8 ms
+[1762045939.432785] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=21 ttl=46 time=28.7 ms
+[1762045940.469746] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=22 ttl=46 time=63.7 ms
+[1762045941.432854] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=23 ttl=46 time=24.8 ms
+[1762045942.442648] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=24 ttl=46 time=32.5 ms
+[1762045943.507770] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=25 ttl=46 time=95.6 ms
+[1762045944.438791] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=26 ttl=46 time=24.8 ms
+[1762045945.539721] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=27 ttl=46 time=124 ms
+[1762045946.447601] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=28 ttl=46 time=29.6 ms
+[1762045947.492710] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=29 ttl=46 time=72.9 ms
+[1762045948.445661] 64 bytes from a23-76-36-95.deploy.static.akamaitechnologies.com (23.76.36.95): icmp_seq=30 ttl=46 time=24.7 ms
+
+--- fcc.gov ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29052ms
+rtt min/avg/max/mdev = 24.554/43.138/163.820/33.034 ms

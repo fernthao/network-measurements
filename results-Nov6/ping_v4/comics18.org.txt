@@ -1,0 +1,35 @@
+PING comics18.org (172.67.71.78) 56(84) bytes of data.
+[1762453976.932980] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=1 ttl=52 time=48.6 ms
+[1762453977.879718] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=2 ttl=52 time=8.41 ms
+[1762453978.880750] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=3 ttl=52 time=8.19 ms
+[1762453979.891387] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=4 ttl=52 time=17.3 ms
+[1762453980.889351] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=5 ttl=52 time=13.5 ms
+[1762453981.886211] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=6 ttl=52 time=8.53 ms
+[1762453982.887700] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=7 ttl=52 time=8.10 ms
+[1762453983.902542] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=8 ttl=52 time=21.5 ms
+[1762453984.902503] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=9 ttl=52 time=19.7 ms
+[1762453985.913312] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=10 ttl=52 time=28.5 ms
+[1762453986.894801] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=11 ttl=52 time=8.10 ms
+[1762453987.903270] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=12 ttl=52 time=15.1 ms
+[1762453988.901353] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=13 ttl=52 time=11.8 ms
+[1762453989.914538] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=14 ttl=52 time=22.7 ms
+[1762453990.900890] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=15 ttl=52 time=8.15 ms
+[1762453991.904416] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=16 ttl=52 time=10.1 ms
+[1762453992.925418] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=17 ttl=52 time=29.5 ms
+[1762453993.917435] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=18 ttl=52 time=19.6 ms
+[1762453994.907949] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=19 ttl=52 time=8.26 ms
+[1762453995.909641] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=20 ttl=52 time=8.25 ms
+[1762453996.940362] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=21 ttl=52 time=37.4 ms
+[1762453997.933355] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=22 ttl=52 time=28.7 ms
+[1762453998.914614] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=23 ttl=52 time=8.07 ms
+[1762453999.960316] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=24 ttl=52 time=52.4 ms
+[1762454000.917578] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=25 ttl=52 time=8.00 ms
+[1762454001.920357] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=26 ttl=52 time=9.38 ms
+[1762454002.926406] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=27 ttl=52 time=13.7 ms
+[1762454003.928426] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=28 ttl=52 time=13.6 ms
+[1762454004.929433] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=29 ttl=52 time=12.6 ms
+[1762454005.935420] 64 bytes from 172.67.71.78 (172.67.71.78): icmp_seq=30 ttl=52 time=16.7 ms
+
+--- comics18.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 7.996/17.483/52.394/11.712 ms

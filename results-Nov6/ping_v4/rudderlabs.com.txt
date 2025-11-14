@@ -1,0 +1,35 @@
+PING rudderlabs.com (35.189.46.151) 56(84) bytes of data.
+[1762450122.036536] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=1 ttl=104 time=237 ms
+[1762450122.994261] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=2 ttl=104 time=235 ms
+[1762450124.004783] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=3 ttl=104 time=243 ms
+[1762450125.009993] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=4 ttl=104 time=248 ms
+[1762450125.996625] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=5 ttl=104 time=235 ms
+[1762450126.998097] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=6 ttl=104 time=235 ms
+[1762450128.012006] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=7 ttl=104 time=247 ms
+[1762450129.000900] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=8 ttl=104 time=236 ms
+[1762450130.000093] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=9 ttl=104 time=235 ms
+[1762450131.017953] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=10 ttl=104 time=253 ms
+[1762450132.033131] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=11 ttl=104 time=268 ms
+[1762450133.004077] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=12 ttl=104 time=239 ms
+[1762450134.002866] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=13 ttl=104 time=238 ms
+[1762450135.018985] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=14 ttl=104 time=253 ms
+[1762450136.000651] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=15 ttl=104 time=235 ms
+[1762450137.025977] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=16 ttl=104 time=259 ms
+[1762450138.026955] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=17 ttl=104 time=261 ms
+[1762450139.001617] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=18 ttl=104 time=235 ms
+[1762450140.016836] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=19 ttl=104 time=249 ms
+[1762450141.045037] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=20 ttl=104 time=277 ms
+[1762450142.013091] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=21 ttl=104 time=245 ms
+[1762450143.010880] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=22 ttl=104 time=243 ms
+[1762450144.011965] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=23 ttl=104 time=243 ms
+[1762450145.022023] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=24 ttl=104 time=253 ms
+[1762450146.014888] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=25 ttl=104 time=246 ms
+[1762450147.047954] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=26 ttl=104 time=278 ms
+[1762450148.030058] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=27 ttl=104 time=260 ms
+[1762450149.048944] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=28 ttl=104 time=278 ms
+[1762450150.037008] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=29 ttl=104 time=266 ms
+[1762450151.022819] 64 bytes from 151.46.189.35.bc.googleusercontent.com (35.189.46.151): icmp_seq=30 ttl=104 time=252 ms
+
+--- rudderlabs.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29012ms
+rtt min/avg/max/mdev = 234.515/249.289/278.202/13.498 ms

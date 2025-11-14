@@ -1,0 +1,35 @@
+PING 247wallst.com (104.20.28.216) 56(84) bytes of data.
+[1762055972.936629] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=1 ttl=52 time=27.7 ms
+[1762055973.906769] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=2 ttl=52 time=11.8 ms
+[1762055974.912720] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=3 ttl=52 time=15.5 ms
+[1762055975.908692] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=4 ttl=52 time=9.60 ms
+[1762055976.910311] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=5 ttl=52 time=9.02 ms
+[1762055977.911587] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=6 ttl=52 time=8.85 ms
+[1762055978.913171] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=7 ttl=52 time=9.11 ms
+[1762055979.914275] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=8 ttl=52 time=8.67 ms
+[1762055980.916617] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=9 ttl=52 time=9.07 ms
+[1762055981.917796] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=10 ttl=52 time=8.93 ms
+[1762055982.919203] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=11 ttl=52 time=8.98 ms
+[1762055983.920739] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=12 ttl=52 time=9.04 ms
+[1762055984.922065] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=13 ttl=52 time=8.91 ms
+[1762055985.923615] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=14 ttl=52 time=9.07 ms
+[1762055986.925120] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=15 ttl=52 time=9.11 ms
+[1762055987.926383] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=16 ttl=52 time=8.89 ms
+[1762055988.927874] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=17 ttl=52 time=9.01 ms
+[1762055989.929333] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=18 ttl=52 time=8.98 ms
+[1762055990.930476] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=19 ttl=52 time=8.77 ms
+[1762055991.932938] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=20 ttl=52 time=9.02 ms
+[1762055992.934271] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=21 ttl=52 time=9.07 ms
+[1762055993.935406] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=22 ttl=52 time=8.78 ms
+[1762055994.936916] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=23 ttl=52 time=9.01 ms
+[1762055995.938230] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=24 ttl=52 time=9.03 ms
+[1762055996.939265] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=25 ttl=52 time=8.77 ms
+[1762055997.941735] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=26 ttl=52 time=9.12 ms
+[1762055998.943135] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=27 ttl=52 time=8.87 ms
+[1762055999.944460] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=28 ttl=52 time=8.91 ms
+[1762056000.945464] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=29 ttl=52 time=8.74 ms
+[1762056001.947868] 64 bytes from 104.20.28.216 (104.20.28.216): icmp_seq=30 ttl=52 time=9.10 ms
+
+--- 247wallst.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.666/9.913/27.702/3.539 ms

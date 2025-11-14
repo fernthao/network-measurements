@@ -1,0 +1,35 @@
+PING bangkokpost.com (103.253.133.80) 56(84) bytes of data.
+[1762450826.896517] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=1 ttl=43 time=253 ms
+[1762450827.133484] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=2 ttl=43 time=237 ms
+[1762450828.134256] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=3 ttl=43 time=237 ms
+[1762450829.134806] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=4 ttl=43 time=237 ms
+[1762450830.253085] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=5 ttl=43 time=354 ms
+[1762450831.213133] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=6 ttl=43 time=314 ms
+[1762450832.203885] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=7 ttl=43 time=305 ms
+[1762450833.187964] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=8 ttl=43 time=288 ms
+[1762450834.144410] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=9 ttl=43 time=244 ms
+[1762450835.165010] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=10 ttl=43 time=265 ms
+[1762450836.208169] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=11 ttl=43 time=307 ms
+[1762450837.178212] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=12 ttl=43 time=277 ms
+[1762450838.146038] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=13 ttl=43 time=245 ms
+[1762450839.156990] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=14 ttl=43 time=255 ms
+[1762450840.186168] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=15 ttl=43 time=284 ms
+[1762450841.179031] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=16 ttl=43 time=277 ms
+[1762450842.147112] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=17 ttl=43 time=244 ms
+[1762450843.140515] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=18 ttl=43 time=237 ms
+[1762450844.152949] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=19 ttl=43 time=249 ms
+[1762450845.173071] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=20 ttl=43 time=269 ms
+[1762450846.147048] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=21 ttl=43 time=243 ms
+[1762450847.148106] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=22 ttl=43 time=244 ms
+[1762450848.173127] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=23 ttl=43 time=269 ms
+[1762450849.144091] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=24 ttl=43 time=240 ms
+[1762450850.150017] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=25 ttl=43 time=246 ms
+[1762450851.149954] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=26 ttl=43 time=245 ms
+[1762450852.171142] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=27 ttl=43 time=265 ms
+[1762450853.176086] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=28 ttl=43 time=270 ms
+[1762450854.168008] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=29 ttl=43 time=262 ms
+[1762450855.158915] 64 bytes from cdn-anycast.byteark.com (103.253.133.80): icmp_seq=30 ttl=43 time=253 ms
+
+--- bangkokpost.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29383ms
+rtt min/avg/max/mdev = 236.502/263.789/354.167/27.279 ms

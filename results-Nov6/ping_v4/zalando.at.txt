@@ -1,0 +1,35 @@
+PING zalando.at (3.170.131.81) 56(84) bytes of data.
+[1762459970.658700] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=1 ttl=244 time=5.95 ms
+[1762459971.657889] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=2 ttl=244 time=17.9 ms
+[1762459972.678972] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=3 ttl=244 time=37.6 ms
+[1762459973.649850] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=4 ttl=244 time=6.40 ms
+[1762459974.651959] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=5 ttl=244 time=6.63 ms
+[1762459975.653375] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=6 ttl=244 time=6.02 ms
+[1762459976.669852] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=7 ttl=244 time=21.1 ms
+[1762459977.663673] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=8 ttl=244 time=13.6 ms
+[1762459978.665918] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=9 ttl=244 time=13.7 ms
+[1762459979.667836] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=10 ttl=244 time=14.6 ms
+[1762459980.661841] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=11 ttl=244 time=6.46 ms
+[1762459981.664872] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=12 ttl=244 time=7.63 ms
+[1762459982.672815] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=13 ttl=244 time=13.6 ms
+[1762459983.676786] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=14 ttl=244 time=15.6 ms
+[1762459984.669128] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=15 ttl=244 time=5.95 ms
+[1762459985.680010] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=16 ttl=244 time=15.5 ms
+[1762459986.747983] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=17 ttl=244 time=81.5 ms
+[1762459987.721077] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=18 ttl=244 time=52.7 ms
+[1762459988.728967] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=19 ttl=244 time=58.6 ms
+[1762459989.687899] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=20 ttl=244 time=15.6 ms
+[1762459990.680427] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=21 ttl=244 time=6.08 ms
+[1762459991.703880] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=22 ttl=244 time=28.0 ms
+[1762459992.695845] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=23 ttl=244 time=18.6 ms
+[1762459993.732846] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=24 ttl=244 time=53.6 ms
+[1762459994.687142] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=25 ttl=244 time=5.88 ms
+[1762459995.688566] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=26 ttl=244 time=5.94 ms
+[1762459996.689934] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=27 ttl=244 time=5.98 ms
+[1762459997.703960] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=28 ttl=244 time=18.6 ms
+[1762459998.731982] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=29 ttl=244 time=44.5 ms
+[1762459999.695633] 64 bytes from server-3-170-131-81.cmh68.r.cloudfront.net (3.170.131.81): icmp_seq=30 ttl=244 time=6.45 ms
+
+--- zalando.at ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 5.877/20.338/81.464/19.078 ms

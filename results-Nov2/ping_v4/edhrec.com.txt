@@ -1,0 +1,35 @@
+PING edhrec.com (3.170.131.128) 56(84) bytes of data.
+[1762061183.694048] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=1 ttl=244 time=6.03 ms
+[1762061184.693469] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=2 ttl=244 time=5.97 ms
+[1762061185.694590] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=3 ttl=244 time=5.75 ms
+[1762061186.696822] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=4 ttl=244 time=5.89 ms
+[1762061187.698196] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=5 ttl=244 time=5.89 ms
+[1762061188.699406] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=6 ttl=244 time=5.85 ms
+[1762061189.700447] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=7 ttl=244 time=5.70 ms
+[1762061190.702735] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=8 ttl=244 time=5.89 ms
+[1762061191.703852] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=9 ttl=244 time=5.86 ms
+[1762061192.705329] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=10 ttl=244 time=5.99 ms
+[1762061193.706686] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=11 ttl=244 time=5.88 ms
+[1762061194.707988] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=12 ttl=244 time=6.02 ms
+[1762061195.709565] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=13 ttl=244 time=6.08 ms
+[1762061196.711060] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=14 ttl=244 time=6.04 ms
+[1762061197.712450] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=15 ttl=244 time=6.06 ms
+[1762061198.713879] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=16 ttl=244 time=6.16 ms
+[1762061199.715825] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=17 ttl=244 time=6.59 ms
+[1762061200.717227] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=18 ttl=244 time=5.89 ms
+[1762061201.718752] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=19 ttl=244 time=6.01 ms
+[1762061202.719687] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=20 ttl=244 time=5.62 ms
+[1762061203.721941] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=21 ttl=244 time=5.95 ms
+[1762061204.723095] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=22 ttl=244 time=5.84 ms
+[1762061205.724183] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=23 ttl=244 time=5.83 ms
+[1762061206.726106] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=24 ttl=244 time=5.70 ms
+[1762061207.728396] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=25 ttl=244 time=5.87 ms
+[1762061208.729654] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=26 ttl=244 time=5.96 ms
+[1762061209.730875] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=27 ttl=244 time=5.83 ms
+[1762061210.732032] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=28 ttl=244 time=5.83 ms
+[1762061211.738030] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=29 ttl=244 time=10.6 ms
+[1762061212.736185] 64 bytes from server-3-170-131-128.cmh68.r.cloudfront.net (3.170.131.128): icmp_seq=30 ttl=244 time=6.80 ms
+
+--- edhrec.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 5.616/6.110/10.559/0.857 ms

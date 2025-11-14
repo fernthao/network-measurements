@@ -1,0 +1,10 @@
+{"date":["Thu, 06 Nov 2025 22:31:15 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"server":["cloudflare"],
+"cf-cache-status":["DYNAMIC"],
+"vary":["User-Agent","accept-encoding"],
+"x-backend-server":["frontend-v2-app01-de"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"cf-ray":["99a80a423cade178-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

@@ -1,0 +1,35 @@
+PING ringpublishing.com (76.223.57.219) 56(84) bytes of data.
+[1762457446.963798] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=1 ttl=244 time=28.7 ms
+[1762457447.944800] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=2 ttl=244 time=18.7 ms
+[1762457448.945912] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=3 ttl=244 time=17.7 ms
+[1762457449.940814] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=4 ttl=244 time=10.6 ms
+[1762457450.940729] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=5 ttl=244 time=8.47 ms
+[1762457451.943000] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=6 ttl=244 time=8.87 ms
+[1762457452.943858] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=7 ttl=244 time=8.48 ms
+[1762457453.945592] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=8 ttl=244 time=8.25 ms
+[1762457454.984295] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=9 ttl=244 time=45.4 ms
+[1762457455.951871] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=10 ttl=244 time=11.2 ms
+[1762457456.950820] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=11 ttl=244 time=8.48 ms
+[1762457457.952731] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=12 ttl=244 time=8.45 ms
+[1762457458.954538] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=13 ttl=244 time=8.29 ms
+[1762457459.999966] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=14 ttl=244 time=52.1 ms
+[1762457460.960936] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=15 ttl=244 time=12.6 ms
+[1762457462.001448] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=16 ttl=244 time=51.1 ms
+[1762457463.013878] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=17 ttl=244 time=63.1 ms
+[1762457463.983900] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=18 ttl=244 time=32.5 ms
+[1762457464.987829] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=19 ttl=244 time=34.5 ms
+[1762457465.973975] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=20 ttl=244 time=18.6 ms
+[1762457466.967962] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=21 ttl=244 time=10.6 ms
+[1762457467.967766] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=22 ttl=244 time=8.33 ms
+[1762457468.969460] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=23 ttl=244 time=8.37 ms
+[1762457470.019157] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=24 ttl=244 time=56.4 ms
+[1762457471.003061] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=25 ttl=244 time=39.4 ms
+[1762457471.972728] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=26 ttl=244 time=8.32 ms
+[1762457472.977812] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=27 ttl=244 time=11.7 ms
+[1762457473.984889] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=28 ttl=244 time=16.6 ms
+[1762457474.986015] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=29 ttl=244 time=15.7 ms
+[1762457475.979976] 64 bytes from a7a83d6c2c31d625b.awsglobalaccelerator.com (76.223.57.219): icmp_seq=30 ttl=244 time=8.61 ms
+
+--- ringpublishing.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 8.250/21.334/63.059/16.800 ms

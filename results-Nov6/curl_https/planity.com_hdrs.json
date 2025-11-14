@@ -1,0 +1,14 @@
+{"content-type":["text/html; charset=utf-8"],
+"content-length":["840099"],
+"connection":["keep-alive"],
+"date":["Thu, 06 Nov 2025 11:51:28 GMT"],
+"etag":["W/\"cd1a3-8D3KX+RwM+ECXEmXy6k0o59/3EI\""],
+"server":["nginx/1.26.3"],
+"x-powered-by":["Express"],
+"link":["<https://res.cloudinary.com>; rel=preconnect; crossorigin, <https://res.cloudinary.com>; rel=dns-prefetch; crossorigin, <https://d2skjte8udjqxw.cloudfront.net>; rel=preconnect; crossorigin, <https://d2skjte8udjqxw.cloudfront.net>; rel=dns-prefetch; crossorigin, <https://maps.googleapis.com>; rel=preconnect; crossorigin, <https://maps.googleapis.com>; rel=dns-prefetch; crossorigin, <https://maps.gstatic.com>; rel=preconnect; crossorigin, <https://maps.gstatic.com>; rel=dns-prefetch; crossorigin, <https://connect.facebook.net>; rel=preconnect; crossorigin, <https://connect.facebook.net>; rel=dns-prefetch; crossorigin, <https://static.hotjar.com>; rel=preconnect; crossorigin, <https://static.hotjar.com>; rel=dns-prefetch; crossorigin, <https://www.google-analytics.com>; rel=preconnect; crossorigin, <https://www.google-analytics.com>; rel=dns-prefetch; crossorigin, <https://www.googletagmanager.com>; rel=preconnect; crossorigin, <https://www.googletagmanager.com>; rel=dns-prefetch; crossorigin"],
+"x-cache":["Hit from cloudfront"],
+"via":["1.1 ea282d6e9982c684c0e1bd42f4c43f3a.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P2"],
+"x-amz-cf-id":["D-Jbbutm77JQv7dMjY6DY0j09HqY6nsvSbIlSdfF7qQlBdjBsMeO5A=="],
+"age":["32113"]
+}

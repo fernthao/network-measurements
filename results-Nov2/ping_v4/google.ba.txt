@@ -1,0 +1,35 @@
+PING google.ba (142.250.190.4) 56(84) bytes of data.
+[1762048143.779148] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=1 ttl=114 time=14.4 ms
+[1762048144.753664] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=2 ttl=114 time=14.1 ms
+[1762048145.755425] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=3 ttl=114 time=14.4 ms
+[1762048146.757180] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=4 ttl=114 time=14.3 ms
+[1762048147.759961] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=5 ttl=114 time=15.2 ms
+[1762048148.760598] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=6 ttl=114 time=14.2 ms
+[1762048149.762294] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=7 ttl=114 time=14.4 ms
+[1762048150.763868] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=8 ttl=114 time=14.2 ms
+[1762048151.765398] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=9 ttl=114 time=14.1 ms
+[1762048152.766464] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=10 ttl=114 time=14.2 ms
+[1762048153.768119] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=11 ttl=114 time=14.2 ms
+[1762048154.770025] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=12 ttl=114 time=14.6 ms
+[1762048155.771557] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=13 ttl=114 time=14.3 ms
+[1762048156.774947] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=14 ttl=114 time=16.2 ms
+[1762048157.827182] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=15 ttl=114 time=66.8 ms
+[1762048158.776053] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=16 ttl=114 time=14.5 ms
+[1762048159.777599] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=17 ttl=114 time=14.3 ms
+[1762048160.779093] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=18 ttl=114 time=14.2 ms
+[1762048161.780569] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=19 ttl=114 time=14.1 ms
+[1762048162.782125] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=20 ttl=114 time=14.2 ms
+[1762048163.783957] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=21 ttl=114 time=14.5 ms
+[1762048164.785574] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=22 ttl=114 time=14.3 ms
+[1762048165.787119] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=23 ttl=114 time=14.3 ms
+[1762048166.788981] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=24 ttl=114 time=14.5 ms
+[1762048167.790595] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=25 ttl=114 time=14.2 ms
+[1762048168.792375] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=26 ttl=114 time=14.4 ms
+[1762048169.794093] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=27 ttl=114 time=14.3 ms
+[1762048170.799848] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=28 ttl=114 time=18.4 ms
+[1762048171.797989] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=29 ttl=114 time=14.8 ms
+[1762048172.801875] 64 bytes from ord37s32-in-f4.1e100.net (142.250.190.4): icmp_seq=30 ttl=114 time=16.6 ms
+
+--- google.ba ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 14.077/16.369/66.797/9.406 ms

@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 19:50:25 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"content-length":["111278"],
+"connection":["keep-alive"],
+"set-cookie":["ApplicationGatewayAffinityCORS=0087418a95575fb7e1dce449571d01bc; Path=/; SameSite=None; Secure","ApplicationGatewayAffinity=0087418a95575fb7e1dce449571d01bc; Path=/","TS017f2ca8=011d8e169b8b2183fadfe29fd7f9473e9a7921715157f708d9c8c356953cd120ddc1f251149eadb6a26499bcf1ac4dc66f3d46515850fbb12f50f96beaa7d352c9ce129719124ec0a3a776f4db56e011ba235b052e; Path=/; Domain=.aib.ie"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"access-control-allow-origin":["https://branches.aib.ie"],
+"access-control-allow-methods":["GET"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"x-frame-options":["SAMEORIGIN"],
+"last-modified":["Thu, 06 Nov 2025 18:30:16 GMT"],
+"etag":["\"1b2ae-642f141aecc07\""],
+"accept-ranges":["bytes"],
+"vary":["Accept-Encoding"]
+}

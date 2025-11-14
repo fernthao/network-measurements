@@ -1,0 +1,35 @@
+PING krstarica.com (104.26.12.174) 56(84) bytes of data.
+[1762062334.018005] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=1 ttl=52 time=9.04 ms
+[1762062335.004377] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=2 ttl=52 time=8.94 ms
+[1762062336.004646] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=3 ttl=52 time=8.87 ms
+[1762062337.005109] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=4 ttl=52 time=8.96 ms
+[1762062338.005317] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=5 ttl=52 time=8.90 ms
+[1762062339.005371] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=6 ttl=52 time=8.84 ms
+[1762062340.006200] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=7 ttl=52 time=8.57 ms
+[1762062341.007538] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=8 ttl=52 time=8.94 ms
+[1762062342.007799] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=9 ttl=52 time=8.93 ms
+[1762062343.007836] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=10 ttl=52 time=8.75 ms
+[1762062344.009769] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=11 ttl=52 time=9.56 ms
+[1762062345.010977] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=12 ttl=52 time=8.90 ms
+[1762062346.020749] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=13 ttl=52 time=17.4 ms
+[1762062347.013947] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=14 ttl=52 time=8.89 ms
+[1762062348.046812] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=15 ttl=52 time=40.6 ms
+[1762062349.017118] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=16 ttl=52 time=8.98 ms
+[1762062350.018414] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=17 ttl=52 time=8.97 ms
+[1762062351.019413] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=18 ttl=52 time=8.79 ms
+[1762062352.023766] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=19 ttl=52 time=11.0 ms
+[1762062353.022832] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=20 ttl=52 time=8.81 ms
+[1762062354.025064] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=21 ttl=52 time=8.91 ms
+[1762062355.026021] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=22 ttl=52 time=8.73 ms
+[1762062356.028261] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=23 ttl=52 time=8.91 ms
+[1762062357.029338] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=24 ttl=52 time=8.78 ms
+[1762062358.031395] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=25 ttl=52 time=8.80 ms
+[1762062359.033620] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=26 ttl=52 time=8.92 ms
+[1762062360.034812] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=27 ttl=52 time=8.90 ms
+[1762062361.070102] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=28 ttl=52 time=43.0 ms
+[1762062362.037390] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=29 ttl=52 time=9.05 ms
+[1762062363.038483] 64 bytes from 104.26.12.174 (104.26.12.174): icmp_seq=30 ttl=52 time=8.84 ms
+
+--- krstarica.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29035ms
+rtt min/avg/max/mdev = 8.572/11.450/43.000/8.265 ms

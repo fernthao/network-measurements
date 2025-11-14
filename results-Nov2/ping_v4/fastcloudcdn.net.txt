@@ -1,0 +1,1 @@
+ping: fastcloudcdn.net: No address associated with hostname

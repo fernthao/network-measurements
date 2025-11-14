@@ -1,0 +1,35 @@
+PING xhamster.com (104.18.146.40) 56(84) bytes of data.
+[1762444278.480198] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=1 ttl=52 time=12.9 ms
+[1762444279.472094] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=2 ttl=52 time=17.6 ms
+[1762444280.465929] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=3 ttl=52 time=9.46 ms
+[1762444281.527099] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=4 ttl=52 time=68.6 ms
+[1762444282.484532] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=5 ttl=52 time=24.1 ms
+[1762444283.489347] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=6 ttl=52 time=27.3 ms
+[1762444284.472425] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=7 ttl=52 time=8.86 ms
+[1762444285.497082] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=8 ttl=52 time=32.4 ms
+[1762444286.511148] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=9 ttl=52 time=44.9 ms
+[1762444287.476166] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=10 ttl=52 time=8.78 ms
+[1762444288.511201] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=11 ttl=52 time=41.7 ms
+[1762444289.480633] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=12 ttl=52 time=9.02 ms
+[1762444290.481668] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=13 ttl=52 time=8.71 ms
+[1762444291.491176] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=14 ttl=52 time=16.1 ms
+[1762444292.485186] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=15 ttl=52 time=8.68 ms
+[1762444293.519059] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=16 ttl=52 time=40.4 ms
+[1762444294.505041] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=17 ttl=52 time=24.7 ms
+[1762444295.491230] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=18 ttl=52 time=8.77 ms
+[1762444296.494155] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=19 ttl=52 time=10.5 ms
+[1762444297.498171] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=20 ttl=52 time=12.7 ms
+[1762444298.559057] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=21 ttl=52 time=71.6 ms
+[1762444299.501260] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=22 ttl=52 time=11.9 ms
+[1762444300.499438] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=23 ttl=52 time=8.82 ms
+[1762444301.500348] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=24 ttl=52 time=8.59 ms
+[1762444302.503336] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=25 ttl=52 time=9.61 ms
+[1762444303.505207] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=26 ttl=52 time=9.66 ms
+[1762444304.518056] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=27 ttl=52 time=20.7 ms
+[1762444305.514303] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=28 ttl=52 time=14.9 ms
+[1762444306.522267] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=29 ttl=52 time=21.6 ms
+[1762444307.511392] 64 bytes from 104.18.146.40 (104.18.146.40): icmp_seq=30 ttl=52 time=8.73 ms
+
+--- xhamster.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 8.593/20.736/71.564/16.854 ms

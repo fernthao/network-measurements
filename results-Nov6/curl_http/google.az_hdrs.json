@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 16:46:27 GMT"],
+"expires":["-1"],
+"cache-control":["private, max-age=0"],
+"content-type":["text/html; charset=ISO-8859-1"],
+"content-security-policy-report-only":["object-src 'none';base-uri 'self';script-src 'nonce-RFoYZuuy3KZxlz8HxbWtBQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp"],
+"p3p":["CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\""],
+"server":["gws"],
+"x-xss-protection":["0"],
+"x-frame-options":["SAMEORIGIN"],
+"set-cookie":["__Secure-STRP=ADq1D7oOeIT5fcwypj4q2bJwWfC6LIByoFNWQ4x2jMyGqn-2WGVDw-msiwSOwWBl7UQ3rY1cViR5nyZ5nlqbQOK0f930UNcpR0BC; path=/; domain=.google.com; Secure; SameSite=strict","AEC=AaJma5uNC8MhARATpZ-WJ-j1tSRrWga2zobkk1BXdIMDyB0Cb4S1Heuo5gI; expires=Tue, 05-May-2026 16:46:27 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax","NID=526=tKf_pRTea98t7iX6cJyCvnKFuvFw5jXACf1zFhc5pDRAhOB_EGbwG0mZybFHkk_ahTGKC4RlBTxCTVqcgssp_OHlQku_HIEJKnp--KHsT5IyDTvDiSM2xdGGSR3XflppONUdI-VbQtP45M7WdPVdAZ2Q0HDx01lz7LJffFNX8zJLfq9KtVeIiIvdIOrlkCxCKxMKHdB4hf_XcPcjjmZLosE2; expires=Fri, 08-May-2026 16:46:27 GMT; path=/; domain=.google.com; HttpOnly"],
+"accept-ranges":["none"],
+"vary":["Accept-Encoding"],
+"transfer-encoding":["chunked"]
+}

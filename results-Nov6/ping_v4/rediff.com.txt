@@ -1,0 +1,35 @@
+PING rediff.com (104.109.53.154) 56(84) bytes of data.
+[1762447332.469196] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=1 ttl=47 time=126 ms
+[1762447333.351075] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=2 ttl=47 time=32.6 ms
+[1762447334.395970] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=3 ttl=47 time=75.7 ms
+[1762447335.402793] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=4 ttl=47 time=81.5 ms
+[1762447336.441899] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=5 ttl=47 time=119 ms
+[1762447337.392915] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=6 ttl=47 time=68.7 ms
+[1762447338.383026] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=7 ttl=47 time=56.8 ms
+[1762447339.347943] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=8 ttl=47 time=20.6 ms
+[1762447340.368829] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=9 ttl=47 time=39.5 ms
+[1762447341.384842] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=10 ttl=47 time=53.7 ms
+[1762447342.381903] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=11 ttl=47 time=48.8 ms
+[1762447343.361974] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=12 ttl=47 time=26.7 ms
+[1762447344.356690] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=13 ttl=47 time=20.3 ms
+[1762447345.381978] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=14 ttl=47 time=43.8 ms
+[1762447346.359502] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=15 ttl=47 time=20.3 ms
+[1762447347.371012] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=16 ttl=47 time=30.1 ms
+[1762447348.380795] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=17 ttl=47 time=38.5 ms
+[1762447349.364481] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=18 ttl=47 time=20.4 ms
+[1762447350.367040] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=19 ttl=47 time=21.1 ms
+[1762447351.367627] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=20 ttl=47 time=20.3 ms
+[1762447352.387978] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=21 ttl=47 time=39.0 ms
+[1762447353.370958] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=22 ttl=47 time=20.5 ms
+[1762447354.372383] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=23 ttl=47 time=20.1 ms
+[1762447355.374231] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=24 ttl=47 time=20.4 ms
+[1762447356.406124] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=25 ttl=47 time=50.4 ms
+[1762447357.377946] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=26 ttl=47 time=20.5 ms
+[1762447358.379480] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=27 ttl=47 time=20.2 ms
+[1762447359.406931] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=28 ttl=47 time=46.1 ms
+[1762447360.384024] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=29 ttl=47 time=21.8 ms
+[1762447361.395870] 64 bytes from a104-109-53-154.deploy.static.akamaitechnologies.com (104.109.53.154): icmp_seq=30 ttl=47 time=32.4 ms
+
+--- rediff.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 20.098/41.852/125.983/27.672 ms

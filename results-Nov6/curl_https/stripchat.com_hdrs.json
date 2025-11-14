@@ -1,0 +1,12 @@
+{"date":["Thu, 06 Nov 2025 16:11:07 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"x-frame-options":["SAMEORIGIN"],
+"referrer-policy":["same-origin"],
+"cache-control":["private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"],
+"expires":["Thu, 01 Jan 1970 00:00:01 GMT"],
+"set-cookie":["__cf_bm=S6Jp3t5RViUh5Mq0qnyAKlewmGYcVghCRO3ESeeLios-1762445467-1.0.1.1-JMiPNXwuERuV4IZq1FpF2Qwqb.l0ftUUxB7S8LQYVqqxDTDdKK_eIoYNKZTGKKMlD5cU12OvcVGdw.j7q9dV_JzS8VXjG3UTruY6zS06.H2ir7n1pKbchaNWT3T_eHum; path=/; expires=Thu, 06-Nov-25 16:41:07 GMT; domain=.stripchat.com; HttpOnly; Secure; SameSite=None"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"server":["cloudflare"],
+"cf-ray":["99a5dd6c1b3e89f2-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

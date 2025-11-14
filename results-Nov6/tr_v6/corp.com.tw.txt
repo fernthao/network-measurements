@@ -1,0 +1,1 @@
+traceroute6: corp.com.tw: No address associated with hostname

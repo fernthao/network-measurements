@@ -1,0 +1,11 @@
+{"etag":["W/\"88f90-N7dW22UdEdliWwzYKdLpYL9AniI\""],
+"content-type":["text/html; charset=utf-8"],
+"content-length":["561174"],
+"cache-control":["max-age=0"],
+"date":["Thu, 06 Nov 2025 19:28:18 GMT"],
+"content-security-policy":["frame-ancestors 'self' https://*.inconvo.chat https://*.yougov.chat"],
+"set-cookie":["visid_incap_1861213=s5bQ31jcS9esFbbJQwQRj9L2DGkAAAAAQUIPAAAAAACUJhs/ztBQ0wWZQ9ny3mfv; expires=Fri, 06 Nov 2026 08:06:17 GMT; HttpOnly; path=/; Domain=.yougov.co.uk; Secure; SameSite=None","incap_ses_188_1861213=UANMN3z71wdofF4kCOmbAtL2DGkAAAAAnowVY0sQHnZjwLtdG3OSQw==; path=/; Domain=.yougov.co.uk; Secure; SameSite=None"],
+"strict-transport-security":["max-age=31536000"],
+"x-cdn":["Imperva"],
+"x-iinfo":["53-231496792-0 0cNN RT(1762457298861 82) q(0 -1 -1 -1) r(0 -1)"]
+}

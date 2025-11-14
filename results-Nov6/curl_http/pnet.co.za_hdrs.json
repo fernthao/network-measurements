@@ -1,0 +1,10 @@
+{"content-type":["text/html; charset=utf-8"],
+"x-powered-by":["Express"],
+"etag":["W/\"590c0-sP8bC3NuV0hKt+8iKDuwcakyhUU\""],
+"server":["API Gateway"],
+"x-akamai-transformed":["9 70985 0 pmb=mRUM,2"],
+"date":["Thu, 06 Nov 2025 20:07:29 GMT"],
+"set-cookie":["STEPSTONEV5LANG=en; Max-Age=31536000; Path=/; Expires=Fri, 06 Nov 2026 20:07:29 GMT","VISITOR_ID=d4bbf77d5cf8f65cb2dc6a22cf71394c; expires=Fri, 06-Nov-2026 20:07:29 GMT; path=/; domain=.pnet.co.za","_abck=D6C52677EBD4BF9F47D299FCD1F4D13B~-1~YAAQxAfUFwwTrz2aAQAAkwXIWg4ZMsp6g7L5qwu9UUgYuJbIhUjd5ksYXLbDa4Jlg2an23Yt1Ocf1n+J8PuQqr2tSo3fUXEzycHRXO8cO9vAQ/Kkj2pfFMtUdMjpQ7R8RfdrdgAb++jvmODUxmkTrXbW//kICJ3SJIuAAGQ17tpvZn94bzhxcyy4EeQr0qU5ZQDC1O1r14XkaobYs4I6HEm0MkQVfAIeFNXzT5CgYRFKajmiDXXEdvVUB1qfqw28UwsgVWyFyo78qcC36jpGw9A+Zfg03hcVny83F5csjVy1FlaqDihPpmUzN+VbpscgiZhIl1qupePIw6j02jJPcbvncqMFbvhnHrxQO+/LMvFJQjklfHwnt8dYUjIj2MsxsdUJpIa0SNhr5BO9VHsopuXgBzODDJIMndS9e4ELEnFA2tyfMECYm0YemYprTEg+UHQhEsE=~-1~-1~-1~-1~-1; Domain=.pnet.co.za; Path=/; Expires=Fri, 06 Nov 2026 20:07:29 GMT; Max-Age=31536000; Secure","bm_sz=6A499E6A723C2B05BE56F47C5C7BBB6B~YAAQxAfUFw0Trz2aAQAAkwXIWh0nydLebW+FDJ8vc0jSGuVriQ/4Xy/mHHpOE1ZtGiHq8Cg1AXy/q9U/b1sLtVJCyXvaqTQ43FXzlSAFVyJOdV8RFLf6sf9Q9CU1LnsgvleYWftP2ml8kngBudzB0B/HkSN7kOC1Vz90veTsnieQx3nDo/uyOVwPS8eYP2An5nx3dYIctsz6ER3ZUSkopNBvQRPJ/K3q5g/zaKoinY25cZ6FG36j/+WMA71/mAimdxR4CKxmqa4ekvFzY3UcywmyzgvBrTY2dD+k9l3UH3clpXzZZeU509UBS4+/S5DWc4oLfMi9ADz30OlA9aB6kRogVZNjiWgeaz7Iiye7s6cH0fqF7CU=~3159600~3490613; Domain=.pnet.co.za; Path=/; Expires=Fri, 07 Nov 2025 00:07:29 GMT; Max-Age=14400"],
+"server-timing":["cdn-cache; desc=MISS","edge; dur=129","origin; dur=23","ak_p; desc=\"1762459649141_399771588_3119450255_15129_11330_96_105_15\";dur=1"],
+"strict-transport-security":["max-age=15552000 ; IncludeSubDomains"]
+}

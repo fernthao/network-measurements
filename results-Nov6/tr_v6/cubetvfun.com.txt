@@ -1,0 +1,1 @@
+traceroute6: cubetvfun.com: No address associated with hostname

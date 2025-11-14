@@ -1,0 +1,8 @@
+{"server":["ddos-guard"],
+"set-cookie":["__ddg8_=OG4m0R1k8atVqZly; Domain=.mchost.ru; Path=/; Expires=Thu, 06-Nov-2025 19:34:09 GMT","__ddg10_=1762456449; Domain=.mchost.ru; Path=/; Expires=Thu, 06-Nov-2025 19:34:09 GMT","__ddg9_=129.22.23.206; Domain=.mchost.ru; Path=/; Expires=Thu, 06-Nov-2025 19:34:09 GMT","__ddg1_=mlsiam6JsDfx9QrLCmQS; Domain=.mchost.ru; HttpOnly; Path=/; Expires=Fri, 06-Nov-2026 19:14:09 GMT","usrid=ba71c11c77c46851120bf0d79da2017b; expires=Wed, 26-Aug-2325 19:14:09 GMT; Max-Age=9460800000; path=/; domain=.mchost.ru; secure; HttpOnly","XSRF-TOKEN=x9lK8RIzXjhXqoWjXMq8hRygHsp49PI4Ih7ZSdrh; expires=Thu, 06-Nov-2025 21:14:09 GMT; Max-Age=7200; path=/; secure; samesite=lax","laravel_session=r98TYFHvOokI0v06b5HqU7XY7onQTDtg6iP04p03; expires=Thu, 06-Nov-2025 21:14:09 GMT; Max-Age=7200; path=/; httponly; samesite=lax"],
+"content-type":["text/html; charset=UTF-8"],
+"vary":["Accept-Encoding"],
+"cache-control":["no-cache, private"],
+"date":["Thu, 06 Nov 2025 19:14:09 GMT"],
+"x-frame-options":["SAMEORIGIN"]
+}

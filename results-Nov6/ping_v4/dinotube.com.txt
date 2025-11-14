@@ -1,0 +1,35 @@
+PING dinotube.com (104.18.7.187) 56(84) bytes of data.
+[1762450781.750227] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=1 ttl=52 time=8.20 ms
+[1762450782.745049] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=2 ttl=52 time=15.6 ms
+[1762450783.739945] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=3 ttl=52 time=8.62 ms
+[1762450784.750006] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=4 ttl=52 time=16.8 ms
+[1762450785.752148] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=5 ttl=52 time=16.8 ms
+[1762450786.754987] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=6 ttl=52 time=18.6 ms
+[1762450787.746262] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=7 ttl=52 time=8.07 ms
+[1762450788.754934] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=8 ttl=52 time=15.4 ms
+[1762450789.791103] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=9 ttl=52 time=49.9 ms
+[1762450790.787120] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=10 ttl=52 time=44.8 ms
+[1762450791.752916] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=11 ttl=52 time=8.65 ms
+[1762450792.754371] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=12 ttl=52 time=8.15 ms
+[1762450793.792041] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=13 ttl=52 time=44.4 ms
+[1762450794.757994] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=14 ttl=52 time=8.79 ms
+[1762450795.762051] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=15 ttl=52 time=10.7 ms
+[1762450796.767962] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=16 ttl=52 time=14.8 ms
+[1762450797.825081] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=17 ttl=52 time=70.8 ms
+[1762450798.765115] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=18 ttl=52 time=8.76 ms
+[1762450799.766493] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=19 ttl=52 time=8.08 ms
+[1762450800.815051] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=20 ttl=52 time=55.3 ms
+[1762450801.769560] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=21 ttl=52 time=8.26 ms
+[1762450802.861015] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=22 ttl=52 time=98.2 ms
+[1762450803.801938] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=23 ttl=52 time=37.8 ms
+[1762450804.794075] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=24 ttl=52 time=27.9 ms
+[1762450805.797027] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=25 ttl=52 time=29.7 ms
+[1762450806.777575] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=26 ttl=52 time=8.30 ms
+[1762450807.778953] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=27 ttl=52 time=8.12 ms
+[1762450808.791152] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=28 ttl=52 time=19.0 ms
+[1762450809.811159] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=29 ttl=52 time=37.7 ms
+[1762450810.783596] 64 bytes from 104.18.7.187 (104.18.7.187): icmp_seq=30 ttl=52 time=8.19 ms
+
+--- dinotube.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 8.067/24.146/98.201/21.699 ms

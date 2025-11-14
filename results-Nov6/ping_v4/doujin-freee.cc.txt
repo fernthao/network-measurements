@@ -1,0 +1,35 @@
+PING doujin-freee.cc (172.67.75.97) 56(84) bytes of data.
+[1762451777.962359] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=1 ttl=52 time=8.45 ms
+[1762451778.954371] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=2 ttl=52 time=12.7 ms
+[1762451780.000229] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=3 ttl=52 time=56.4 ms
+[1762451780.957461] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=4 ttl=52 time=12.9 ms
+[1762451781.998360] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=5 ttl=52 time=52.4 ms
+[1762451782.958509] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=6 ttl=52 time=10.7 ms
+[1762451783.959213] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=7 ttl=52 time=10.4 ms
+[1762451784.959340] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=8 ttl=52 time=8.72 ms
+[1762451785.966384] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=9 ttl=52 time=13.5 ms
+[1762451786.966226] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=10 ttl=52 time=11.4 ms
+[1762451787.966283] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=11 ttl=52 time=9.70 ms
+[1762451788.966812] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=12 ttl=52 time=8.04 ms
+[1762451790.020231] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=13 ttl=52 time=60.1 ms
+[1762451790.968669] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=14 ttl=52 time=8.25 ms
+[1762451792.001314] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=15 ttl=52 time=39.3 ms
+[1762451792.970805] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=16 ttl=52 time=8.17 ms
+[1762451793.994550] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=17 ttl=52 time=30.2 ms
+[1762451794.990420] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=18 ttl=52 time=24.3 ms
+[1762451795.984459] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=19 ttl=52 time=16.7 ms
+[1762451797.046476] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=20 ttl=52 time=76.6 ms
+[1762451797.979159] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=21 ttl=52 time=8.26 ms
+[1762451799.002415] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=22 ttl=52 time=29.8 ms
+[1762451800.038238] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=23 ttl=52 time=65.5 ms
+[1762451801.026631] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=24 ttl=52 time=53.1 ms
+[1762451801.983217] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=25 ttl=52 time=9.36 ms
+[1762451803.063341] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=26 ttl=52 time=87.7 ms
+[1762451803.983683] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=27 ttl=52 time=8.05 ms
+[1762451805.057270] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=28 ttl=52 time=80.2 ms
+[1762451805.998462] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=29 ttl=52 time=21.0 ms
+[1762451806.992296] 64 bytes from 172.67.75.97 (172.67.75.97): icmp_seq=30 ttl=52 time=13.3 ms
+
+--- doujin-freee.cc ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29039ms
+rtt min/avg/max/mdev = 8.042/28.506/87.739/24.908 ms

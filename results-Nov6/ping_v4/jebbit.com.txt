@@ -1,0 +1,34 @@
+PING jebbit.com (75.2.70.75) 56(84) bytes of data.
+[1762464193.895169] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=1 ttl=244 time=66.6 ms
+[1762464194.812940] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=2 ttl=244 time=7.71 ms
+[1762464195.818602] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=3 ttl=244 time=11.5 ms
+[1762464196.858571] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=4 ttl=244 time=49.7 ms
+[1762464197.819492] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=5 ttl=244 time=8.56 ms
+[1762464198.823704] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=6 ttl=244 time=10.8 ms
+[1762464199.821974] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=7 ttl=244 time=7.78 ms
+[1762464200.823618] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=8 ttl=244 time=8.28 ms
+[1762464201.824757] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=9 ttl=244 time=7.80 ms
+[1762464202.825978] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=10 ttl=244 time=7.75 ms
+[1762464203.826968] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=11 ttl=244 time=7.73 ms
+[1762464204.836815] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=12 ttl=244 time=15.4 ms
+[1762464205.845653] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=13 ttl=244 time=22.4 ms
+[1762464206.832923] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=14 ttl=244 time=7.79 ms
+[1762464207.860766] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=15 ttl=244 time=34.4 ms
+[1762464208.835831] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=16 ttl=244 time=7.72 ms
+[1762464209.837036] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=17 ttl=244 time=7.80 ms
+[1762464210.839148] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=18 ttl=244 time=7.80 ms
+[1762464211.844362] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=19 ttl=244 time=10.9 ms
+[1762464212.846430] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=20 ttl=244 time=11.8 ms
+[1762464213.848553] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=21 ttl=244 time=11.8 ms
+[1762464214.846805] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=22 ttl=244 time=7.93 ms
+[1762464215.859453] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=23 ttl=244 time=19.3 ms
+[1762464216.874302] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=24 ttl=244 time=32.6 ms
+[1762464217.851291] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=25 ttl=244 time=7.69 ms
+[1762464218.853087] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=26 ttl=244 time=7.58 ms
+[1762464219.880472] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=27 ttl=244 time=33.1 ms
+[1762464220.870425] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=28 ttl=244 time=21.7 ms
+[1762464221.858442] 64 bytes from aacb0a264e514dd48.awsglobalaccelerator.com (75.2.70.75): icmp_seq=29 ttl=244 time=7.73 ms
+
+--- jebbit.com ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29049ms
+rtt min/avg/max/mdev = 7.579/16.191/66.642/14.138 ms

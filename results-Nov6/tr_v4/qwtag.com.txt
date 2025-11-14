@@ -1,0 +1,2 @@
+qwtag.com: No address associated with hostname
+Cannot handle "host" cmdline arg `qwtag.com' on position 1 (argc 6)

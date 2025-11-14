@@ -1,0 +1,35 @@
+PING dutasex.digital (104.21.88.90) 56(84) bytes of data.
+[1762461607.903382] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=1 ttl=52 time=17.9 ms
+[1762461608.878546] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=2 ttl=52 time=8.71 ms
+[1762461609.890735] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=3 ttl=52 time=19.8 ms
+[1762461610.881146] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=4 ttl=52 time=8.95 ms
+[1762461611.882611] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=5 ttl=52 time=9.15 ms
+[1762461612.883726] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=6 ttl=52 time=8.81 ms
+[1762461613.886728] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=7 ttl=52 time=9.58 ms
+[1762461614.889620] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=8 ttl=52 time=10.5 ms
+[1762461615.889906] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=9 ttl=52 time=8.87 ms
+[1762461616.959070] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=10 ttl=52 time=76.7 ms
+[1762461617.918666] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=11 ttl=52 time=35.2 ms
+[1762461618.893989] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=12 ttl=52 time=8.87 ms
+[1762461619.895852] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=13 ttl=52 time=9.39 ms
+[1762461620.898007] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=14 ttl=52 time=9.75 ms
+[1762461621.944611] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=15 ttl=52 time=54.1 ms
+[1762461622.907753] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=16 ttl=52 time=15.7 ms
+[1762461623.923688] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=17 ttl=52 time=30.5 ms
+[1762461624.909605] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=18 ttl=52 time=14.7 ms
+[1762461625.909638] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=19 ttl=52 time=12.7 ms
+[1762461626.907946] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=20 ttl=52 time=8.84 ms
+[1762461627.909556] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=21 ttl=52 time=9.30 ms
+[1762461628.910559] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=22 ttl=52 time=8.78 ms
+[1762461629.913395] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=23 ttl=52 time=9.59 ms
+[1762461630.916581] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=24 ttl=52 time=10.8 ms
+[1762461631.960533] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=25 ttl=52 time=53.6 ms
+[1762461632.917878] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=26 ttl=52 time=8.93 ms
+[1762461633.919101] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=27 ttl=52 time=8.77 ms
+[1762461634.920187] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=28 ttl=52 time=8.67 ms
+[1762461635.929726] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=29 ttl=52 time=16.2 ms
+[1762461636.958851] 64 bytes from 104.21.88.90 (104.21.88.90): icmp_seq=30 ttl=52 time=43.7 ms
+
+--- dutasex.digital ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 8.667/18.569/76.709/16.892 ms

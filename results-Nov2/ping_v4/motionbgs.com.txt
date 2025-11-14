@@ -1,0 +1,35 @@
+PING motionbgs.com (104.26.3.45) 56(84) bytes of data.
+[1762056457.650452] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=1 ttl=52 time=8.37 ms
+[1762056458.639034] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=2 ttl=52 time=8.22 ms
+[1762056459.644935] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=3 ttl=52 time=12.5 ms
+[1762056460.642431] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=4 ttl=52 time=8.17 ms
+[1762056461.644115] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=5 ttl=52 time=8.24 ms
+[1762056462.645887] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=6 ttl=52 time=8.34 ms
+[1762056463.647522] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=7 ttl=52 time=8.22 ms
+[1762056464.650933] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=8 ttl=52 time=10.7 ms
+[1762056465.661719] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=9 ttl=52 time=19.5 ms
+[1762056466.652420] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=10 ttl=52 time=8.23 ms
+[1762056467.654689] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=11 ttl=52 time=8.98 ms
+[1762056468.656935] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=12 ttl=52 time=9.85 ms
+[1762056469.656345] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=13 ttl=52 time=8.12 ms
+[1762056470.664829] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=14 ttl=52 time=15.2 ms
+[1762056471.662850] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=15 ttl=52 time=11.6 ms
+[1762056472.661466] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=16 ttl=52 time=8.22 ms
+[1762056473.663019] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=17 ttl=52 time=8.16 ms
+[1762056474.664489] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=18 ttl=52 time=8.09 ms
+[1762056475.724745] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=19 ttl=52 time=66.8 ms
+[1762056476.667092] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=20 ttl=52 time=8.04 ms
+[1762056477.668549] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=21 ttl=52 time=8.15 ms
+[1762056478.669996] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=22 ttl=52 time=8.19 ms
+[1762056479.671670] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=23 ttl=52 time=8.21 ms
+[1762056480.673306] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=24 ttl=52 time=8.31 ms
+[1762056481.674858] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=25 ttl=52 time=8.20 ms
+[1762056482.676614] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=26 ttl=52 time=8.21 ms
+[1762056483.684864] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=27 ttl=52 time=14.8 ms
+[1762056484.679844] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=28 ttl=52 time=8.57 ms
+[1762056485.681449] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=29 ttl=52 time=8.20 ms
+[1762056486.683728] 64 bytes from 104.26.3.45 (104.26.3.45): icmp_seq=30 ttl=52 time=8.91 ms
+
+--- motionbgs.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.038/11.441/66.824/10.616 ms

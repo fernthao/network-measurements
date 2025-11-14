@@ -1,0 +1,35 @@
+PING dizigom1.live (172.67.73.236) 56(84) bytes of data.
+[1762455794.275529] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=1 ttl=52 time=8.79 ms
+[1762455795.251823] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=2 ttl=52 time=8.84 ms
+[1762455796.276041] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=3 ttl=52 time=31.9 ms
+[1762455797.269043] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=4 ttl=52 time=23.6 ms
+[1762455798.256300] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=5 ttl=52 time=8.88 ms
+[1762455799.258071] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=6 ttl=52 time=9.30 ms
+[1762455800.259237] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=7 ttl=52 time=8.82 ms
+[1762455801.322880] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=8 ttl=52 time=71.3 ms
+[1762455802.325056] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=9 ttl=52 time=71.8 ms
+[1762455803.286136] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=10 ttl=52 time=31.7 ms
+[1762455804.264164] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=11 ttl=52 time=8.73 ms
+[1762455805.279952] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=12 ttl=52 time=22.3 ms
+[1762455806.268025] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=13 ttl=52 time=8.70 ms
+[1762455807.273920] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=14 ttl=52 time=12.4 ms
+[1762455808.272138] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=15 ttl=52 time=8.92 ms
+[1762455809.328891] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=16 ttl=52 time=64.3 ms
+[1762455810.275028] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=17 ttl=52 time=8.81 ms
+[1762455811.276227] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=18 ttl=52 time=8.75 ms
+[1762455812.292919] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=19 ttl=52 time=24.3 ms
+[1762455813.280991] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=20 ttl=52 time=10.8 ms
+[1762455814.281277] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=21 ttl=52 time=8.90 ms
+[1762455815.291974] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=22 ttl=52 time=18.4 ms
+[1762455816.283963] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=23 ttl=52 time=8.58 ms
+[1762455817.286959] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=24 ttl=52 time=9.60 ms
+[1762455818.288970] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=25 ttl=52 time=9.64 ms
+[1762455819.310941] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=26 ttl=52 time=29.6 ms
+[1762455820.292238] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=27 ttl=52 time=8.91 ms
+[1762455821.302514] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=28 ttl=52 time=17.8 ms
+[1762455822.294669] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=29 ttl=52 time=8.84 ms
+[1762455823.303871] 64 bytes from 172.67.73.236 (172.67.73.236): icmp_seq=30 ttl=52 time=16.9 ms
+
+--- dizigom1.live ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.582/19.666/71.819/18.073 ms

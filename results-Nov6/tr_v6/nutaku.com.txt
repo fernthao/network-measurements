@@ -1,0 +1,1 @@
+traceroute6: nutaku.com: No address associated with hostname

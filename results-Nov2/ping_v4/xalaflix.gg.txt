@@ -1,0 +1,35 @@
+PING xalaflix.gg (172.67.68.8) 56(84) bytes of data.
+[1762053625.219472] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=1 ttl=52 time=9.08 ms
+[1762053626.206386] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=2 ttl=52 time=8.58 ms
+[1762053627.208555] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=3 ttl=52 time=8.88 ms
+[1762053628.213934] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=4 ttl=52 time=13.0 ms
+[1762053629.211035] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=5 ttl=52 time=8.71 ms
+[1762053630.213300] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=6 ttl=52 time=8.84 ms
+[1762053631.214401] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=7 ttl=52 time=8.74 ms
+[1762053632.215547] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=8 ttl=52 time=8.74 ms
+[1762053633.216696] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=9 ttl=52 time=8.74 ms
+[1762053634.217978] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=10 ttl=52 time=9.74 ms
+[1762053635.218243] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=11 ttl=52 time=8.80 ms
+[1762053636.219452] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=12 ttl=52 time=8.79 ms
+[1762053637.223962] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=13 ttl=52 time=12.1 ms
+[1762053638.222271] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=14 ttl=52 time=8.85 ms
+[1762053639.223473] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=15 ttl=52 time=8.84 ms
+[1762053640.224731] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=16 ttl=52 time=8.85 ms
+[1762053641.225722] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=17 ttl=52 time=8.76 ms
+[1762053642.227629] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=18 ttl=52 time=8.60 ms
+[1762053643.229831] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=19 ttl=52 time=8.74 ms
+[1762053644.231134] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=20 ttl=52 time=8.75 ms
+[1762053645.232229] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=21 ttl=52 time=8.79 ms
+[1762053646.234470] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=22 ttl=52 time=8.85 ms
+[1762053647.235622] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=23 ttl=52 time=8.90 ms
+[1762053648.236943] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=24 ttl=52 time=8.85 ms
+[1762053649.238244] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=25 ttl=52 time=8.87 ms
+[1762053650.239519] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=26 ttl=52 time=8.84 ms
+[1762053651.239781] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=27 ttl=52 time=8.85 ms
+[1762053652.240777] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=28 ttl=52 time=8.68 ms
+[1762053653.242936] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=29 ttl=52 time=8.64 ms
+[1762053654.244071] 64 bytes from 172.67.68.8 (172.67.68.8): icmp_seq=30 ttl=52 time=8.74 ms
+
+--- xalaflix.gg ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29039ms
+rtt min/avg/max/mdev = 8.583/9.069/12.955/0.948 ms

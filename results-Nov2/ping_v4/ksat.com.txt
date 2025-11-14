@@ -1,0 +1,35 @@
+PING ksat.com (23.215.0.137) 56(84) bytes of data.
+[1762056639.917953] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=1 ttl=49 time=18.9 ms
+[1762056640.862050] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=2 ttl=49 time=18.8 ms
+[1762056641.864166] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=3 ttl=49 time=18.8 ms
+[1762056642.865921] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=4 ttl=49 time=19.3 ms
+[1762056643.867027] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=5 ttl=49 time=18.8 ms
+[1762056644.868713] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=6 ttl=49 time=19.2 ms
+[1762056645.870077] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=7 ttl=49 time=18.9 ms
+[1762056646.874875] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=8 ttl=49 time=22.4 ms
+[1762056647.873044] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=9 ttl=49 time=18.8 ms
+[1762056648.874295] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=10 ttl=49 time=18.8 ms
+[1762056649.875229] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=11 ttl=49 time=18.7 ms
+[1762056650.877400] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=12 ttl=49 time=18.8 ms
+[1762056651.890811] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=13 ttl=49 time=31.1 ms
+[1762056652.914908] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=14 ttl=49 time=53.7 ms
+[1762056653.882575] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=15 ttl=49 time=19.4 ms
+[1762056654.888739] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=16 ttl=49 time=23.8 ms
+[1762056655.884897] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=17 ttl=49 time=18.8 ms
+[1762056656.887191] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=18 ttl=49 time=18.8 ms
+[1762056657.888595] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=19 ttl=49 time=18.9 ms
+[1762056658.889557] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=20 ttl=49 time=18.7 ms
+[1762056659.892173] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=21 ttl=49 time=19.2 ms
+[1762056660.903856] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=22 ttl=49 time=29.3 ms
+[1762056661.895799] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=23 ttl=49 time=19.6 ms
+[1762056662.897088] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=24 ttl=49 time=18.9 ms
+[1762056663.898199] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=25 ttl=49 time=18.7 ms
+[1762056664.900785] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=26 ttl=49 time=19.1 ms
+[1762056665.902080] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=27 ttl=49 time=18.8 ms
+[1762056666.903239] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=28 ttl=49 time=18.8 ms
+[1762056667.904314] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=29 ttl=49 time=18.7 ms
+[1762056668.910894] 64 bytes from a23-215-0-137.deploy.static.akamaitechnologies.com (23.215.0.137): icmp_seq=30 ttl=49 time=23.1 ms
+
+--- ksat.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 18.656/21.246/53.661/6.719 ms

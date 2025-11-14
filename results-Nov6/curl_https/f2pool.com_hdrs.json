@@ -1,0 +1,13 @@
+{"date":["Thu, 06 Nov 2025 17:00:14 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"x-log-id":["c2879a059b6542689e0316aad927eae6"],
+"vary":["Accept-Encoding"],
+"cf-cache-status":["DYNAMIC"],
+"strict-transport-security":["max-age=63072000; includeSubDomains; preload"],
+"x-frame-options":["DENY"],
+"x-content-type-options":["nosniff"],
+"x-xss-protection":["1; mode=block"],
+"set-cookie":["__cf_bm=zW6OZq9LmkR8jUATddpbXsbaqKXodtQd32dc4y8oL3c-1762448414.6672657-1.0.1.1-NN5dRkgG7_flWvGrNxo97dsNU37MWQWBwmBIHl57d.dmoVVMX1JKG_zAZ9lhPieulIRl.MjnXs59CBGIBd2kaeSYEyonQCgjGCwStytYALY4zfEnuII9f93s2yehfRzs; HttpOnly; Secure; Path=/; Domain=f2pool.com; Expires=Thu, 06 Nov 2025 17:30:14 GMT"],
+"cf-ray":["99a6255faf0510d8-ORD"]
+}

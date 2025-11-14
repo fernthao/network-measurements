@@ -1,0 +1,35 @@
+PING techadvisor.com (192.0.66.224) 56(84) bytes of data.
+[1762054967.865253] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=1 ttl=51 time=15.1 ms
+[1762054968.847623] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=2 ttl=51 time=15.0 ms
+[1762054969.858854] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=3 ttl=51 time=24.8 ms
+[1762054970.850504] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=4 ttl=51 time=15.2 ms
+[1762054971.854011] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=5 ttl=51 time=17.1 ms
+[1762054972.853476] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=6 ttl=51 time=15.1 ms
+[1762054973.854968] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=7 ttl=51 time=15.0 ms
+[1762054974.856354] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=8 ttl=51 time=15.1 ms
+[1762054975.857785] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=9 ttl=51 time=15.1 ms
+[1762054976.859238] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=10 ttl=51 time=15.0 ms
+[1762054977.860733] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=11 ttl=51 time=15.2 ms
+[1762054978.862263] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=12 ttl=51 time=15.0 ms
+[1762054979.863814] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=13 ttl=51 time=15.1 ms
+[1762054980.871830] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=14 ttl=51 time=21.6 ms
+[1762054981.867968] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=15 ttl=51 time=15.7 ms
+[1762054982.868091] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=16 ttl=51 time=14.9 ms
+[1762054983.917890] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=17 ttl=51 time=62.4 ms
+[1762054984.872236] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=18 ttl=51 time=15.1 ms
+[1762054985.873725] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=19 ttl=51 time=15.1 ms
+[1762054986.875282] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=20 ttl=51 time=15.1 ms
+[1762054987.876686] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=21 ttl=51 time=14.9 ms
+[1762054988.882845] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=22 ttl=51 time=19.8 ms
+[1762054989.879345] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=23 ttl=51 time=15.2 ms
+[1762054990.880784] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=24 ttl=51 time=15.0 ms
+[1762054991.884785] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=25 ttl=51 time=17.6 ms
+[1762054992.884281] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=26 ttl=51 time=15.2 ms
+[1762054993.885648] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=27 ttl=51 time=15.0 ms
+[1762054994.887338] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=28 ttl=51 time=15.1 ms
+[1762054995.888702] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=29 ttl=51 time=15.0 ms
+[1762054996.892964] 64 bytes from 192.0.66.224 (192.0.66.224): icmp_seq=30 ttl=51 time=17.9 ms
+
+--- techadvisor.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 14.883/17.613/62.401/8.610 ms

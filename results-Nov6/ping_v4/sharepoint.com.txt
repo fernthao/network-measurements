@@ -1,0 +1,35 @@
+PING sharepoint.com (13.107.136.10) 56(84) bytes of data.
+[1762443977.265110] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=1 ttl=111 time=9.82 ms
+[1762443978.252729] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=2 ttl=111 time=9.33 ms
+[1762443979.253791] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=3 ttl=111 time=8.83 ms
+[1762443980.256101] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=4 ttl=111 time=9.06 ms
+[1762443981.257605] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=5 ttl=111 time=9.18 ms
+[1762443982.260130] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=6 ttl=111 time=10.2 ms
+[1762443983.261066] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=7 ttl=111 time=9.65 ms
+[1762443984.262313] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=8 ttl=111 time=8.92 ms
+[1762443985.263691] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=9 ttl=111 time=9.05 ms
+[1762443986.275167] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=10 ttl=111 time=19.0 ms
+[1762443987.268191] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=11 ttl=111 time=10.7 ms
+[1762443988.268326] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=12 ttl=111 time=8.85 ms
+[1762443989.277048] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=13 ttl=111 time=16.4 ms
+[1762443990.272109] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=14 ttl=111 time=9.78 ms
+[1762443991.276221] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=15 ttl=111 time=11.8 ms
+[1762443992.275541] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=16 ttl=111 time=9.03 ms
+[1762443993.276998] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=17 ttl=111 time=9.26 ms
+[1762443994.278352] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=18 ttl=111 time=9.09 ms
+[1762443995.280070] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=19 ttl=111 time=9.39 ms
+[1762443996.285012] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=20 ttl=111 time=12.8 ms
+[1762443997.291108] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=21 ttl=111 time=16.9 ms
+[1762443998.284429] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=22 ttl=111 time=9.05 ms
+[1762443999.285808] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=23 ttl=111 time=9.06 ms
+[1762444000.287048] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=24 ttl=111 time=9.04 ms
+[1762444001.293122] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=25 ttl=111 time=13.8 ms
+[1762444002.308287] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=26 ttl=111 time=26.9 ms
+[1762444003.291549] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=27 ttl=111 time=9.02 ms
+[1762444004.294109] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=28 ttl=111 time=10.4 ms
+[1762444005.296158] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=29 ttl=111 time=10.7 ms
+[1762444006.296475] 64 bytes from 13.107.136.10 (13.107.136.10): icmp_seq=30 ttl=111 time=8.99 ms
+
+--- sharepoint.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.831/11.131/26.875/3.902 ms

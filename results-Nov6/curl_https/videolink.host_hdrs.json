@@ -1,0 +1,12 @@
+{"server":["nginx/1.18.0 (Ubuntu)"],
+"date":["Thu, 06 Nov 2025 22:48:43 GMT"],
+"content-type":["application/json; charset=utf-8"],
+"content-length":["80"],
+"vary":["Origin"],
+"access-control-allow-credentials":["true"],
+"strict-transport-security":["max-age=15724800; includeSubDomains"],
+"access-control-allow-origin":["*"],
+"access-control-allow-methods":["GET, POST, OPTIONS"],
+"access-control-allow-headers":["DNT,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range"],
+"access-control-expose-headers":["Content-Length,Content-Range"]
+}

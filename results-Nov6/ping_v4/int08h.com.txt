@@ -1,0 +1,35 @@
+PING int08h.com (151.101.1.195) 56(84) bytes of data.
+[1762447042.413585] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=1 ttl=53 time=9.12 ms
+[1762447043.408066] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=2 ttl=53 time=16.1 ms
+[1762447044.413047] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=3 ttl=53 time=19.6 ms
+[1762447045.461875] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=4 ttl=53 time=66.4 ms
+[1762447046.405202] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=5 ttl=53 time=7.92 ms
+[1762447047.464285] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=6 ttl=53 time=65.5 ms
+[1762447048.425102] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=7 ttl=53 time=24.4 ms
+[1762447049.410730] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=8 ttl=53 time=8.24 ms
+[1762447050.422084] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=9 ttl=53 time=18.1 ms
+[1762447051.445081] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=10 ttl=53 time=39.7 ms
+[1762447052.415546] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=11 ttl=53 time=8.09 ms
+[1762447053.428976] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=12 ttl=53 time=20.0 ms
+[1762447054.418453] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=13 ttl=53 time=8.08 ms
+[1762447055.448065] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=14 ttl=53 time=36.2 ms
+[1762447056.431143] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=15 ttl=53 time=17.7 ms
+[1762447057.423701] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=16 ttl=53 time=8.11 ms
+[1762447058.433937] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=17 ttl=53 time=17.0 ms
+[1762447059.428050] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=18 ttl=53 time=9.80 ms
+[1762447060.431044] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=19 ttl=53 time=11.7 ms
+[1762447061.429808] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=20 ttl=53 time=8.38 ms
+[1762447062.431295] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=21 ttl=53 time=8.06 ms
+[1762447063.493044] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=22 ttl=53 time=68.4 ms
+[1762447064.472011] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=23 ttl=53 time=45.6 ms
+[1762447065.451131] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=24 ttl=53 time=22.8 ms
+[1762447066.462491] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=25 ttl=53 time=33.0 ms
+[1762447067.447829] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=26 ttl=53 time=17.2 ms
+[1762447068.455078] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=27 ttl=53 time=22.8 ms
+[1762447069.441629] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=28 ttl=53 time=8.12 ms
+[1762447070.453959] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=29 ttl=53 time=19.0 ms
+[1762447071.512953] 64 bytes from 151.101.1.195 (151.101.1.195): icmp_seq=30 ttl=53 time=76.6 ms
+
+--- int08h.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 7.924/24.717/76.632/20.064 ms

@@ -1,0 +1,35 @@
+PING allthingsd.com (18.160.213.16) 56(84) bytes of data.
+[1762058658.712010] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=1 ttl=244 time=8.11 ms
+[1762058659.687539] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=2 ttl=244 time=8.25 ms
+[1762058660.688314] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=3 ttl=244 time=8.18 ms
+[1762058661.689779] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=4 ttl=244 time=8.26 ms
+[1762058662.691454] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=5 ttl=244 time=8.35 ms
+[1762058663.692625] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=6 ttl=244 time=7.98 ms
+[1762058664.694071] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=7 ttl=244 time=8.18 ms
+[1762058665.695440] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=8 ttl=244 time=8.05 ms
+[1762058666.696979] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=9 ttl=244 time=8.22 ms
+[1762058667.698335] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=10 ttl=244 time=8.09 ms
+[1762058668.699746] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=11 ttl=244 time=8.12 ms
+[1762058669.700340] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=12 ttl=244 time=8.25 ms
+[1762058670.701910] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=13 ttl=244 time=8.25 ms
+[1762058671.703260] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=14 ttl=244 time=8.08 ms
+[1762058672.704401] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=15 ttl=244 time=7.95 ms
+[1762058673.705936] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=16 ttl=244 time=8.23 ms
+[1762058674.707518] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=17 ttl=244 time=8.23 ms
+[1762058675.709023] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=18 ttl=244 time=8.18 ms
+[1762058676.710455] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=19 ttl=244 time=8.11 ms
+[1762058677.711706] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=20 ttl=244 time=7.94 ms
+[1762058678.712975] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=21 ttl=244 time=8.09 ms
+[1762058679.714409] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=22 ttl=244 time=8.21 ms
+[1762058680.715952] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=23 ttl=244 time=8.24 ms
+[1762058681.717236] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=24 ttl=244 time=8.12 ms
+[1762058682.718338] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=25 ttl=244 time=7.92 ms
+[1762058683.719775] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=26 ttl=244 time=8.17 ms
+[1762058684.721231] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=27 ttl=244 time=8.19 ms
+[1762058685.722754] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=28 ttl=244 time=8.26 ms
+[1762058686.724225] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=29 ttl=244 time=8.17 ms
+[1762058687.725428] 64 bytes from server-18-160-213-16.ord58.r.cloudfront.net (18.160.213.16): icmp_seq=30 ttl=244 time=8.02 ms
+
+--- allthingsd.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29039ms
+rtt min/avg/max/mdev = 7.923/8.145/8.353/0.106 ms

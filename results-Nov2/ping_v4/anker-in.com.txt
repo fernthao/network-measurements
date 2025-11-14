@@ -1,0 +1,35 @@
+PING anker-in.com (3.33.186.135) 56(84) bytes of data.
+[1762047275.316961] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=1 ttl=244 time=7.70 ms
+[1762047276.296129] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=2 ttl=244 time=7.88 ms
+[1762047277.297124] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=3 ttl=244 time=7.74 ms
+[1762047278.299311] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=4 ttl=244 time=7.86 ms
+[1762047279.300561] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=5 ttl=244 time=7.95 ms
+[1762047280.306831] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=6 ttl=244 time=13.0 ms
+[1762047281.315799] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=7 ttl=244 time=20.7 ms
+[1762047282.307681] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=8 ttl=244 time=10.7 ms
+[1762047283.307832] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=9 ttl=244 time=8.96 ms
+[1762047284.308178] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=10 ttl=244 time=7.99 ms
+[1762047285.316843] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=11 ttl=244 time=15.3 ms
+[1762047286.311046] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=12 ttl=244 time=7.90 ms
+[1762047287.327730] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=13 ttl=244 time=23.3 ms
+[1762047288.330746] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=14 ttl=244 time=24.7 ms
+[1762047289.315756] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=15 ttl=244 time=7.78 ms
+[1762047290.317837] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=16 ttl=244 time=7.80 ms
+[1762047291.320131] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=17 ttl=244 time=7.88 ms
+[1762047292.321795] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=18 ttl=244 time=8.34 ms
+[1762047293.322674] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=19 ttl=244 time=7.68 ms
+[1762047294.324899] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=20 ttl=244 time=7.96 ms
+[1762047295.325878] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=21 ttl=244 time=7.76 ms
+[1762047296.349718] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=22 ttl=244 time=29.5 ms
+[1762047297.330539] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=23 ttl=244 time=8.60 ms
+[1762047298.330782] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=24 ttl=244 time=7.67 ms
+[1762047299.337650] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=25 ttl=244 time=12.6 ms
+[1762047300.349731] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=26 ttl=244 time=22.8 ms
+[1762047301.361830] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=27 ttl=244 time=33.7 ms
+[1762047302.340810] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=28 ttl=244 time=10.6 ms
+[1762047303.345613] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=29 ttl=244 time=13.6 ms
+[1762047304.341797] 64 bytes from afa7f374f51cc8991.awsglobalaccelerator.com (3.33.186.135): icmp_seq=30 ttl=244 time=7.86 ms
+
+--- anker-in.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 7.671/12.460/33.671/7.226 ms

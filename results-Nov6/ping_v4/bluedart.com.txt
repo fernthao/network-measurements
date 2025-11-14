@@ -1,0 +1,34 @@
+PING bluedart.com (199.40.253.49) 56(84) bytes of data.
+[1762459779.696132] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=1 ttl=233 time=253 ms
+[1762459780.559690] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=2 ttl=233 time=253 ms
+[1762459781.667814] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=3 ttl=233 time=359 ms
+[1762459783.636967] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=5 ttl=233 time=325 ms
+[1762459784.569921] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=6 ttl=233 time=257 ms
+[1762459785.566918] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=7 ttl=233 time=253 ms
+[1762459786.578047] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=8 ttl=233 time=263 ms
+[1762459787.569131] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=9 ttl=233 time=253 ms
+[1762459788.577162] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=10 ttl=233 time=260 ms
+[1762459789.570819] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=11 ttl=233 time=252 ms
+[1762459790.572347] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=12 ttl=233 time=252 ms
+[1762459791.584011] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=13 ttl=233 time=262 ms
+[1762459792.591966] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=14 ttl=233 time=266 ms
+[1762459793.580678] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=15 ttl=233 time=253 ms
+[1762459794.582941] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=16 ttl=233 time=254 ms
+[1762459795.607971] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=17 ttl=233 time=278 ms
+[1762459796.583817] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=18 ttl=233 time=253 ms
+[1762459797.586885] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=19 ttl=233 time=254 ms
+[1762459798.616915] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=20 ttl=233 time=283 ms
+[1762459799.587628] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=21 ttl=233 time=253 ms
+[1762459800.589252] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=22 ttl=233 time=252 ms
+[1762459801.592982] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=23 ttl=233 time=255 ms
+[1762459802.593944] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=24 ttl=233 time=254 ms
+[1762459803.616805] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=25 ttl=233 time=276 ms
+[1762459804.704804] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=26 ttl=233 time=362 ms
+[1762459805.623048] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=27 ttl=233 time=279 ms
+[1762459806.597383] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=28 ttl=233 time=252 ms
+[1762459807.628012] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=29 ttl=233 time=281 ms
+[1762459808.607767] 64 bytes from 199.40.253.49 (199.40.253.49): icmp_seq=30 ttl=233 time=260 ms
+
+--- bluedart.com ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29042ms
+rtt min/avg/max/mdev = 252.314/269.178/361.968/29.162 ms

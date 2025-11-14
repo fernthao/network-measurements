@@ -1,0 +1,35 @@
+PING evtrust.com (104.21.17.146) 56(84) bytes of data.
+[1762057965.867221] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=1 ttl=52 time=8.97 ms
+[1762057966.866511] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=2 ttl=52 time=23.0 ms
+[1762057967.853457] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=3 ttl=52 time=8.73 ms
+[1762057968.855747] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=4 ttl=52 time=8.99 ms
+[1762057969.856801] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=5 ttl=52 time=8.84 ms
+[1762057970.858824] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=6 ttl=52 time=8.84 ms
+[1762057971.861106] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=7 ttl=52 time=8.87 ms
+[1762057972.862100] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=8 ttl=52 time=8.72 ms
+[1762057973.864136] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=9 ttl=52 time=8.74 ms
+[1762057974.866308] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=10 ttl=52 time=8.84 ms
+[1762057975.884162] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=11 ttl=52 time=25.5 ms
+[1762057976.869146] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=12 ttl=52 time=8.73 ms
+[1762057977.871027] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=13 ttl=52 time=8.67 ms
+[1762057978.873279] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=14 ttl=52 time=8.84 ms
+[1762057979.874455] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=15 ttl=52 time=8.79 ms
+[1762057980.875756] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=16 ttl=52 time=8.98 ms
+[1762057981.906871] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=17 ttl=52 time=38.7 ms
+[1762057982.925933] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=18 ttl=52 time=55.7 ms
+[1762057983.881120] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=19 ttl=52 time=8.90 ms
+[1762057984.882359] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=20 ttl=52 time=8.96 ms
+[1762057985.883404] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=21 ttl=52 time=8.76 ms
+[1762057986.885519] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=22 ttl=52 time=8.85 ms
+[1762057987.886745] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=23 ttl=52 time=8.87 ms
+[1762057988.887886] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=24 ttl=52 time=8.74 ms
+[1762057989.889597] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=25 ttl=52 time=9.14 ms
+[1762057990.898981] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=26 ttl=52 time=17.0 ms
+[1762057991.896881] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=27 ttl=52 time=13.6 ms
+[1762057992.912828] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=28 ttl=52 time=27.6 ms
+[1762057993.895947] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=29 ttl=52 time=8.82 ms
+[1762057994.897007] 64 bytes from 104.21.17.146 (104.21.17.146): icmp_seq=30 ttl=52 time=8.72 ms
+
+--- evtrust.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.668/13.479/55.698/10.583 ms

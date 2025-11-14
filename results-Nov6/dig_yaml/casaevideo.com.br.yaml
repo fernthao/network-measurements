@@ -1,0 +1,30 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-06T22:33:18.450Z
+    response_time: !!timestamp 2025-11-06T22:33:18.470Z
+    message_size: 62b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 33572
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 1
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'casaevideo.com.br. IN A'
+      ANSWER_SECTION:
+        - 'casaevideo.com.br. 1 IN A 34.120.54.55'

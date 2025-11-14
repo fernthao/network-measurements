@@ -1,0 +1,35 @@
+PING suckhoedoisong.vn (123.30.151.112) 56(84) bytes of data.
+[1762058056.690872] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=1 ttl=42 time=216 ms
+[1762058057.405642] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=2 ttl=42 time=216 ms
+[1762058058.407761] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=3 ttl=42 time=217 ms
+[1762058059.407762] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=4 ttl=42 time=216 ms
+[1762058060.408719] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=5 ttl=42 time=216 ms
+[1762058061.409736] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=6 ttl=42 time=216 ms
+[1762058062.410652] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=7 ttl=42 time=216 ms
+[1762058063.411319] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=8 ttl=42 time=216 ms
+[1762058064.414734] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=9 ttl=42 time=217 ms
+[1762058065.414583] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=10 ttl=42 time=216 ms
+[1762058066.417033] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=11 ttl=42 time=216 ms
+[1762058067.418832] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=12 ttl=42 time=217 ms
+[1762058068.419892] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=13 ttl=42 time=216 ms
+[1762058069.421139] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=14 ttl=42 time=216 ms
+[1762058070.427620] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=15 ttl=42 time=221 ms
+[1762058071.423500] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=16 ttl=42 time=216 ms
+[1762058072.432730] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=17 ttl=42 time=224 ms
+[1762058073.425605] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=18 ttl=42 time=216 ms
+[1762058074.427425] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=19 ttl=42 time=216 ms
+[1762058075.429068] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=20 ttl=42 time=216 ms
+[1762058076.430984] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=21 ttl=42 time=216 ms
+[1762058077.432922] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=22 ttl=42 time=216 ms
+[1762058078.434882] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=23 ttl=42 time=216 ms
+[1762058079.435470] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=24 ttl=42 time=216 ms
+[1762058080.438882] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=25 ttl=42 time=217 ms
+[1762058081.438813] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=26 ttl=42 time=216 ms
+[1762058082.440806] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=27 ttl=42 time=216 ms
+[1762058083.441359] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=28 ttl=42 time=216 ms
+[1762058084.443200] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=29 ttl=42 time=216 ms
+[1762058085.445153] 64 bytes from static.vnpt.vn (123.30.151.112): icmp_seq=30 ttl=42 time=216 ms
+
+--- suckhoedoisong.vn ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 215.506/216.451/224.123/1.782 ms

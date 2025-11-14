@@ -1,0 +1,13 @@
+{"alt-svc":["h3=\":443\"; ma=2592000"],
+"cache-control":["public, max-age=0, must-revalidate"],
+"content-type":["text/html"],
+"date":["Thu, 06 Nov 2025 21:40:17 GMT"],
+"etag":["\"8f82a3644527a995ca8e63ab1b24a83d\""],
+"last-modified":["Tue, 04 Nov 2025 14:02:50 GMT"],
+"link":["<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\""],
+"server":["Framer/c9e6be0"],
+"server-timing":["region;desc=\"us-east-1\", cache;desc=\"cached\", ssg-status;desc=\"optimized\", version;desc=\"c9e6be0\""],
+"strict-transport-security":["max-age=31536000"],
+"vary":["Accept-Encoding"],
+"x-content-type-options":["nosniff"]
+}

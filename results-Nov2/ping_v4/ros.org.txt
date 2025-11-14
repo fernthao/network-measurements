@@ -1,0 +1,35 @@
+PING ros.org (140.211.9.104) 56(84) bytes of data.
+[1762054067.686223] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=1 ttl=46 time=60.2 ms
+[1762054068.552308] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=2 ttl=46 time=60.0 ms
+[1762054069.553548] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=3 ttl=46 time=60.0 ms
+[1762054070.554641] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=4 ttl=46 time=59.9 ms
+[1762054071.555846] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=5 ttl=46 time=60.0 ms
+[1762054072.557108] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=6 ttl=46 time=59.9 ms
+[1762054073.558153] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=7 ttl=46 time=59.9 ms
+[1762054074.562828] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=8 ttl=46 time=63.4 ms
+[1762054075.562836] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=9 ttl=46 time=61.7 ms
+[1762054076.564101] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=10 ttl=46 time=61.1 ms
+[1762054077.564149] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=11 ttl=46 time=60.0 ms
+[1762054078.565583] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=12 ttl=46 time=60.2 ms
+[1762054079.566863] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=13 ttl=46 time=60.0 ms
+[1762054080.568221] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=14 ttl=46 time=60.2 ms
+[1762054081.569579] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=15 ttl=46 time=60.1 ms
+[1762054082.570600] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=16 ttl=46 time=59.9 ms
+[1762054083.572032] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=17 ttl=46 time=60.2 ms
+[1762054084.573188] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=18 ttl=46 time=60.0 ms
+[1762054085.574371] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=19 ttl=46 time=59.9 ms
+[1762054086.575665] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=20 ttl=46 time=60.1 ms
+[1762054087.576627] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=21 ttl=46 time=59.8 ms
+[1762054088.578898] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=22 ttl=46 time=60.1 ms
+[1762054089.580043] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=23 ttl=46 time=59.9 ms
+[1762054090.581379] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=24 ttl=46 time=60.0 ms
+[1762054091.582530] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=25 ttl=46 time=59.9 ms
+[1762054092.583630] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=26 ttl=46 time=59.9 ms
+[1762054093.583858] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=27 ttl=46 time=59.9 ms
+[1762054094.585816] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=28 ttl=46 time=59.9 ms
+[1762054095.587783] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=29 ttl=46 time=59.9 ms
+[1762054096.589768] 64 bytes from ros2.osuosl.org (140.211.9.104): icmp_seq=30 ttl=46 time=59.9 ms
+
+--- ros.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29039ms
+rtt min/avg/max/mdev = 59.770/60.189/63.434/0.711 ms

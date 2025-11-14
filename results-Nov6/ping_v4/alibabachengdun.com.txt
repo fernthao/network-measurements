@@ -1,0 +1,35 @@
+PING alibabachengdun.com (59.82.58.65) 56(84) bytes of data.
+[1762450163.848978] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=1 ttl=78 time=232 ms
+[1762450164.648982] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=2 ttl=78 time=245 ms
+[1762450165.656915] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=3 ttl=78 time=252 ms
+[1762450166.733018] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=4 ttl=78 time=327 ms
+[1762450167.677942] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=5 ttl=78 time=271 ms
+[1762450168.646858] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=6 ttl=78 time=239 ms
+[1762450169.669102] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=7 ttl=78 time=259 ms
+[1762450170.645462] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=8 ttl=78 time=234 ms
+[1762450171.687164] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=9 ttl=78 time=274 ms
+[1762450172.657989] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=10 ttl=78 time=244 ms
+[1762450173.672073] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=11 ttl=78 time=256 ms
+[1762450174.659017] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=12 ttl=78 time=242 ms
+[1762450175.668982] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=13 ttl=78 time=251 ms
+[1762450176.668003] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=14 ttl=78 time=248 ms
+[1762450177.693178] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=15 ttl=78 time=272 ms
+[1762450178.674031] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=16 ttl=78 time=252 ms
+[1762450179.758004] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=17 ttl=78 time=334 ms
+[1762450180.671053] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=18 ttl=78 time=246 ms
+[1762450181.657597] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=19 ttl=78 time=231 ms
+[1762450182.699104] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=20 ttl=78 time=271 ms
+[1762450183.670302] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=21 ttl=78 time=241 ms
+[1762450184.690794] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=22 ttl=78 time=260 ms
+[1762450185.674755] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=23 ttl=78 time=243 ms
+[1762450186.666633] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=24 ttl=78 time=234 ms
+[1762450187.670346] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=25 ttl=78 time=236 ms
+[1762450188.722082] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=26 ttl=78 time=286 ms
+[1762450189.681020] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=27 ttl=78 time=243 ms
+[1762450190.686050] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=28 ttl=78 time=247 ms
+[1762450191.678937] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=29 ttl=78 time=239 ms
+[1762450192.679176] 64 bytes from 59.82.58.65 (59.82.58.65): icmp_seq=30 ttl=78 time=237 ms
+
+--- alibabachengdun.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29039ms
+rtt min/avg/max/mdev = 231.466/254.772/333.725/24.415 ms

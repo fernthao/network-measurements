@@ -1,0 +1,35 @@
+PING key.com (23.213.186.207) 56(84) bytes of data.
+[1762458940.062414] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=1 ttl=46 time=8.81 ms
+[1762458941.097221] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=2 ttl=46 time=44.5 ms
+[1762458942.110949] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=3 ttl=46 time=56.4 ms
+[1762458943.077175] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=4 ttl=46 time=21.0 ms
+[1762458944.127086] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=5 ttl=46 time=69.7 ms
+[1762458945.107098] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=6 ttl=46 time=47.7 ms
+[1762458946.093175] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=7 ttl=46 time=31.8 ms
+[1762458947.147990] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=8 ttl=46 time=84.5 ms
+[1762458948.101051] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=9 ttl=46 time=35.9 ms
+[1762458949.074881] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=10 ttl=46 time=8.54 ms
+[1762458950.094223] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=11 ttl=46 time=26.0 ms
+[1762458951.094022] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=12 ttl=46 time=24.5 ms
+[1762458952.087972] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=13 ttl=46 time=16.7 ms
+[1762458953.081927] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=14 ttl=46 time=8.65 ms
+[1762458954.091212] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=15 ttl=46 time=16.0 ms
+[1762458955.124144] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=16 ttl=46 time=47.6 ms
+[1762458956.086826] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=17 ttl=46 time=8.48 ms
+[1762458957.098169] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=18 ttl=46 time=18.1 ms
+[1762458958.091977] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=19 ttl=46 time=10.5 ms
+[1762458959.091945] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=20 ttl=46 time=8.65 ms
+[1762458960.093790] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=21 ttl=46 time=8.60 ms
+[1762458961.095660] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=22 ttl=46 time=8.58 ms
+[1762458962.102132] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=23 ttl=46 time=13.1 ms
+[1762458963.124116] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=24 ttl=46 time=33.7 ms
+[1762458964.122067] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=25 ttl=46 time=29.7 ms
+[1762458965.102956] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=26 ttl=46 time=8.63 ms
+[1762458966.125098] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=27 ttl=46 time=28.8 ms
+[1762458967.176002] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=28 ttl=46 time=77.6 ms
+[1762458968.125069] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=29 ttl=46 time=24.9 ms
+[1762458969.148230] 64 bytes from a23-213-186-207.deploy.static.akamaitechnologies.com (23.213.186.207): icmp_seq=30 ttl=46 time=46.8 ms
+
+--- key.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 8.483/29.151/84.542/21.333 ms

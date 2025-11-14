@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 20:28:31 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"cf-ray":["99a7567919cf2333-ORD"],
+"x-varnish-src-abort":["1"],
+"vary":["X-Ua-Viewport, X-Ua-Auth-Failed, X-Ua-Ab, X-Ua-Agent, X-Ua-Device"],
+"cache-control":["max-age=0, s-maxage=360, must-revalidate"],
+"link":["<https://www.seher.no/_fonts/woff2/lato-400.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/italic/lato-400.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/lato-700.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/italic/lato-700.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/lato-900.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/italic/lato-900.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/noto-sans-display-400.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/italic/noto-sans-display-400.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/noto-sans-display-700.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/italic/noto-sans-display-700.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/noto-sans-display-900.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/italic/noto-sans-display-900.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/noto-sans-display_extra-condensed-900.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin,<https://www.seher.no/_fonts/woff2/italic/noto-sans-display_extra-condensed-900.woff2?v=2>; rel=preload; as=font; type=font/woff2; crossorigin"],
+"x-labrador-cache-channel":["front, 72402788"],
+"x-esi-check":["yes"],
+"x-cache-id":["or"],
+"age":["225"],
+"set-cookie":["abTestCookie=37; Expires=Wed, 04 Feb 2026 20:28:31 GMT; Domain=.seher.no; Path=/"],
+"x-cache":["HIT cached (real age: 225, hits: 31, ttl: 86400.000)"],
+"accept-ranges":["bytes"],
+"cf-cache-status":["DYNAMIC"],
+"server":["cloudflare"]
+}

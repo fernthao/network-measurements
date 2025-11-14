@@ -1,0 +1,35 @@
+PING easycounter.com (52.1.22.171) 56(84) bytes of data.
+[1762464441.541412] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=1 ttl=50 time=20.1 ms
+[1762464442.521751] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=2 ttl=50 time=20.0 ms
+[1762464443.523192] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=3 ttl=50 time=20.1 ms
+[1762464444.524496] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=4 ttl=50 time=20.0 ms
+[1762464445.525880] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=5 ttl=50 time=20.1 ms
+[1762464446.526974] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=6 ttl=50 time=19.8 ms
+[1762464447.529332] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=7 ttl=50 time=20.1 ms
+[1762464448.530472] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=8 ttl=50 time=19.9 ms
+[1762464449.531599] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=9 ttl=50 time=19.9 ms
+[1762464450.532186] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=10 ttl=50 time=20.0 ms
+[1762464451.533620] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=11 ttl=50 time=20.1 ms
+[1762464452.535455] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=12 ttl=50 time=20.4 ms
+[1762464453.537110] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=13 ttl=50 time=20.2 ms
+[1762464454.538474] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=14 ttl=50 time=20.1 ms
+[1762464455.539820] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=15 ttl=50 time=20.0 ms
+[1762464456.541285] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=16 ttl=50 time=20.1 ms
+[1762464457.542548] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=17 ttl=50 time=20.0 ms
+[1762464458.544091] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=18 ttl=50 time=20.2 ms
+[1762464459.545387] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=19 ttl=50 time=20.0 ms
+[1762464460.546683] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=20 ttl=50 time=20.0 ms
+[1762464461.547987] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=21 ttl=50 time=19.9 ms
+[1762464462.550267] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=22 ttl=50 time=21.0 ms
+[1762464463.550484] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=23 ttl=50 time=20.0 ms
+[1762464464.551899] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=24 ttl=50 time=20.1 ms
+[1762464465.553323] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=25 ttl=50 time=20.1 ms
+[1762464466.554765] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=26 ttl=50 time=20.1 ms
+[1762464467.556090] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=27 ttl=50 time=20.0 ms
+[1762464468.557635] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=28 ttl=50 time=20.2 ms
+[1762464469.558864] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=29 ttl=50 time=20.0 ms
+[1762464470.560108] 64 bytes from ec2-52-1-22-171.compute-1.amazonaws.com (52.1.22.171): icmp_seq=30 ttl=50 time=20.0 ms
+
+--- easycounter.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 19.826/20.088/20.967/0.203 ms

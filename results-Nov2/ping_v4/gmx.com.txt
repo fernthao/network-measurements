@@ -1,0 +1,35 @@
+PING gmx.com (82.165.229.87) 56(84) bytes of data.
+[1762047051.778120] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=1 ttl=239 time=98.4 ms
+[1762047052.776769] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=2 ttl=239 time=115 ms
+[1762047053.761211] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=3 ttl=239 time=98.3 ms
+[1762047054.774782] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=4 ttl=239 time=111 ms
+[1762047055.773745] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=5 ttl=239 time=108 ms
+[1762047056.769848] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=6 ttl=239 time=102 ms
+[1762047057.768701] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=7 ttl=239 time=98.5 ms
+[1762047058.771834] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=8 ttl=239 time=99.9 ms
+[1762047059.773866] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=9 ttl=239 time=101 ms
+[1762047060.772297] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=10 ttl=239 time=98.1 ms
+[1762047061.784672] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=11 ttl=239 time=109 ms
+[1762047062.775536] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=12 ttl=239 time=98.5 ms
+[1762047063.777405] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=13 ttl=239 time=98.5 ms
+[1762047064.819821] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=14 ttl=239 time=139 ms
+[1762047065.844933] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=15 ttl=239 time=163 ms
+[1762047066.781637] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=16 ttl=239 time=98.4 ms
+[1762047067.786570] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=17 ttl=239 time=102 ms
+[1762047068.784979] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=18 ttl=239 time=98.3 ms
+[1762047069.786608] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=19 ttl=239 time=98.3 ms
+[1762047070.790851] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=20 ttl=239 time=101 ms
+[1762047071.798829] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=21 ttl=239 time=108 ms
+[1762047072.791380] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=22 ttl=239 time=98.3 ms
+[1762047073.793038] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=23 ttl=239 time=98.2 ms
+[1762047074.794582] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=24 ttl=239 time=98.1 ms
+[1762047075.797775] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=25 ttl=239 time=99.9 ms
+[1762047076.797376] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=26 ttl=239 time=98.2 ms
+[1762047077.798954] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=27 ttl=239 time=98.3 ms
+[1762047078.800561] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=28 ttl=239 time=98.3 ms
+[1762047079.802170] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=29 ttl=239 time=98.3 ms
+[1762047080.828808] 64 bytes from redir-bs.web.de (82.165.229.87): icmp_seq=30 ttl=239 time=123 ms
+
+--- gmx.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 98.117/105.134/162.784/13.949 ms

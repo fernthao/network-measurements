@@ -1,0 +1,35 @@
+PING sfu-kras.ru (193.218.139.99) 56(84) bytes of data.
+[1762061010.986463] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=1 ttl=43 time=180 ms
+[1762061011.554210] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=2 ttl=43 time=180 ms
+[1762061012.571218] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=3 ttl=43 time=196 ms
+[1762061013.556176] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=4 ttl=43 time=180 ms
+[1762061014.557085] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=5 ttl=43 time=180 ms
+[1762061015.568815] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=6 ttl=43 time=189 ms
+[1762061016.577935] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=7 ttl=43 time=197 ms
+[1762061017.570052] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=8 ttl=43 time=188 ms
+[1762061018.563182] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=9 ttl=43 time=180 ms
+[1762061019.564498] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=10 ttl=43 time=180 ms
+[1762061020.566011] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=11 ttl=43 time=180 ms
+[1762061021.566966] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=12 ttl=43 time=180 ms
+[1762061022.568794] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=13 ttl=43 time=180 ms
+[1762061023.571785] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=14 ttl=43 time=181 ms
+[1762061024.571968] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=15 ttl=43 time=180 ms
+[1762061025.572810] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=16 ttl=43 time=180 ms
+[1762061026.575023] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=17 ttl=43 time=180 ms
+[1762061027.584999] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=18 ttl=43 time=189 ms
+[1762061028.577013] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=19 ttl=43 time=180 ms
+[1762061029.578029] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=20 ttl=43 time=180 ms
+[1762061030.578959] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=21 ttl=43 time=180 ms
+[1762061031.581093] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=22 ttl=43 time=180 ms
+[1762061032.582121] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=23 ttl=43 time=180 ms
+[1762061033.583319] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=24 ttl=43 time=180 ms
+[1762061034.584215] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=25 ttl=43 time=180 ms
+[1762061035.586268] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=26 ttl=43 time=180 ms
+[1762061036.605101] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=27 ttl=43 time=197 ms
+[1762061037.588908] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=28 ttl=43 time=180 ms
+[1762061038.591100] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=29 ttl=43 time=180 ms
+[1762061039.592425] 64 bytes from nginx1.sfu-kras.ru (193.218.139.99): icmp_seq=30 ttl=43 time=180 ms
+
+--- sfu-kras.ru ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 179.547/182.393/197.463/5.459 ms

@@ -1,0 +1,35 @@
+PING wcs.chinanetcenter.com.wscdns.com (163.171.232.18) 56(84) bytes of data.
+[1762056724.242951] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=1 ttl=51 time=16.0 ms
+[1762056724.259544] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=2 ttl=51 time=16.3 ms
+[1762056725.261184] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=3 ttl=51 time=16.1 ms
+[1762056726.262958] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=4 ttl=51 time=16.3 ms
+[1762056727.294857] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=5 ttl=51 time=46.4 ms
+[1762056728.266401] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=6 ttl=51 time=16.2 ms
+[1762056729.289085] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=7 ttl=51 time=37.3 ms
+[1762056730.269967] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=8 ttl=51 time=16.5 ms
+[1762056731.283223] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=9 ttl=51 time=27.8 ms
+[1762056732.273071] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=10 ttl=51 time=16.4 ms
+[1762056733.274660] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=11 ttl=51 time=16.2 ms
+[1762056734.276492] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=12 ttl=51 time=16.5 ms
+[1762056735.279740] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=13 ttl=51 time=17.9 ms
+[1762056736.279329] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=14 ttl=51 time=16.1 ms
+[1762056737.280676] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=15 ttl=51 time=15.9 ms
+[1762056738.282352] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=16 ttl=51 time=16.2 ms
+[1762056739.284972] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=17 ttl=51 time=17.1 ms
+[1762056740.285727] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=18 ttl=51 time=16.4 ms
+[1762056741.313903] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=19 ttl=51 time=42.8 ms
+[1762056742.291066] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=20 ttl=51 time=18.8 ms
+[1762056743.305007] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=21 ttl=51 time=31.5 ms
+[1762056744.292053] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=22 ttl=51 time=16.6 ms
+[1762056745.297333] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=23 ttl=51 time=19.9 ms
+[1762056746.294918] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=24 ttl=51 time=16.3 ms
+[1762056747.296462] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=25 ttl=51 time=16.1 ms
+[1762056748.301105] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=26 ttl=51 time=19.3 ms
+[1762056749.300974] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=27 ttl=51 time=17.5 ms
+[1762056750.301412] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=28 ttl=51 time=16.1 ms
+[1762056751.302850] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=29 ttl=51 time=16.2 ms
+[1762056752.305975] 64 bytes from 163.171.232.18 (163.171.232.18): icmp_seq=30 ttl=51 time=17.8 ms
+
+--- wcs.chinanetcenter.com.wscdns.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 31174ms
+rtt min/avg/max/mdev = 15.915/20.224/46.436/8.139 ms

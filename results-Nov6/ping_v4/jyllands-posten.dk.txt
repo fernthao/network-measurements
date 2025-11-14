@@ -1,0 +1,35 @@
+PING jyllands-posten.dk (108.156.184.27) 56(84) bytes of data.
+[1762469233.413825] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=1 ttl=243 time=5.92 ms
+[1762469234.401589] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=2 ttl=243 time=6.34 ms
+[1762469235.406422] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=3 ttl=243 time=9.58 ms
+[1762469236.404696] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=4 ttl=243 time=5.93 ms
+[1762469237.406014] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=5 ttl=243 time=5.93 ms
+[1762469238.413639] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=6 ttl=243 time=12.2 ms
+[1762469239.408767] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=7 ttl=243 time=5.76 ms
+[1762469240.410997] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=8 ttl=243 time=5.76 ms
+[1762469241.412482] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=9 ttl=243 time=5.96 ms
+[1762469242.419481] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=10 ttl=243 time=11.6 ms
+[1762469243.415949] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=11 ttl=243 time=6.00 ms
+[1762469244.417281] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=12 ttl=243 time=5.86 ms
+[1762469245.418528] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=13 ttl=243 time=5.80 ms
+[1762469246.419809] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=14 ttl=243 time=5.93 ms
+[1762469247.432411] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=15 ttl=243 time=17.4 ms
+[1762469248.422630] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=16 ttl=243 time=5.91 ms
+[1762469249.430298] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=17 ttl=243 time=12.4 ms
+[1762469250.425543] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=18 ttl=243 time=5.95 ms
+[1762469251.426656] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=19 ttl=243 time=5.82 ms
+[1762469252.428387] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=20 ttl=243 time=5.70 ms
+[1762469253.461485] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=21 ttl=243 time=36.8 ms
+[1762469254.443409] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=22 ttl=243 time=16.7 ms
+[1762469255.439348] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=23 ttl=243 time=10.6 ms
+[1762469256.439215] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=24 ttl=243 time=8.56 ms
+[1762469257.445661] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=25 ttl=243 time=13.8 ms
+[1762469258.440301] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=26 ttl=243 time=6.48 ms
+[1762469259.448381] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=27 ttl=243 time=12.7 ms
+[1762469260.443328] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=28 ttl=243 time=5.72 ms
+[1762469261.445564] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=29 ttl=243 time=5.95 ms
+[1762469262.446787] 64 bytes from server-108-156-184-27.cmh68.r.cloudfront.net (108.156.184.27): icmp_seq=30 ttl=243 time=5.90 ms
+
+--- jyllands-posten.dk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 5.699/9.158/36.788/6.186 ms

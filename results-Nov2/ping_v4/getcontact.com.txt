@@ -1,0 +1,35 @@
+PING getcontact.com (34.160.60.67) 56(84) bytes of data.
+[1762052372.606694] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=1 ttl=114 time=14.4 ms
+[1762052373.580100] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=2 ttl=114 time=14.1 ms
+[1762052374.581641] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=3 ttl=114 time=14.1 ms
+[1762052375.615103] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=4 ttl=114 time=47.0 ms
+[1762052376.583655] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=5 ttl=114 time=14.3 ms
+[1762052377.585097] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=6 ttl=114 time=14.1 ms
+[1762052378.586596] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=7 ttl=114 time=14.1 ms
+[1762052379.588173] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=8 ttl=114 time=14.2 ms
+[1762052380.591122] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=9 ttl=114 time=15.5 ms
+[1762052381.654211] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=10 ttl=114 time=76.7 ms
+[1762052382.593674] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=11 ttl=114 time=14.2 ms
+[1762052383.595345] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=12 ttl=114 time=14.3 ms
+[1762052384.598086] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=13 ttl=114 time=15.4 ms
+[1762052385.598762] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=14 ttl=114 time=14.3 ms
+[1762052386.601941] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=15 ttl=114 time=15.9 ms
+[1762052387.682177] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=16 ttl=114 time=95.0 ms
+[1762052388.602738] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=17 ttl=114 time=14.3 ms
+[1762052389.604109] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=18 ttl=114 time=14.0 ms
+[1762052390.605723] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=19 ttl=114 time=14.3 ms
+[1762052391.607148] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=20 ttl=114 time=14.1 ms
+[1762052392.625325] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=21 ttl=114 time=30.7 ms
+[1762052393.609834] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=22 ttl=114 time=14.3 ms
+[1762052394.611481] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=23 ttl=114 time=14.2 ms
+[1762052395.618179] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=24 ttl=114 time=19.2 ms
+[1762052396.614901] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=25 ttl=114 time=14.3 ms
+[1762052397.616429] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=26 ttl=114 time=14.2 ms
+[1762052398.617934] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=27 ttl=114 time=14.0 ms
+[1762052399.668222] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=28 ttl=114 time=62.9 ms
+[1762052400.620838] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=29 ttl=114 time=14.2 ms
+[1762052401.622422] 64 bytes from 67.60.160.34.bc.googleusercontent.com (34.160.60.67): icmp_seq=30 ttl=114 time=14.2 ms
+
+--- getcontact.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 13.989/22.557/94.999/20.077 ms

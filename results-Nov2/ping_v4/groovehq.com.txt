@@ -1,0 +1,5 @@
+PING groovehq.com (34.238.17.90) 56(84) bytes of data.
+
+--- groovehq.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29693ms
+

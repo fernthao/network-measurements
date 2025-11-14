@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 16:12:05 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"cf-ray":["99a5ded5cb7397b7-CMH"],
+"cf-cache-status":["HIT"],
+"age":["343"],
+"cache-control":["max-age=120"],
+"last-modified":["Thu, 06 Nov 2025 16:06:22 GMT"],
+"server":["cloudflare"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"vary":["Accept-Encoding"],
+"access-control-allow-headers":["token,HTTP_TOKEN"],
+"cf-apo-via":["origin,host"],
+"reshost":["218_133"],
+"x-content-type-options":["nosniff"]
+}

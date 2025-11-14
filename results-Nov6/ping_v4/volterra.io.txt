@@ -1,0 +1,34 @@
+PING volterra.io (72.19.3.143) 56(84) bytes of data.
+[1762460962.070910] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=1 ttl=49 time=26.0 ms
+[1762460962.787769] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=2 ttl=49 time=25.8 ms
+[1762460963.789706] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=3 ttl=49 time=25.6 ms
+[1762460964.792652] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=4 ttl=49 time=26.6 ms
+[1762460965.799806] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=5 ttl=49 time=31.8 ms
+[1762460966.826743] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=6 ttl=49 time=57.6 ms
+[1762460967.796475] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=7 ttl=49 time=25.5 ms
+[1762460969.803834] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=9 ttl=49 time=27.6 ms
+[1762460970.804777] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=10 ttl=49 time=26.5 ms
+[1762460971.805922] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=11 ttl=49 time=25.8 ms
+[1762460972.807955] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=12 ttl=49 time=25.5 ms
+[1762460973.846628] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=13 ttl=49 time=62.3 ms
+[1762460974.811783] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=14 ttl=49 time=25.8 ms
+[1762460975.812398] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=15 ttl=49 time=25.2 ms
+[1762460976.861789] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=16 ttl=49 time=73.1 ms
+[1762460977.830752] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=17 ttl=49 time=40.6 ms
+[1762460978.833791] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=18 ttl=49 time=41.6 ms
+[1762460979.850919] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=19 ttl=49 time=56.7 ms
+[1762460980.864911] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=20 ttl=49 time=68.6 ms
+[1762460981.826498] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=21 ttl=49 time=28.2 ms
+[1762460982.835793] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=22 ttl=49 time=35.9 ms
+[1762460983.827158] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=23 ttl=49 time=26.0 ms
+[1762460984.828689] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=24 ttl=49 time=26.3 ms
+[1762460985.831019] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=25 ttl=49 time=26.8 ms
+[1762460986.842743] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=26 ttl=49 time=37.3 ms
+[1762460987.834983] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=27 ttl=49 time=27.8 ms
+[1762460988.836863] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=28 ttl=49 time=28.5 ms
+[1762460989.888855] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=29 ttl=49 time=78.6 ms
+[1762460990.870912] 64 bytes from 72.19.3.143 (72.19.3.143): icmp_seq=30 ttl=49 time=58.6 ms
+
+--- volterra.io ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29050ms
+rtt min/avg/max/mdev = 25.244/37.664/78.582/16.517 ms

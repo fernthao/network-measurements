@@ -1,0 +1,35 @@
+PING emlid.com (104.26.13.159) 56(84) bytes of data.
+[1762467649.237554] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=1 ttl=52 time=8.91 ms
+[1762467650.215970] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=2 ttl=52 time=9.04 ms
+[1762467651.217153] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=3 ttl=52 time=8.83 ms
+[1762467652.236575] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=4 ttl=52 time=26.9 ms
+[1762467653.277505] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=5 ttl=52 time=66.6 ms
+[1762467654.227559] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=6 ttl=52 time=14.6 ms
+[1762467655.223851] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=7 ttl=52 time=8.87 ms
+[1762467656.230541] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=8 ttl=52 time=14.2 ms
+[1762467657.226686] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=9 ttl=52 time=8.75 ms
+[1762467658.276598] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=10 ttl=52 time=57.5 ms
+[1762467659.232515] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=11 ttl=52 time=11.6 ms
+[1762467660.254695] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=12 ttl=52 time=31.7 ms
+[1762467661.232860] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=13 ttl=52 time=8.69 ms
+[1762467662.233905] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=14 ttl=52 time=8.68 ms
+[1762467663.236236] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=15 ttl=52 time=8.86 ms
+[1762467664.258498] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=16 ttl=52 time=29.9 ms
+[1762467665.239406] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=17 ttl=52 time=9.65 ms
+[1762467666.285516] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=18 ttl=52 time=53.8 ms
+[1762467667.241612] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=19 ttl=52 time=8.71 ms
+[1762467668.243713] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=20 ttl=52 time=8.81 ms
+[1762467669.245975] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=21 ttl=52 time=8.92 ms
+[1762467670.247197] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=22 ttl=52 time=8.88 ms
+[1762467671.248194] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=23 ttl=52 time=8.64 ms
+[1762467672.270736] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=24 ttl=52 time=29.1 ms
+[1762467673.252275] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=25 ttl=52 time=9.31 ms
+[1762467674.274664] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=26 ttl=52 time=30.0 ms
+[1762467675.254904] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=27 ttl=52 time=8.82 ms
+[1762467676.256155] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=28 ttl=52 time=8.77 ms
+[1762467677.257251] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=29 ttl=52 time=8.75 ms
+[1762467678.258526] 64 bytes from 104.26.13.159 (104.26.13.159): icmp_seq=30 ttl=52 time=8.86 ms
+
+--- emlid.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.639/17.820/66.560/15.830 ms

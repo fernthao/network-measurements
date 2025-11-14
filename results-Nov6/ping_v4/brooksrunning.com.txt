@@ -1,0 +1,35 @@
+PING brooksrunning.com (52.165.237.15) 56(84) bytes of data.
+[1762460174.226960] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=1 ttl=104 time=52.6 ms
+[1762460175.210074] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=2 ttl=104 time=65.7 ms
+[1762460176.234068] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=3 ttl=104 time=88.6 ms
+[1762460177.207077] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=4 ttl=104 time=59.6 ms
+[1762460178.206885] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=5 ttl=104 time=57.4 ms
+[1762460179.213097] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=6 ttl=104 time=61.8 ms
+[1762460180.210340] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=7 ttl=104 time=57.9 ms
+[1762460181.186847] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=8 ttl=104 time=33.2 ms
+[1762460182.234990] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=9 ttl=104 time=79.8 ms
+[1762460183.223069] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=10 ttl=104 time=66.7 ms
+[1762460184.201082] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=11 ttl=104 time=42.7 ms
+[1762460185.192675] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=12 ttl=104 time=32.2 ms
+[1762460186.244915] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=13 ttl=104 time=82.8 ms
+[1762460187.217991] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=14 ttl=104 time=54.7 ms
+[1762460188.260041] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=15 ttl=104 time=94.6 ms
+[1762460189.220028] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=16 ttl=104 time=52.6 ms
+[1762460190.227160] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=17 ttl=104 time=57.7 ms
+[1762460191.213835] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=18 ttl=104 time=43.3 ms
+[1762460192.237038] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=19 ttl=104 time=64.8 ms
+[1762460193.222020] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=20 ttl=104 time=48.7 ms
+[1762460194.273917] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=21 ttl=104 time=98.6 ms
+[1762460195.242097] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=22 ttl=104 time=64.9 ms
+[1762460196.238041] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=23 ttl=104 time=59.5 ms
+[1762460197.221000] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=24 ttl=104 time=40.6 ms
+[1762460198.214777] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=25 ttl=104 time=32.3 ms
+[1762460199.216341] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=26 ttl=104 time=32.2 ms
+[1762460200.222870] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=27 ttl=104 time=37.2 ms
+[1762460201.219335] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=28 ttl=104 time=32.1 ms
+[1762460202.242921] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=29 ttl=104 time=54.3 ms
+[1762460203.223976] 64 bytes from 52.165.237.15 (52.165.237.15): icmp_seq=30 ttl=104 time=33.7 ms
+
+--- brooksrunning.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 32.116/56.093/98.586/18.589 ms

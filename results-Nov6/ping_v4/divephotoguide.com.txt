@@ -1,0 +1,35 @@
+PING divephotoguide.com (104.130.164.70) 56(84) bytes of data.
+[1762453606.181994] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=1 ttl=47 time=32.5 ms
+[1762453607.155350] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=2 ttl=47 time=20.0 ms
+[1762453608.157349] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=3 ttl=47 time=20.8 ms
+[1762453609.152359] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=4 ttl=47 time=13.7 ms
+[1762453610.166056] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=5 ttl=47 time=25.4 ms
+[1762453611.168047] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=6 ttl=47 time=25.7 ms
+[1762453612.158094] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=7 ttl=47 time=13.8 ms
+[1762453613.160448] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=8 ttl=47 time=14.0 ms
+[1762453614.161708] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=9 ttl=47 time=13.9 ms
+[1762453615.164293] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=10 ttl=47 time=15.2 ms
+[1762453616.184463] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=11 ttl=47 time=33.8 ms
+[1762453617.166451] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=12 ttl=47 time=13.8 ms
+[1762453618.168832] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=13 ttl=47 time=13.9 ms
+[1762453619.175393] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=14 ttl=47 time=19.2 ms
+[1762453620.171504] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=15 ttl=47 time=13.8 ms
+[1762453621.180241] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=16 ttl=47 time=20.5 ms
+[1762453622.175459] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=17 ttl=47 time=13.9 ms
+[1762453623.184430] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=18 ttl=47 time=21.7 ms
+[1762453624.181352] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=19 ttl=47 time=16.6 ms
+[1762453625.182638] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=20 ttl=47 time=15.9 ms
+[1762453626.181602] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=21 ttl=47 time=13.8 ms
+[1762453627.183645] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=22 ttl=47 time=13.8 ms
+[1762453628.186238] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=23 ttl=47 time=14.3 ms
+[1762453629.187504] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=24 ttl=47 time=14.0 ms
+[1762453630.188788] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=25 ttl=47 time=14.0 ms
+[1762453631.205453] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=26 ttl=47 time=29.3 ms
+[1762453632.200128] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=27 ttl=47 time=22.4 ms
+[1762453633.208514] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=28 ttl=47 time=29.0 ms
+[1762453634.194555] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=29 ttl=47 time=13.8 ms
+[1762453635.198445] 64 bytes from 104.130.164.70 (104.130.164.70): icmp_seq=30 ttl=47 time=15.6 ms
+
+--- divephotoguide.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 13.744/18.599/33.783/6.107 ms

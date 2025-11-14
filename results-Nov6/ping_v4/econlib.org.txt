@@ -1,0 +1,35 @@
+PING econlib.org (35.185.53.100) 56(84) bytes of data.
+[1762466940.372114] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=1 ttl=102 time=34.9 ms
+[1762466941.343787] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=2 ttl=102 time=34.4 ms
+[1762466942.345947] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=3 ttl=102 time=34.6 ms
+[1762466943.348174] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=4 ttl=102 time=34.7 ms
+[1762466944.351707] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=5 ttl=102 time=37.1 ms
+[1762466945.352535] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=6 ttl=102 time=37.3 ms
+[1762466946.357592] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=7 ttl=102 time=40.7 ms
+[1762466947.386579] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=8 ttl=102 time=67.6 ms
+[1762466948.354684] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=9 ttl=102 time=34.5 ms
+[1762466949.361645] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=10 ttl=102 time=39.5 ms
+[1762466950.358582] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=11 ttl=102 time=34.5 ms
+[1762466951.363532] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=12 ttl=102 time=37.6 ms
+[1762466952.362432] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=13 ttl=99 time=34.5 ms
+[1762466953.364491] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=14 ttl=99 time=34.6 ms
+[1762466954.378502] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=15 ttl=99 time=46.5 ms
+[1762466955.377425] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=16 ttl=99 time=43.7 ms
+[1762466956.370517] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=17 ttl=99 time=34.6 ms
+[1762466957.372423] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=18 ttl=99 time=34.5 ms
+[1762466958.383754] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=19 ttl=99 time=43.9 ms
+[1762466959.375783] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=20 ttl=99 time=34.6 ms
+[1762466960.377692] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=21 ttl=99 time=34.5 ms
+[1762466961.379545] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=22 ttl=102 time=34.4 ms
+[1762466962.381459] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=23 ttl=99 time=34.5 ms
+[1762466963.400821] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=24 ttl=99 time=51.8 ms
+[1762466964.385768] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=25 ttl=99 time=35.5 ms
+[1762466965.386639] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=26 ttl=99 time=34.4 ms
+[1762466966.390547] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=27 ttl=99 time=36.4 ms
+[1762466967.395463] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=28 ttl=99 time=39.6 ms
+[1762466968.392500] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=29 ttl=99 time=34.5 ms
+[1762466969.399561] 64 bytes from 100.53.185.35.bc.googleusercontent.com (35.185.53.100): icmp_seq=30 ttl=99 time=39.5 ms
+
+--- econlib.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29052ms
+rtt min/avg/max/mdev = 34.382/38.314/67.607/6.881 ms

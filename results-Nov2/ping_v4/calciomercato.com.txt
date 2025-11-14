@@ -1,0 +1,5 @@
+PING calciomercato.com (3.122.186.239) 56(84) bytes of data.
+
+--- calciomercato.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29702ms
+

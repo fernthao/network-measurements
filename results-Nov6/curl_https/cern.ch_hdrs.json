@@ -1,0 +1,16 @@
+{"server":["nginx"],
+"content-type":["text/html; charset=UTF-8"],
+"content-length":["159928"],
+"vary":["Accept-Encoding","Cookie"],
+"cache-control":["max-age=60, public","private"],
+"date":["Thu, 06 Nov 2025 16:32:18 GMT"],
+"x-drupal-dynamic-cache":["UNCACHEABLE (poor cacheability)"],
+"content-language":["en"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["SAMEORIGIN"],
+"expires":["Sun, 19 Nov 1978 05:00:00 GMT"],
+"last-modified":["Thu, 06 Nov 2025 16:32:18 GMT"],
+"etag":["\"1762446738\""],
+"x-generator":["Drupal 10 (https://www.drupal.org)"],
+"set-cookie":["b82bdcc6c1e969febb5a9ee0c48c922d=b97f58ebb3c4216e795d6dd02cf941cf; path=/; HttpOnly; Secure; SameSite=None"]
+}

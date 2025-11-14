@@ -1,0 +1,34 @@
+PING yougov.co.uk (45.60.85.62) 56(84) bytes of data.
+[1762054227.457140] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=1 ttl=50 time=85.4 ms
+[1762054228.450740] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=2 ttl=50 time=92.3 ms
+[1762054229.468674] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=3 ttl=50 time=109 ms
+[1762054230.447323] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=4 ttl=50 time=85.3 ms
+[1762054231.448841] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=5 ttl=50 time=85.2 ms
+[1762054232.450385] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=6 ttl=50 time=85.2 ms
+[1762054233.452044] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=7 ttl=50 time=85.3 ms
+[1762054234.453625] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=8 ttl=50 time=85.3 ms
+[1762054235.457083] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=9 ttl=50 time=87.1 ms
+[1762054236.456623] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=10 ttl=50 time=85.2 ms
+[1762054237.473805] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=11 ttl=50 time=101 ms
+[1762054238.459374] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=12 ttl=50 time=85.3 ms
+[1762054239.461210] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=13 ttl=50 time=85.4 ms
+[1762054240.471055] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=14 ttl=50 time=93.4 ms
+[1762054241.464775] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=15 ttl=50 time=85.4 ms
+[1762054242.466246] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=16 ttl=50 time=85.2 ms
+[1762054243.469811] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=17 ttl=50 time=87.2 ms
+[1762054244.516128] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=18 ttl=50 time=132 ms
+[1762054245.474981] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=19 ttl=50 time=89.5 ms
+[1762054246.472659] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=20 ttl=50 time=85.3 ms
+[1762054247.474569] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=21 ttl=50 time=85.5 ms
+[1762054248.476165] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=22 ttl=50 time=85.3 ms
+[1762054249.477685] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=23 ttl=50 time=85.2 ms
+[1762054250.479251] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=24 ttl=50 time=85.2 ms
+[1762054251.480749] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=25 ttl=50 time=85.2 ms
+[1762054252.481370] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=26 ttl=50 time=85.2 ms
+[1762054254.501858] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=28 ttl=50 time=85.7 ms
+[1762054255.503369] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=29 ttl=50 time=85.3 ms
+[1762054256.504852] 64 bytes from 45.60.85.62 (45.60.85.62): icmp_seq=30 ttl=50 time=85.1 ms
+
+--- yougov.co.uk ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29063ms
+rtt min/avg/max/mdev = 85.122/89.042/131.841/9.630 ms

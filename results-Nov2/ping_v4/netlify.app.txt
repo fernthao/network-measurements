@@ -1,0 +1,5 @@
+PING netlify.app (98.84.224.111) 56(84) bytes of data.
+
+--- netlify.app ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29679ms
+

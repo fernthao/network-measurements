@@ -1,0 +1,31 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-06T22:31:56.635Z
+    response_time: !!timestamp 2025-11-06T22:31:56.635Z
+    message_size: 73b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 59506
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 2
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'topicbee.net. IN A'
+      ANSWER_SECTION:
+        - 'topicbee.net. 261 IN A 172.67.202.210'
+        - 'topicbee.net. 261 IN A 104.21.69.19'

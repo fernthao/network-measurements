@@ -1,0 +1,10 @@
+{"server":["nginx"],
+"content-type":["text/html;charset=utf-8"],
+"x-frame-options":["SAMEORIGIN"],
+"x-content-type-options":["nosniff"],
+"x-xss-protection":["1;mode=block"],
+"x-prod-n-02":["Yes"],
+"content-security-policy":["default-src 'self' 'unsafe-inline' 'unsafe-eval' http: https: data: blob: wss: mediastream: android-webview-video-poster: ms-appx-web: gsa: endlesspic: ms-browser-extension chrome-extension asset * ; frame-ancestors 'self' https://*.trendmicro.com https://resources.trendmicro.com"],
+"date":["Thu, 06 Nov 2025 22:46:04 GMT"],
+"x-country-code":["US"]
+}

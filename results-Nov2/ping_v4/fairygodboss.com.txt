@@ -1,0 +1,35 @@
+PING fairygodboss.com (104.18.27.39) 56(84) bytes of data.
+[1762062044.736446] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=1 ttl=52 time=8.76 ms
+[1762062045.724622] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=2 ttl=52 time=8.86 ms
+[1762062046.725795] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=3 ttl=52 time=8.81 ms
+[1762062047.730767] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=4 ttl=52 time=12.7 ms
+[1762062048.728847] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=5 ttl=52 time=8.76 ms
+[1762062049.731147] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=6 ttl=52 time=8.94 ms
+[1762062050.732485] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=7 ttl=52 time=8.92 ms
+[1762062051.733552] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=8 ttl=52 time=8.61 ms
+[1762062052.735758] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=9 ttl=52 time=8.84 ms
+[1762062053.736692] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=10 ttl=52 time=8.63 ms
+[1762062054.738795] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=11 ttl=52 time=8.61 ms
+[1762062055.740760] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=12 ttl=52 time=8.56 ms
+[1762062056.744635] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=13 ttl=52 time=10.6 ms
+[1762062057.744563] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=14 ttl=52 time=8.57 ms
+[1762062058.746558] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=15 ttl=52 time=8.56 ms
+[1762062059.748663] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=16 ttl=52 time=8.61 ms
+[1762062060.750722] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=17 ttl=52 time=8.80 ms
+[1762062061.752800] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=18 ttl=52 time=8.79 ms
+[1762062062.753810] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=19 ttl=52 time=8.66 ms
+[1762062063.755957] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=20 ttl=52 time=8.75 ms
+[1762062064.759895] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=21 ttl=52 time=11.5 ms
+[1762062065.759028] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=22 ttl=52 time=8.63 ms
+[1762062066.761189] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=23 ttl=52 time=8.73 ms
+[1762062067.762267] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=24 ttl=52 time=8.65 ms
+[1762062068.764225] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=25 ttl=52 time=8.58 ms
+[1762062069.766060] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=26 ttl=52 time=8.56 ms
+[1762062070.773849] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=27 ttl=52 time=14.3 ms
+[1762062071.769882] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=28 ttl=52 time=8.69 ms
+[1762062072.772186] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=29 ttl=52 time=8.89 ms
+[1762062073.773049] 64 bytes from 104.18.27.39 (104.18.27.39): icmp_seq=30 ttl=52 time=8.56 ms
+
+--- fairygodboss.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 8.556/9.180/14.306/1.319 ms

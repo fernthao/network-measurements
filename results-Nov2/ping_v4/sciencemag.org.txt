@@ -1,0 +1,5 @@
+PING sciencemag.org (54.151.119.244) 56(84) bytes of data.
+
+--- sciencemag.org ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29688ms
+

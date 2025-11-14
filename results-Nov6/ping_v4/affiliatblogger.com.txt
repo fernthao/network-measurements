@@ -1,0 +1,35 @@
+PING affiliatblogger.com (172.67.215.21) 56(84) bytes of data.
+[1762466898.458086] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=1 ttl=52 time=40.5 ms
+[1762466899.411606] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=2 ttl=52 time=8.17 ms
+[1762466900.413214] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=3 ttl=52 time=8.16 ms
+[1762466901.442716] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=4 ttl=52 time=36.1 ms
+[1762466902.434594] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=5 ttl=52 time=26.5 ms
+[1762466903.436571] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=6 ttl=52 time=26.5 ms
+[1762466904.432611] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=7 ttl=52 time=20.6 ms
+[1762466905.422011] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=8 ttl=52 time=7.97 ms
+[1762466906.423453] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=9 ttl=52 time=8.09 ms
+[1762466907.425131] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=10 ttl=52 time=8.18 ms
+[1762466908.426565] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=11 ttl=52 time=8.04 ms
+[1762466909.428178] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=12 ttl=52 time=8.15 ms
+[1762466910.431393] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=13 ttl=52 time=9.69 ms
+[1762466911.431999] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=14 ttl=52 time=8.21 ms
+[1762466912.433683] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=15 ttl=52 time=8.22 ms
+[1762466913.435360] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=16 ttl=52 time=8.10 ms
+[1762466914.439312] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=17 ttl=52 time=10.6 ms
+[1762466915.438580] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=18 ttl=52 time=8.05 ms
+[1762466916.439790] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=19 ttl=52 time=7.97 ms
+[1762466917.441396] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=20 ttl=52 time=8.28 ms
+[1762466918.443116] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=21 ttl=52 time=8.36 ms
+[1762466919.446319] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=22 ttl=52 time=9.92 ms
+[1762466920.447396] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=23 ttl=52 time=9.77 ms
+[1762466921.448420] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=24 ttl=52 time=8.71 ms
+[1762466922.450652] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=25 ttl=52 time=8.89 ms
+[1762466923.466438] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=26 ttl=52 time=23.5 ms
+[1762466924.455366] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=27 ttl=52 time=10.7 ms
+[1762466925.462386] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=28 ttl=52 time=15.7 ms
+[1762466926.459495] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=29 ttl=52 time=10.8 ms
+[1762466927.458820] 64 bytes from 172.67.215.21 (172.67.215.21): icmp_seq=30 ttl=52 time=8.04 ms
+
+--- affiliatblogger.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 7.967/13.014/40.481/8.692 ms

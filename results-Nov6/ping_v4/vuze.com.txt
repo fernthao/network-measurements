@@ -1,0 +1,5 @@
+PING vuze.com (13.216.39.231) 56(84) bytes of data.
+
+--- vuze.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29680ms
+

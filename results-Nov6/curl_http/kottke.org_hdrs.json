@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 21:11:12 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"vary":["Accept-Encoding"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"expires":["Thu, 19 Nov 1981 08:52:00 GMT"],
+"cache-control":["no-store, no-cache, must-revalidate"],
+"pragma":["no-cache"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7I%2FTZR%2F9Wc4cr%2BNLe0NyBdZftEEjmhXjZFlOvEC9vvgrwUrWWfdc%2B5taOSqtYWg7EEaQod%2Be9wLB1Ime74p1ZHhNo0o368iEnVo%3D\"}]}"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["PHPSESSID=bb4d8eeb9f9f3cf0c9a3c438de272b13; Path=/","signed_in_page=http%3A%2F%2Fkottke.org%2F; Path=/; Max-Age=1200; Expires=Thu, 06 Nov 2025 21:31:12 GMT","member_last_page=http%3A%2F%2Fkottke.org%2F; Path=/; Max-Age=1200; Expires=Thu, 06 Nov 2025 21:31:12 GMT"],
+"cf-ray":["99a795016d9497b7-CMH"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

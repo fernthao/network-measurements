@@ -1,0 +1,5 @@
+PING xintaicz.cn (101.201.249.211) 56(84) bytes of data.
+
+--- xintaicz.cn ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29701ms
+

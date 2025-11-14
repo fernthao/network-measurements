@@ -1,0 +1,5 @@
+PING vaticannews.va (185.152.70.47) 56(84) bytes of data.
+
+--- vaticannews.va ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29702ms
+

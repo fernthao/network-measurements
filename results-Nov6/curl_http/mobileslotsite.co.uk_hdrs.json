@@ -1,0 +1,11 @@
+{"date":["Thu, 06 Nov 2025 21:37:13 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"vary":["Accept-Encoding,Cookie"],
+"link":["<https://mobileslotsite.co.uk/>; rel=shortlink"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lSThU8zbT7meopmLIdWDpzut6SgSAv1GVQ47bMVpWU%2Bvde5kD8efBLcP%2BNxpxGZT%2BIj89z7O%2BLMnuEp1dT4BKw2HChPEOEjcCxa3rkJUBHu9xIbk\"}]}"],
+"cf-cache-status":["DYNAMIC"],
+"cf-ray":["99a7bb0e8cd8a69c-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

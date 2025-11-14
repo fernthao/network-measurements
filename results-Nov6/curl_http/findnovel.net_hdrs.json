@@ -1,0 +1,18 @@
+{"date":["Thu, 06 Nov 2025 18:29:41 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"cache-control":["private, must-revalidate"],
+"pragma":["no-cache"],
+"expires":["-1"],
+"vary":["accept-encoding"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xuJuqse9c3l5zBYRNMeEV%2FLsph5gr7GCTCNfsGJbCpgTQGYjY%2FAhpB8aqPMWwuPx%2Bwytxfu%2FakecOiWTm1JcrvNfYX2xofr0fvQA\"}]}"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["XSRF-TOKEN=eyJpdiI6Im55d2dISUFUMkJuMkdGTm1qK1A4TXc9PSIsInZhbHVlIjoidmlVOFY4UE9WTkNyL0IyWDQxK1V5NVh5dXY0d1hSOUViTkFEQW5HWEcwWU9iM1hIazA4SmtNQnE2ZGo0Z2NDb1p1VDByREpyalFoSWtSYjNyVEhXTFd3QjdBSFBoTWlKa2s5RS81bkl4TlloZm5IOWVkMW9wbUxwSk9Jd0h3NXoiLCJtYWMiOiIzNTBkMzkxNDZkZDBhZjA5NGFmMjcyNzJhMjk4ZTk1ZWE5OTE2ZjY2OTRmNjgwMjFkYzdmMDc3NjFjNGE0ZjkyIiwidGFnIjoiIn0%3D; SameSite=Lax; Path=/; Max-Age=7200; Expires=Thu, 06 Nov 2025 20:29:40 GMT","httpsfindnovelnet_session=eyJpdiI6IkpEaWNBTFY0RkJVL2ZIcHFqYTZoUHc9PSIsInZhbHVlIjoiN0NjVFV3NHcvWjZ2d0dGOUFBZ21BUXZ4OSttaW9HcmN6VjBEZG0zTFNVQ2dJNlg2aUpva09OenQ3THRTTGpleXRvZ2Z6K24wY0VsR0QzU2toMUE4cXJma2NwVWVIaU5CZ212Vmp6U01kZGRGVGIxUzRJTjdkN3l1TDFrQXZnVEsiLCJtYWMiOiJmZGUwNTZmYTViZDM1OGJhY2M1ZDE1OTc0NDAyYzAyNGE0OTEyNDdhNTIyOGI5MTU4YjZkMDliNTY4ODRmZjFkIiwidGFnIjoiIn0%3D; HttpOnly; SameSite=Lax; Path=/; Max-Age=7200; Expires=Thu, 06 Nov 2025 20:29:40 GMT"],
+"cf-ray":["99a6a8624ecccf53-CMH"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

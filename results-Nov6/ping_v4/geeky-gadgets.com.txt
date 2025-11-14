@@ -1,0 +1,35 @@
+PING geeky-gadgets.com (172.67.144.49) 56(84) bytes of data.
+[1762464065.828007] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=1 ttl=52 time=8.05 ms
+[1762464066.816365] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=2 ttl=52 time=8.08 ms
+[1762464067.827518] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=3 ttl=52 time=17.8 ms
+[1762464068.827495] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=4 ttl=52 time=15.6 ms
+[1762464069.821858] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=5 ttl=52 time=8.04 ms
+[1762464070.827671] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=6 ttl=52 time=12.5 ms
+[1762464071.826680] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=7 ttl=52 time=9.68 ms
+[1762464072.829758] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=8 ttl=52 time=10.6 ms
+[1762464073.828895] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=9 ttl=52 time=7.92 ms
+[1762464074.855486] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=10 ttl=52 time=33.3 ms
+[1762464075.845524] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=11 ttl=52 time=21.8 ms
+[1762464076.901587] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=12 ttl=52 time=75.8 ms
+[1762464077.881398] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=13 ttl=52 time=53.6 ms
+[1762464078.876510] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=14 ttl=52 time=46.8 ms
+[1762464079.890596] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=15 ttl=52 time=59.8 ms
+[1762464080.900613] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=16 ttl=52 time=67.7 ms
+[1762464081.842763] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=17 ttl=52 time=7.99 ms
+[1762464082.886626] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=18 ttl=52 time=50.5 ms
+[1762464083.854600] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=19 ttl=52 time=16.5 ms
+[1762464084.865552] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=20 ttl=52 time=25.6 ms
+[1762464085.865513] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=21 ttl=52 time=23.7 ms
+[1762464086.851957] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=22 ttl=52 time=8.12 ms
+[1762464087.853334] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=23 ttl=52 time=8.07 ms
+[1762464088.880488] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=24 ttl=52 time=33.9 ms
+[1762464089.855676] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=25 ttl=52 time=7.96 ms
+[1762464090.903659] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=26 ttl=52 time=54.7 ms
+[1762464091.865317] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=27 ttl=52 time=14.5 ms
+[1762464092.890426] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=28 ttl=52 time=38.3 ms
+[1762464093.875534] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=29 ttl=52 time=21.8 ms
+[1762464094.881584] 64 bytes from 172.67.144.49 (172.67.144.49): icmp_seq=30 ttl=52 time=25.7 ms
+
+--- geeky-gadgets.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 7.915/26.479/75.795/19.953 ms

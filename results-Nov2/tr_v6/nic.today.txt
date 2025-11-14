@@ -1,0 +1,1 @@
+traceroute6: nic.today: No address associated with hostname

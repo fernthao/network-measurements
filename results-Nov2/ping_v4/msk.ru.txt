@@ -1,0 +1,35 @@
+PING msk.ru (178.210.74.11) 56(84) bytes of data.
+[1762047918.785590] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=1 ttl=47 time=134 ms
+[1762047919.448557] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=2 ttl=47 time=134 ms
+[1762047920.454065] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=3 ttl=47 time=138 ms
+[1762047921.451047] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=4 ttl=47 time=134 ms
+[1762047922.477017] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=5 ttl=47 time=158 ms
+[1762047923.454981] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=6 ttl=47 time=134 ms
+[1762047924.456858] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=7 ttl=47 time=134 ms
+[1762047925.460131] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=8 ttl=47 time=135 ms
+[1762047926.460131] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=9 ttl=47 time=134 ms
+[1762047927.467115] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=10 ttl=47 time=139 ms
+[1762047928.463972] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=11 ttl=47 time=133 ms
+[1762047929.465860] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=12 ttl=47 time=134 ms
+[1762047930.467985] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=13 ttl=47 time=134 ms
+[1762047931.469184] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=14 ttl=47 time=134 ms
+[1762047932.469992] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=15 ttl=47 time=134 ms
+[1762047933.470904] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=16 ttl=47 time=134 ms
+[1762047934.473136] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=17 ttl=47 time=134 ms
+[1762047935.474108] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=18 ttl=47 time=134 ms
+[1762047936.505093] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=19 ttl=47 time=164 ms
+[1762047937.477073] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=20 ttl=47 time=134 ms
+[1762047938.478039] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=21 ttl=47 time=134 ms
+[1762047939.480112] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=22 ttl=47 time=134 ms
+[1762047940.481092] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=23 ttl=47 time=134 ms
+[1762047941.483156] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=24 ttl=47 time=134 ms
+[1762047942.484868] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=25 ttl=47 time=133 ms
+[1762047943.493184] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=26 ttl=47 time=140 ms
+[1762047944.488198] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=27 ttl=47 time=134 ms
+[1762047945.490051] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=28 ttl=47 time=134 ms
+[1762047946.491964] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=29 ttl=47 time=134 ms
+[1762047947.509286] 64 bytes from pr-dublin.nichost.ru (178.210.74.11): icmp_seq=30 ttl=47 time=149 ms
+
+--- msk.ru ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 133.460/136.565/163.691/7.179 ms

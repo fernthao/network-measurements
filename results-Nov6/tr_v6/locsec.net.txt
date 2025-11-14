@@ -1,0 +1,1 @@
+traceroute6: locsec.net: No address associated with hostname

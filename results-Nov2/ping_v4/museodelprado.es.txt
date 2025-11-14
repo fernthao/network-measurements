@@ -1,0 +1,35 @@
+PING museodelprado.es (172.66.170.6) 56(84) bytes of data.
+[1762058179.226041] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=1 ttl=52 time=13.7 ms
+[1762058180.182597] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=2 ttl=52 time=8.26 ms
+[1762058181.183992] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=3 ttl=52 time=8.09 ms
+[1762058182.185274] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=4 ttl=52 time=8.04 ms
+[1762058183.186906] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=5 ttl=52 time=8.32 ms
+[1762058184.188291] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=6 ttl=52 time=8.04 ms
+[1762058185.189760] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=7 ttl=52 time=8.15 ms
+[1762058186.191278] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=8 ttl=52 time=8.19 ms
+[1762058187.192816] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=9 ttl=52 time=8.19 ms
+[1762058188.194218] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=10 ttl=52 time=8.12 ms
+[1762058189.195495] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=11 ttl=52 time=8.03 ms
+[1762058190.214675] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=12 ttl=52 time=25.9 ms
+[1762058191.198120] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=13 ttl=52 time=8.15 ms
+[1762058192.218747] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=14 ttl=52 time=27.4 ms
+[1762058193.200890] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=15 ttl=52 time=7.98 ms
+[1762058194.202055] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=16 ttl=52 time=8.01 ms
+[1762058195.203377] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=17 ttl=52 time=8.07 ms
+[1762058196.204755] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=18 ttl=52 time=8.11 ms
+[1762058197.206041] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=19 ttl=52 time=7.98 ms
+[1762058198.207362] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=20 ttl=52 time=8.07 ms
+[1762058199.208834] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=21 ttl=52 time=7.95 ms
+[1762058200.210404] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=22 ttl=52 time=8.23 ms
+[1762058201.211728] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=23 ttl=52 time=8.11 ms
+[1762058202.213057] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=24 ttl=52 time=8.07 ms
+[1762058203.214336] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=25 ttl=52 time=8.03 ms
+[1762058204.215780] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=26 ttl=52 time=8.09 ms
+[1762058205.217113] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=27 ttl=52 time=7.99 ms
+[1762058206.218632] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=28 ttl=52 time=8.17 ms
+[1762058207.220636] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=29 ttl=52 time=8.69 ms
+[1762058208.222323] 64 bytes from 172.66.170.6 (172.66.170.6): icmp_seq=30 ttl=52 time=8.27 ms
+
+--- museodelprado.es ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 7.954/9.545/27.354/4.679 ms

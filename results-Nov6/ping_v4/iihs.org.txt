@@ -1,0 +1,35 @@
+PING iihs.org (104.20.11.77) 56(84) bytes of data.
+[1762457784.061336] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=1 ttl=52 time=8.14 ms
+[1762457785.052002] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=2 ttl=52 time=12.2 ms
+[1762457786.053931] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=3 ttl=52 time=12.5 ms
+[1762457787.056957] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=4 ttl=52 time=13.7 ms
+[1762457788.058070] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=5 ttl=52 time=12.6 ms
+[1762457789.055810] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=6 ttl=52 time=8.35 ms
+[1762457790.068895] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=7 ttl=52 time=19.8 ms
+[1762457791.063776] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=8 ttl=52 time=12.5 ms
+[1762457792.061937] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=9 ttl=52 time=8.91 ms
+[1762457793.068853] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=10 ttl=52 time=14.6 ms
+[1762457794.070797] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=11 ttl=52 time=14.5 ms
+[1762457795.066285] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=12 ttl=52 time=8.07 ms
+[1762457796.071056] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=13 ttl=52 time=11.4 ms
+[1762457797.072987] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=14 ttl=52 time=11.7 ms
+[1762457798.094045] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=15 ttl=52 time=30.6 ms
+[1762457799.073311] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=16 ttl=52 time=7.97 ms
+[1762457800.101135] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=17 ttl=52 time=34.4 ms
+[1762457801.103081] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=18 ttl=52 time=34.6 ms
+[1762457802.096089] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=19 ttl=52 time=25.6 ms
+[1762457803.093304] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=20 ttl=52 time=20.7 ms
+[1762457804.113179] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=21 ttl=52 time=39.6 ms
+[1762457805.083628] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=22 ttl=52 time=8.18 ms
+[1762457806.085497] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=23 ttl=52 time=8.37 ms
+[1762457807.087358] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=24 ttl=52 time=8.39 ms
+[1762457808.088937] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=25 ttl=52 time=8.22 ms
+[1762457809.104102] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=26 ttl=52 time=21.8 ms
+[1762457810.091996] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=27 ttl=52 time=8.47 ms
+[1762457811.095026] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=28 ttl=52 time=9.65 ms
+[1762457812.095469] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=29 ttl=52 time=8.02 ms
+[1762457813.124167] 64 bytes from 104.20.11.77 (104.20.11.77): icmp_seq=30 ttl=52 time=35.2 ms
+
+--- iihs.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 7.965/15.951/39.554/9.622 ms

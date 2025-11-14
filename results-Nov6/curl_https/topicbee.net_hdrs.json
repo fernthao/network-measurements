@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 22:31:59 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"vary":["Accept-Encoding"],
+"x-powered-by":["PHP/8.0.30"],
+"link":["<https://s1.topicbee.net/wp-json/>; rel=\"https://api.w.org/\"","<https://s1.topicbee.net/wp-json/wp/v2/pages/7>; rel=\"alternate\"; type=\"application/json\"","<https://www.topicbee.net/>; rel=shortlink"],
+"x-varnish":["78209909 11206658"],
+"age":["52212"],
+"cf-cache-status":["DYNAMIC"],
+"via":["A4"],
+"x-cache":["HIT"],
+"cf-ray":["99a80b554db97dd6-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

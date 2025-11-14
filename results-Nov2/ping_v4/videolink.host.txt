@@ -1,0 +1,35 @@
+PING videolink.host (195.123.224.74) 56(84) bytes of data.
+[1762062629.530967] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=1 ttl=40 time=183 ms
+[1762062630.009887] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=2 ttl=40 time=188 ms
+[1762062631.005106] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=3 ttl=40 time=183 ms
+[1762062632.005563] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=4 ttl=40 time=183 ms
+[1762062633.005546] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=5 ttl=40 time=183 ms
+[1762062634.005373] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=6 ttl=40 time=183 ms
+[1762062635.006585] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=7 ttl=40 time=183 ms
+[1762062636.006748] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=8 ttl=40 time=183 ms
+[1762062637.016785] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=9 ttl=40 time=193 ms
+[1762062638.007019] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=10 ttl=40 time=183 ms
+[1762062639.007061] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=11 ttl=40 time=183 ms
+[1762062640.012866] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=12 ttl=40 time=189 ms
+[1762062641.007779] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=13 ttl=40 time=183 ms
+[1762062642.008909] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=14 ttl=40 time=184 ms
+[1762062643.008016] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=15 ttl=40 time=183 ms
+[1762062644.008115] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=16 ttl=40 time=183 ms
+[1762062645.008189] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=17 ttl=40 time=183 ms
+[1762062646.008152] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=18 ttl=40 time=183 ms
+[1762062647.008318] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=19 ttl=40 time=183 ms
+[1762062648.008262] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=20 ttl=40 time=183 ms
+[1762062649.008368] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=21 ttl=40 time=183 ms
+[1762062650.008480] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=22 ttl=40 time=183 ms
+[1762062651.008693] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=23 ttl=40 time=183 ms
+[1762062652.008609] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=24 ttl=40 time=183 ms
+[1762062653.009626] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=25 ttl=40 time=183 ms
+[1762062654.009721] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=26 ttl=40 time=183 ms
+[1762062655.009754] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=27 ttl=40 time=183 ms
+[1762062656.009774] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=28 ttl=40 time=183 ms
+[1762062657.025786] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=29 ttl=40 time=199 ms
+[1762062658.010619] 64 bytes from cdn3.df.tbhost.org (195.123.224.74): icmp_seq=30 ttl=40 time=183 ms
+
+--- videolink.host ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29006ms
+rtt min/avg/max/mdev = 182.720/184.141/198.805/3.495 ms

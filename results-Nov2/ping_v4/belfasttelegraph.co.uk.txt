@@ -1,0 +1,35 @@
+PING belfasttelegraph.co.uk (172.64.152.16) 56(84) bytes of data.
+[1762051252.158104] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=1 ttl=52 time=8.81 ms
+[1762051253.160257] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=2 ttl=52 time=29.9 ms
+[1762051254.153163] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=3 ttl=52 time=21.5 ms
+[1762051255.175278] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=4 ttl=52 time=41.7 ms
+[1762051256.143533] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=5 ttl=52 time=8.84 ms
+[1762051257.164069] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=6 ttl=52 time=28.2 ms
+[1762051258.145936] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=7 ttl=52 time=8.66 ms
+[1762051259.226069] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=8 ttl=52 time=86.8 ms
+[1762051260.149202] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=9 ttl=52 time=8.81 ms
+[1762051261.150233] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=10 ttl=52 time=8.80 ms
+[1762051262.152554] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=11 ttl=52 time=8.90 ms
+[1762051263.153774] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=12 ttl=52 time=8.93 ms
+[1762051264.155288] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=13 ttl=52 time=9.06 ms
+[1762051265.156308] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=14 ttl=52 time=8.76 ms
+[1762051266.158637] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=15 ttl=52 time=8.89 ms
+[1762051267.184990] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=16 ttl=52 time=33.9 ms
+[1762051268.181242] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=17 ttl=52 time=28.9 ms
+[1762051269.162253] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=18 ttl=52 time=8.85 ms
+[1762051270.164396] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=19 ttl=52 time=8.88 ms
+[1762051271.166375] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=20 ttl=52 time=8.79 ms
+[1762051272.168559] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=21 ttl=52 time=8.83 ms
+[1762051273.170608] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=22 ttl=52 time=8.78 ms
+[1762051274.183892] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=23 ttl=52 time=19.8 ms
+[1762051275.173933] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=24 ttl=52 time=8.76 ms
+[1762051276.175747] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=25 ttl=52 time=8.60 ms
+[1762051277.176810] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=26 ttl=52 time=8.73 ms
+[1762051278.179111] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=27 ttl=52 time=8.97 ms
+[1762051279.180363] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=28 ttl=52 time=8.81 ms
+[1762051280.181415] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=29 ttl=52 time=8.66 ms
+[1762051281.183592] 64 bytes from 172.64.152.16 (172.64.152.16): icmp_seq=30 ttl=52 time=8.80 ms
+
+--- belfasttelegraph.co.uk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.604/16.148/86.751/15.990 ms

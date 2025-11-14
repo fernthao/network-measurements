@@ -1,0 +1,2 @@
+vavadavv3.com: Temporary failure in name resolution
+Cannot handle "host" cmdline arg `vavadavv3.com' on position 1 (argc 6)

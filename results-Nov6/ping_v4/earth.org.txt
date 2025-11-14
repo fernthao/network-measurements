@@ -1,0 +1,35 @@
+PING earth.org (199.16.173.58) 56(84) bytes of data.
+[1762467457.928656] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=1 ttl=52 time=19.7 ms
+[1762467458.910126] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=2 ttl=52 time=15.2 ms
+[1762467459.911637] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=3 ttl=52 time=15.2 ms
+[1762467460.913155] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=4 ttl=52 time=15.2 ms
+[1762467461.971487] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=5 ttl=52 time=72.0 ms
+[1762467462.915933] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=6 ttl=52 time=15.2 ms
+[1762467463.917471] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=7 ttl=52 time=15.2 ms
+[1762467464.919206] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=8 ttl=52 time=14.9 ms
+[1762467465.920689] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=9 ttl=52 time=15.1 ms
+[1762467466.922099] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=10 ttl=52 time=15.1 ms
+[1762467467.923605] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=11 ttl=52 time=15.2 ms
+[1762467468.931280] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=12 ttl=52 time=21.4 ms
+[1762467469.926847] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=13 ttl=52 time=15.3 ms
+[1762467470.928214] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=14 ttl=52 time=15.2 ms
+[1762467471.929623] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=15 ttl=52 time=15.1 ms
+[1762467472.931129] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=16 ttl=52 time=15.2 ms
+[1762467473.932518] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=17 ttl=52 time=15.1 ms
+[1762467474.937458] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=18 ttl=52 time=19.7 ms
+[1762467475.934783] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=19 ttl=52 time=15.0 ms
+[1762467476.938416] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=20 ttl=52 time=17.3 ms
+[1762467477.939576] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=21 ttl=52 time=16.8 ms
+[1762467478.940025] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=22 ttl=52 time=15.2 ms
+[1762467479.946535] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=23 ttl=52 time=20.2 ms
+[1762467480.964354] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=24 ttl=52 time=36.5 ms
+[1762467481.950351] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=25 ttl=52 time=20.7 ms
+[1762467482.949372] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=26 ttl=52 time=17.7 ms
+[1762467483.948867] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=27 ttl=52 time=15.2 ms
+[1762467484.950342] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=28 ttl=52 time=15.2 ms
+[1762467485.951636] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=29 ttl=52 time=15.0 ms
+[1762467486.953022] 64 bytes from 199.16.173.58 (199.16.173.58): icmp_seq=30 ttl=52 time=15.1 ms
+
+--- earth.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 14.944/18.824/72.023/10.701 ms

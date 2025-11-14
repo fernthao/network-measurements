@@ -1,0 +1,35 @@
+PING omiapp.me (123.58.209.3) 56(84) bytes of data.
+[1762052674.949285] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=1 ttl=21 time=196 ms
+[1762052675.674938] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=2 ttl=21 time=209 ms
+[1762052676.663483] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=3 ttl=21 time=195 ms
+[1762052677.697323] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=4 ttl=21 time=228 ms
+[1762052678.672192] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=5 ttl=21 time=201 ms
+[1762052679.668624] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=6 ttl=21 time=195 ms
+[1762052680.670219] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=7 ttl=21 time=195 ms
+[1762052681.671968] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=8 ttl=21 time=195 ms
+[1762052682.673589] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=9 ttl=21 time=195 ms
+[1762052683.675211] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=10 ttl=21 time=195 ms
+[1762052684.692236] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=11 ttl=21 time=211 ms
+[1762052685.678101] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=12 ttl=21 time=196 ms
+[1762052686.679499] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=13 ttl=21 time=195 ms
+[1762052687.681328] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=14 ttl=21 time=196 ms
+[1762052688.699095] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=15 ttl=21 time=212 ms
+[1762052689.684698] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=16 ttl=21 time=195 ms
+[1762052690.686105] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=17 ttl=21 time=195 ms
+[1762052691.687993] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=18 ttl=21 time=196 ms
+[1762052692.689355] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=19 ttl=21 time=195 ms
+[1762052693.690753] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=20 ttl=21 time=195 ms
+[1762052694.693049] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=21 ttl=21 time=196 ms
+[1762052695.706940] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=22 ttl=21 time=209 ms
+[1762052696.702986] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=23 ttl=21 time=203 ms
+[1762052697.696639] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=24 ttl=21 time=196 ms
+[1762052698.698144] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=25 ttl=21 time=195 ms
+[1762052699.699786] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=26 ttl=21 time=195 ms
+[1762052700.701275] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=27 ttl=21 time=195 ms
+[1762052701.702983] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=28 ttl=21 time=196 ms
+[1762052702.704389] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=29 ttl=21 time=195 ms
+[1762052703.705813] 64 bytes from 123.58.209.3 (123.58.209.3): icmp_seq=30 ttl=21 time=195 ms
+
+--- omiapp.me ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 195.244/198.881/227.508/7.315 ms

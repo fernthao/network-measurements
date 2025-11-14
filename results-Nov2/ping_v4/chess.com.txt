@@ -1,0 +1,35 @@
+PING chess.com (104.18.137.67) 56(84) bytes of data.
+[1762044849.707147] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=1 ttl=52 time=37.6 ms
+[1762044850.662558] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=2 ttl=52 time=8.06 ms
+[1762044851.664082] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=3 ttl=52 time=8.15 ms
+[1762044852.665800] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=4 ttl=52 time=8.29 ms
+[1762044853.704000] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=5 ttl=52 time=44.9 ms
+[1762044854.668587] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=6 ttl=52 time=8.24 ms
+[1762044855.670750] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=7 ttl=52 time=8.84 ms
+[1762044856.671840] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=8 ttl=52 time=8.81 ms
+[1762044857.673305] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=9 ttl=52 time=8.15 ms
+[1762044858.674780] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=10 ttl=52 time=8.21 ms
+[1762044859.676390] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=11 ttl=52 time=8.21 ms
+[1762044860.677714] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=12 ttl=52 time=8.03 ms
+[1762044861.679307] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=13 ttl=52 time=8.23 ms
+[1762044862.680782] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=14 ttl=52 time=8.18 ms
+[1762044863.682471] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=15 ttl=52 time=8.31 ms
+[1762044864.684163] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=16 ttl=52 time=8.31 ms
+[1762044865.685830] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=17 ttl=52 time=8.31 ms
+[1762044866.686763] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=18 ttl=52 time=8.29 ms
+[1762044867.688238] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=19 ttl=52 time=8.01 ms
+[1762044868.689839] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=20 ttl=52 time=8.24 ms
+[1762044869.691989] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=21 ttl=52 time=8.64 ms
+[1762044870.700058] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=22 ttl=52 time=15.8 ms
+[1762044871.694634] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=23 ttl=52 time=8.15 ms
+[1762044872.696019] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=24 ttl=52 time=7.95 ms
+[1762044873.710032] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=25 ttl=52 time=20.7 ms
+[1762044874.699682] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=26 ttl=52 time=8.21 ms
+[1762044875.701333] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=27 ttl=52 time=8.30 ms
+[1762044876.703845] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=28 ttl=52 time=9.21 ms
+[1762044877.704382] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=29 ttl=52 time=8.17 ms
+[1762044878.705911] 64 bytes from 104.18.137.67 (104.18.137.67): icmp_seq=30 ttl=52 time=8.20 ms
+
+--- chess.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 7.949/11.154/44.939/8.495 ms

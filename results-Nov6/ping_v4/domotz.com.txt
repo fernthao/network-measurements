@@ -1,0 +1,35 @@
+PING domotz.com (108.156.184.117) 56(84) bytes of data.
+[1762454378.745929] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=1 ttl=243 time=12.4 ms
+[1762454379.754345] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=2 ttl=243 time=34.0 ms
+[1762454380.800376] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=3 ttl=243 time=78.6 ms
+[1762454381.749340] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=4 ttl=243 time=25.6 ms
+[1762454382.731761] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=5 ttl=243 time=5.99 ms
+[1762454383.732993] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=6 ttl=243 time=5.98 ms
+[1762454384.734402] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=7 ttl=243 time=6.02 ms
+[1762454385.759374] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=8 ttl=243 time=29.6 ms
+[1762454386.742476] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=9 ttl=243 time=10.6 ms
+[1762454387.739826] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=10 ttl=243 time=5.90 ms
+[1762454388.759530] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=11 ttl=243 time=24.1 ms
+[1762454389.751303] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=12 ttl=243 time=14.4 ms
+[1762454390.744743] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=13 ttl=243 time=6.00 ms
+[1762454391.748344] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=14 ttl=243 time=8.30 ms
+[1762454392.777402] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=15 ttl=243 time=35.8 ms
+[1762454393.779419] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=16 ttl=243 time=36.6 ms
+[1762454394.750497] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=17 ttl=243 time=5.78 ms
+[1762454395.753316] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=18 ttl=243 time=7.55 ms
+[1762454396.753335] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=19 ttl=243 time=5.73 ms
+[1762454397.755645] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=20 ttl=243 time=5.96 ms
+[1762454398.756743] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=21 ttl=243 time=5.95 ms
+[1762454399.777357] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=22 ttl=243 time=25.2 ms
+[1762454400.768258] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=23 ttl=243 time=14.4 ms
+[1762454401.768413] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=24 ttl=243 time=12.8 ms
+[1762454402.762815] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=25 ttl=243 time=6.03 ms
+[1762454403.765138] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=26 ttl=243 time=7.13 ms
+[1762454404.780257] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=27 ttl=243 time=20.9 ms
+[1762454405.766317] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=28 ttl=243 time=5.82 ms
+[1762454406.768324] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=29 ttl=243 time=5.81 ms
+[1762454407.779237] 64 bytes from server-108-156-184-117.cmh68.r.cloudfront.net (108.156.184.117): icmp_seq=30 ttl=243 time=14.6 ms
+
+--- domotz.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 5.734/16.121/78.638/15.279 ms

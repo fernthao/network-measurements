@@ -1,0 +1,35 @@
+PING bsn.cloud (104.26.11.213) 56(84) bytes of data.
+[1762053292.952652] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=1 ttl=52 time=9.07 ms
+[1762053293.941165] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=2 ttl=52 time=10.2 ms
+[1762053294.941254] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=3 ttl=52 time=8.83 ms
+[1762053295.943553] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=4 ttl=52 time=8.86 ms
+[1762053296.947983] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=5 ttl=52 time=12.1 ms
+[1762053297.955240] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=6 ttl=52 time=17.8 ms
+[1762053298.970271] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=7 ttl=52 time=31.6 ms
+[1762053299.949527] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=8 ttl=52 time=8.88 ms
+[1762053300.950783] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=9 ttl=52 time=8.88 ms
+[1762053301.951978] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=10 ttl=52 time=8.83 ms
+[1762053302.953160] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=11 ttl=52 time=8.82 ms
+[1762053303.954152] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=12 ttl=52 time=8.72 ms
+[1762053304.966366] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=13 ttl=52 time=18.8 ms
+[1762053305.958091] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=14 ttl=52 time=9.43 ms
+[1762053306.981056] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=15 ttl=52 time=30.5 ms
+[1762053307.961261] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=16 ttl=52 time=8.99 ms
+[1762053308.962566] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=17 ttl=52 time=8.89 ms
+[1762053309.994186] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=18 ttl=52 time=39.1 ms
+[1762053310.965372] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=19 ttl=52 time=8.84 ms
+[1762053311.969098] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=20 ttl=52 time=11.3 ms
+[1762053312.978183] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=21 ttl=52 time=18.7 ms
+[1762053313.987010] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=22 ttl=52 time=25.6 ms
+[1762053314.972181] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=23 ttl=52 time=8.96 ms
+[1762053315.975166] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=24 ttl=52 time=10.6 ms
+[1762053316.975512] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=25 ttl=52 time=8.93 ms
+[1762053317.976636] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=26 ttl=52 time=8.90 ms
+[1762053318.977998] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=27 ttl=52 time=8.92 ms
+[1762053319.979236] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=28 ttl=52 time=8.92 ms
+[1762053320.984029] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=29 ttl=52 time=12.4 ms
+[1762053321.982497] 64 bytes from 104.26.11.213 (104.26.11.213): icmp_seq=30 ttl=52 time=9.13 ms
+
+--- bsn.cloud ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.724/13.314/39.093/7.941 ms

@@ -1,0 +1,10 @@
+{"server":["ddos-guard"],
+"set-cookie":["__ddg8_=ejAvP2sGvbxx7sDe; Domain=.resheba.top; Path=/; Expires=Thu, 06-Nov-2025 20:28:44 GMT","__ddg10_=1762459724; Domain=.resheba.top; Path=/; Expires=Thu, 06-Nov-2025 20:28:44 GMT","__ddg9_=129.22.23.206; Domain=.resheba.top; Path=/; Expires=Thu, 06-Nov-2025 20:28:44 GMT","__ddg1_=TcSXHH63liYIIuFi4zXJ; Domain=.resheba.top; HttpOnly; Path=/; Expires=Fri, 06-Nov-2026 20:08:44 GMT","0balbesuCoz=; path=/; expires=Tue, 07-Nov-2023 20:08:42 GMT; Secure; HttpOnly; domain=.resheba.top","0balbessi=AQBKAA1p; path=/; expires=Fri, 06-Nov-2026 20:08:42 GMT; Secure; domain=.resheba.top","0balbesuzll=1762459722; path=/; expires=Fri, 06-Nov-2026 20:08:42 GMT; Secure; domain=.resheba.top"],
+"content-security-policy":["upgrade-insecure-requests;"],
+"date":["Thu, 06 Nov 2025 20:08:41 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"cache-control":["no-cache,no-store","private"],
+"pragma":["no-cache"],
+"vary":["host"],
+"last-modified":["Sun, 11 Nov 2012 16:53:52 GMT"]
+}

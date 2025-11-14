@@ -1,0 +1,35 @@
+PING libertymutual.com (23.202.6.117) 56(84) bytes of data.
+[1762459838.447012] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=1 ttl=52 time=46.6 ms
+[1762459839.416722] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=2 ttl=52 time=29.4 ms
+[1762459840.403998] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=3 ttl=52 time=15.0 ms
+[1762459841.470915] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=4 ttl=52 time=80.6 ms
+[1762459842.519960] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=5 ttl=52 time=128 ms
+[1762459843.476899] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=6 ttl=52 time=82.7 ms
+[1762459844.429772] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=7 ttl=52 time=33.6 ms
+[1762459845.433916] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=8 ttl=52 time=35.8 ms
+[1762459846.441783] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=9 ttl=52 time=42.6 ms
+[1762459847.417882] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=10 ttl=52 time=16.8 ms
+[1762459848.425733] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=11 ttl=52 time=20.2 ms
+[1762459849.421929] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=12 ttl=52 time=14.9 ms
+[1762459850.437901] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=13 ttl=52 time=29.7 ms
+[1762459851.425029] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=14 ttl=52 time=14.8 ms
+[1762459852.427872] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=15 ttl=52 time=15.5 ms
+[1762459853.429349] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=16 ttl=52 time=15.1 ms
+[1762459854.430410] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=17 ttl=52 time=14.9 ms
+[1762459855.450834] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=18 ttl=52 time=33.1 ms
+[1762459856.516827] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=19 ttl=52 time=97.7 ms
+[1762459857.471854] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=20 ttl=52 time=50.8 ms
+[1762459858.438102] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=21 ttl=52 time=14.9 ms
+[1762459859.468809] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=22 ttl=52 time=44.3 ms
+[1762459860.466862] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=23 ttl=52 time=40.8 ms
+[1762459861.454828] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=24 ttl=52 time=26.7 ms
+[1762459862.451759] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=25 ttl=52 time=21.7 ms
+[1762459863.489837] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=26 ttl=52 time=57.8 ms
+[1762459864.471736] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=27 ttl=52 time=37.7 ms
+[1762459865.531876] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=28 ttl=52 time=95.8 ms
+[1762459866.462933] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=29 ttl=52 time=25.6 ms
+[1762459867.472901] 64 bytes from a23-202-6-117.deploy.static.akamaitechnologies.com (23.202.6.117): icmp_seq=30 ttl=52 time=33.7 ms
+
+--- libertymutual.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29054ms
+rtt min/avg/max/mdev = 14.783/40.546/127.782/28.580 ms

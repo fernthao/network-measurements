@@ -1,0 +1,5 @@
+PING neat.wtf (34.41.139.193) 56(84) bytes of data.
+
+--- neat.wtf ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29688ms
+

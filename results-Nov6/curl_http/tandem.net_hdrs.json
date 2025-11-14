@@ -1,0 +1,12 @@
+{"date":["Thu, 06 Nov 2025 19:49:21 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"content-length":["273284"],
+"set-cookie":["AWSALB=2Y01wNZFJjcITIWpACLlir90ur9Lp0qYN3Olinh/7U5cbVU/QtqALqQm/6Mz3ZCyviBDQXzUyG5jLfZpGKh+FALAx/Rh4ytQjo+vAbiSODjAQcheqIixiiNpUexr; Expires=Thu, 13 Nov 2025 19:49:21 GMT; Path=/","AWSALBCORS=2Y01wNZFJjcITIWpACLlir90ur9Lp0qYN3Olinh/7U5cbVU/QtqALqQm/6Mz3ZCyviBDQXzUyG5jLfZpGKh+FALAx/Rh4ytQjo+vAbiSODjAQcheqIixiiNpUexr; Expires=Thu, 13 Nov 2025 19:49:21 GMT; Path=/; SameSite=None; Secure"],
+"content-security-policy":["frame-ancestors 'self' https://app.contentful.com;"],
+"x-frame-options":["SAMEORIGIN"],
+"x-nextjs-cache":["HIT"],
+"x-powered-by":["Next.js"],
+"cache-control":["s-maxage=86400, stale-while-revalidate"],
+"etag":["\"q2d42r41md5u9a\""],
+"vary":["Accept-Encoding"]
+}

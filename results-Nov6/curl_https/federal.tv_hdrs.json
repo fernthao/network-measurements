@@ -1,0 +1,13 @@
+{"date":["Thu, 06 Nov 2025 22:26:08 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=4ZQBldqdv2gmA6ODlrzWe%2B5TkDRm%2FeWw2pODyFcMJ%2BJ%2F9POlkQzhW6u9dMtnRt7LJQox0uO9wjFDJuNqO3gpY3lFnxMqJXcXnw%3D%3D\"}]}"],
+"cache-control":["no-cache, private"],
+"x-cache-status":["HIT"],
+"x-frame-options":["SAMEORIGIN"],
+"vary":["accept-encoding"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["laravel_session=eyJpdiI6ImRWUzVHcWNDMWx3T1ptY2x3UVNWekE9PSIsInZhbHVlIjoidmN5NjdtVDFUdDQ2VEx0eWtYekc3bWpaRnpWL2Nzb2J5TmRYY0VtdFlMeXFoU2ZvTi9RaTJOR0gxWkZiaWU3RC9TNmsxbzhjRE5TQWJHck43VXhyRkJRRDNwWGYzVXhVRHZrcU1ZRWxPWkRqS0VmM1pRRXM3Z0dNRWNxQ3RXQVMiLCJtYWMiOiJmOGI1YzM2MGUyMTYzMWIzNmQ5MzNiZmM4YTA0MDA3NGU5YmQ4MDlmNzA2OGQwMDdlOWFmMjViOWU2N2RhM2RmIiwidGFnIjoiIn0%3D; HttpOnly; SameSite=Lax; Path=/; Max-Age=7200; Expires=Fri, 07 Nov 2025 00:27:48 GMT"],
+"cf-ray":["99a802bfd861c5e4-ORD"]
+}

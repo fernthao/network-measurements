@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 17:15:08 GMT"],
+"content-type":["text/html"],
+"server":["cloudflare"],
+"cf-ray":["99a63b317951e814-ORD"],
+"cf-cache-status":["HIT"],
+"age":["14368"],
+"last-modified":["Thu, 06 Nov 2025 13:13:32 GMT"],
+"strict-transport-security":["max-age=31536000; includeSubDomains; preload"],
+"content-security-policy":["frame-ancestors 'self'"],
+"surrogate-control":["max-age=432000"],
+"surrogate-key":["www.attentive.com 684306b795a2c402456e92ba pageId:684306b795a2c402456e930d"],
+"x-frame-options":["SAMEORIGIN"],
+"x-lambda-id":["e961f6e5-9720-412e-9c58-648fd3dc2e2e"],
+"vary":["Accept-Encoding"],
+"set-cookie":["_cfuvid=AA5Lt_gQ3Vl6QIS.m9nyDK5JkupoL_u5LEBZ1eLOMDI-1762449308513-0.0.1.1-604800000; path=/; domain=.www.attentive.com; HttpOnly; Secure; SameSite=None"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

@@ -1,0 +1,35 @@
+PING aapanel.org (104.21.29.194) 56(84) bytes of data.
+[1762058095.718300] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=1 ttl=52 time=9.02 ms
+[1762058096.705634] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=2 ttl=52 time=8.93 ms
+[1762058097.707044] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=3 ttl=52 time=8.96 ms
+[1762058098.708214] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=4 ttl=52 time=8.77 ms
+[1762058099.709355] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=5 ttl=52 time=8.73 ms
+[1762058100.710456] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=6 ttl=52 time=8.81 ms
+[1762058101.715652] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=7 ttl=52 time=11.9 ms
+[1762058102.714046] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=8 ttl=52 time=8.97 ms
+[1762058103.715953] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=9 ttl=52 time=9.46 ms
+[1762058104.717185] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=10 ttl=52 time=8.79 ms
+[1762058105.718365] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=11 ttl=52 time=8.75 ms
+[1762058106.719729] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=12 ttl=52 time=9.02 ms
+[1762058107.721049] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=13 ttl=52 time=8.88 ms
+[1762058108.722436] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=14 ttl=52 time=8.99 ms
+[1762058109.740847] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=15 ttl=52 time=26.0 ms
+[1762058110.725157] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=16 ttl=52 time=8.97 ms
+[1762058111.729760] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=17 ttl=52 time=12.2 ms
+[1762058112.730789] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=18 ttl=52 time=11.7 ms
+[1762058113.734672] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=19 ttl=52 time=13.6 ms
+[1762058114.731899] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=20 ttl=52 time=8.89 ms
+[1762058115.733193] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=21 ttl=52 time=8.95 ms
+[1762058116.734418] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=22 ttl=52 time=8.93 ms
+[1762058117.738667] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=23 ttl=52 time=11.9 ms
+[1762058118.737106] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=24 ttl=52 time=9.13 ms
+[1762058119.738453] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=25 ttl=52 time=9.03 ms
+[1762058120.740194] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=26 ttl=52 time=9.39 ms
+[1762058121.741387] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=27 ttl=52 time=8.90 ms
+[1762058122.746549] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=28 ttl=52 time=12.8 ms
+[1762058123.743691] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=29 ttl=52 time=8.82 ms
+[1762058124.745984] 64 bytes from 104.21.29.194 (104.21.29.194): icmp_seq=30 ttl=52 time=9.02 ms
+
+--- aapanel.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 8.733/10.209/26.017/3.248 ms

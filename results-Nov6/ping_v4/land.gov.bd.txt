@@ -1,0 +1,35 @@
+PING land.gov.bd (104.21.75.146) 56(84) bytes of data.
+[1762458729.353697] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=1 ttl=52 time=28.1 ms
+[1762458730.334343] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=2 ttl=52 time=22.1 ms
+[1762458731.321853] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=3 ttl=52 time=8.11 ms
+[1762458732.344300] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=4 ttl=52 time=29.1 ms
+[1762458733.325245] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=5 ttl=52 time=8.54 ms
+[1762458734.326735] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=6 ttl=52 time=8.10 ms
+[1762458735.360212] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=7 ttl=52 time=39.9 ms
+[1762458736.345255] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=8 ttl=52 time=23.7 ms
+[1762458737.331857] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=9 ttl=52 time=8.19 ms
+[1762458738.371037] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=10 ttl=52 time=45.8 ms
+[1762458739.349044] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=11 ttl=52 time=21.6 ms
+[1762458740.338056] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=12 ttl=52 time=8.73 ms
+[1762458741.339655] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=13 ttl=52 time=8.16 ms
+[1762458742.341351] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=14 ttl=52 time=8.24 ms
+[1762458743.346216] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=15 ttl=52 time=11.5 ms
+[1762458744.386295] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=16 ttl=52 time=49.7 ms
+[1762458745.370450] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=17 ttl=52 time=31.8 ms
+[1762458746.348121] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=18 ttl=52 time=8.43 ms
+[1762458747.349816] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=19 ttl=52 time=8.20 ms
+[1762458748.351489] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=20 ttl=52 time=8.21 ms
+[1762458749.353139] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=21 ttl=52 time=8.42 ms
+[1762458750.354839] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=22 ttl=52 time=8.31 ms
+[1762458751.386348] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=23 ttl=52 time=38.1 ms
+[1762458752.387261] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=24 ttl=52 time=37.6 ms
+[1762458753.360139] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=25 ttl=52 time=8.60 ms
+[1762458754.388176] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=26 ttl=52 time=35.6 ms
+[1762458755.362669] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=27 ttl=52 time=8.21 ms
+[1762458756.394193] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=28 ttl=52 time=38.0 ms
+[1762458757.365920] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=29 ttl=52 time=8.37 ms
+[1762458758.367527] 64 bytes from 104.21.75.146 (104.21.75.146): icmp_seq=30 ttl=52 time=8.22 ms
+
+--- land.gov.bd ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 8.096/19.524/49.692/13.795 ms

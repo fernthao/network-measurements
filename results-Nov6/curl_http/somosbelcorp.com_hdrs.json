@@ -1,0 +1,16 @@
+{"date":["Thu, 06 Nov 2025 20:18:34 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"content-length":["150235"],
+"cache-control":["private"],
+"set-cookie":["ASP.NET_SessionId=pgun200jsusqkfythtere2d5; domain=.somosbelcorp.com; path=/; secure; HttpOnly; SameSite=None"],
+"content-security-policy":["default-src 'self' 'unsafe-inline' 'unsafe-eval' *.somosbelcorp.com www.google.com *.gstatic.com *.fullstory.com *.googleapis.com *.google-analytics.com analytics.google.com *.googleadservices.com *.survicate.com *.cloudfront.net s3.amazonaws.com *.belcorp.biz web.emtelco.co h.online-metrix.net www.googletagmanager.com *.facebook.net *.facebook.com *.youtube.com *.g.doubleclick.net *.hotjar.com *.hotjar.io *.newrelic.com *.nr-data.net *.useinsider.com *.treasuredata.com; img-src * data: blob:"],
+"access-control-allow-origin":["*"],
+"access-control-allow-headers":["Content-Type"],
+"x-ua-compatible":["IE=edge"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"permissions-policy":["document-domain 'none'"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"x-xss-protection":["1; mode=block"],
+"x-frame-options":["ALLOW-FROM https://web.facebook.com/"]
+}

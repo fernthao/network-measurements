@@ -1,0 +1,35 @@
+PING ksat.com (23.54.127.149) 56(84) bytes of data.
+[1762460821.826511] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=1 ttl=49 time=27.9 ms
+[1762460822.794694] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=2 ttl=49 time=19.8 ms
+[1762460823.803629] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=3 ttl=49 time=27.5 ms
+[1762460824.799808] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=4 ttl=49 time=21.9 ms
+[1762460825.808702] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=5 ttl=49 time=29.6 ms
+[1762460826.799637] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=6 ttl=49 time=18.7 ms
+[1762460827.801770] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=7 ttl=49 time=18.8 ms
+[1762460828.815695] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=8 ttl=49 time=30.7 ms
+[1762460829.805807] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=9 ttl=49 time=18.9 ms
+[1762460830.806902] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=10 ttl=49 time=18.8 ms
+[1762460831.816700] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=11 ttl=49 time=26.5 ms
+[1762460832.810534] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=12 ttl=49 time=18.7 ms
+[1762460833.834763] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=13 ttl=49 time=40.9 ms
+[1762460834.813603] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=14 ttl=49 time=18.7 ms
+[1762460835.848910] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=15 ttl=49 time=52.8 ms
+[1762460836.816143] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=16 ttl=49 time=18.9 ms
+[1762460837.840577] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=17 ttl=49 time=42.3 ms
+[1762460838.851741] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=18 ttl=49 time=52.0 ms
+[1762460839.818969] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=19 ttl=49 time=18.7 ms
+[1762460840.828648] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=20 ttl=49 time=26.5 ms
+[1762460841.822361] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=21 ttl=49 time=18.6 ms
+[1762460842.824412] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=22 ttl=49 time=18.8 ms
+[1762460843.826435] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=23 ttl=49 time=18.8 ms
+[1762460844.828445] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=24 ttl=49 time=18.7 ms
+[1762460845.830366] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=25 ttl=49 time=18.6 ms
+[1762460846.832485] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=26 ttl=49 time=18.7 ms
+[1762460847.833451] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=27 ttl=49 time=18.6 ms
+[1762460848.835573] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=28 ttl=49 time=18.9 ms
+[1762460849.843740] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=29 ttl=49 time=25.9 ms
+[1762460850.837823] 64 bytes from a23-54-127-149.deploy.static.akamaitechnologies.com (23.54.127.149): icmp_seq=30 ttl=49 time=18.8 ms
+
+--- ksat.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 18.582/24.768/52.835/9.709 ms

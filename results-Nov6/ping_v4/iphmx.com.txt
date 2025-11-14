@@ -1,0 +1,1 @@
+ping: iphmx.com: No address associated with hostname

@@ -1,0 +1,5 @@
+PING simpcity.cr (190.115.31.84) 56(84) bytes of data.
+
+--- simpcity.cr ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29703ms
+

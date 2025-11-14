@@ -1,0 +1,2 @@
+vips.ne.jp: No address associated with hostname
+Cannot handle "host" cmdline arg `vips.ne.jp' on position 1 (argc 7)

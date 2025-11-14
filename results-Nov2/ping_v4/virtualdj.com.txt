@@ -1,0 +1,35 @@
+PING virtualdj.com (108.156.172.113) 56(84) bytes of data.
+[1762058780.720577] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=1 ttl=244 time=6.10 ms
+[1762058781.711961] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=2 ttl=244 time=9.90 ms
+[1762058782.710843] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=3 ttl=244 time=7.45 ms
+[1762058783.711958] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=4 ttl=244 time=6.67 ms
+[1762058784.716803] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=5 ttl=244 time=9.55 ms
+[1762058785.733880] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=6 ttl=244 time=24.7 ms
+[1762058786.727023] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=7 ttl=244 time=15.8 ms
+[1762058787.722911] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=8 ttl=244 time=10.4 ms
+[1762058788.832820] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=9 ttl=244 time=119 ms
+[1762058789.722080] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=10 ttl=244 time=6.03 ms
+[1762058790.723375] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=11 ttl=244 time=6.05 ms
+[1762058791.724649] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=12 ttl=244 time=5.97 ms
+[1762058792.726023] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=13 ttl=244 time=6.07 ms
+[1762058793.727226] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=14 ttl=244 time=6.02 ms
+[1762058794.728591] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=15 ttl=244 time=6.06 ms
+[1762058795.729958] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=16 ttl=244 time=6.05 ms
+[1762058796.737865] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=17 ttl=244 time=12.6 ms
+[1762058797.733193] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=18 ttl=244 time=5.98 ms
+[1762058798.734546] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=19 ttl=244 time=6.13 ms
+[1762058799.792770] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=20 ttl=244 time=63.0 ms
+[1762058800.737137] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=21 ttl=244 time=6.10 ms
+[1762058801.738491] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=22 ttl=244 time=6.02 ms
+[1762058802.739616] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=23 ttl=244 time=5.85 ms
+[1762058803.774874] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=24 ttl=244 time=39.8 ms
+[1762058804.743078] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=25 ttl=244 time=5.98 ms
+[1762058805.744346] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=26 ttl=244 time=6.02 ms
+[1762058806.745682] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=27 ttl=244 time=6.01 ms
+[1762058807.746893] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=28 ttl=244 time=5.96 ms
+[1762058808.748437] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=29 ttl=244 time=5.99 ms
+[1762058809.767800] 64 bytes from server-108-156-172-113.cmh68.r.cloudfront.net (108.156.172.113): icmp_seq=30 ttl=244 time=24.0 ms
+
+--- virtualdj.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 5.849/15.029/118.528/22.711 ms

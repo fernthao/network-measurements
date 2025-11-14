@@ -1,0 +1,35 @@
+PING gtmpx.com (91.84.108.73) 56(84) bytes of data.
+[1762053927.085442] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=1 ttl=50 time=90.8 ms
+[1762053927.981213] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=2 ttl=50 time=90.5 ms
+[1762053928.983842] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=3 ttl=50 time=91.2 ms
+[1762053929.985040] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=4 ttl=50 time=90.9 ms
+[1762053930.985935] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=5 ttl=50 time=90.5 ms
+[1762053931.989107] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=6 ttl=50 time=91.7 ms
+[1762053932.989002] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=7 ttl=50 time=90.6 ms
+[1762053933.991043] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=8 ttl=50 time=90.6 ms
+[1762053934.992855] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=9 ttl=50 time=90.5 ms
+[1762053936.014972] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=10 ttl=50 time=111 ms
+[1762053936.994994] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=11 ttl=50 time=90.7 ms
+[1762053938.022941] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=12 ttl=50 time=118 ms
+[1762053938.996714] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=13 ttl=50 time=90.4 ms
+[1762053939.998591] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=14 ttl=50 time=90.5 ms
+[1762053941.000398] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=15 ttl=50 time=90.5 ms
+[1762053942.001876] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=16 ttl=50 time=91.2 ms
+[1762053943.001896] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=17 ttl=50 time=90.6 ms
+[1762053944.003065] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=18 ttl=50 time=90.7 ms
+[1762053945.003083] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=19 ttl=50 time=90.6 ms
+[1762053946.004032] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=20 ttl=50 time=90.6 ms
+[1762053947.005007] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=21 ttl=50 time=90.7 ms
+[1762053948.005885] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=22 ttl=50 time=90.6 ms
+[1762053949.006751] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=23 ttl=50 time=90.6 ms
+[1762053950.007487] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=24 ttl=50 time=90.4 ms
+[1762053951.008283] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=25 ttl=50 time=90.5 ms
+[1762053952.015020] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=26 ttl=50 time=96.4 ms
+[1762053953.009690] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=27 ttl=50 time=90.4 ms
+[1762053954.010328] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=28 ttl=50 time=90.5 ms
+[1762053955.074008] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=29 ttl=50 time=153 ms
+[1762053956.011836] 64 bytes from host-91-84-108-73.hosted-by-vdsina.com (91.84.108.73): icmp_seq=30 ttl=50 time=90.6 ms
+
+--- gtmpx.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29031ms
+rtt min/avg/max/mdev = 90.435/94.523/153.392/12.463 ms

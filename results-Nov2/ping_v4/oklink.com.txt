@@ -1,0 +1,35 @@
+PING oklink.com (47.239.114.42) 56(84) bytes of data.
+[1762055847.159783] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=1 ttl=82 time=196 ms
+[1762055847.960441] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=2 ttl=82 time=196 ms
+[1762055848.962445] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=3 ttl=82 time=196 ms
+[1762055849.963196] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=4 ttl=82 time=196 ms
+[1762055850.965627] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=5 ttl=82 time=196 ms
+[1762055851.967855] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=6 ttl=82 time=197 ms
+[1762055852.967881] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=7 ttl=82 time=196 ms
+[1762055853.968863] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=8 ttl=82 time=196 ms
+[1762055854.970701] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=9 ttl=82 time=196 ms
+[1762055855.972342] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=10 ttl=82 time=196 ms
+[1762055856.974188] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=11 ttl=82 time=196 ms
+[1762055857.976046] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=12 ttl=82 time=196 ms
+[1762055858.977983] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=13 ttl=82 time=196 ms
+[1762055860.006557] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=14 ttl=82 time=222 ms
+[1762055860.980557] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=15 ttl=82 time=196 ms
+[1762055861.981822] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=16 ttl=82 time=196 ms
+[1762055862.982793] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=17 ttl=82 time=196 ms
+[1762055863.983671] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=18 ttl=82 time=196 ms
+[1762055864.985652] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=19 ttl=82 time=196 ms
+[1762055865.992540] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=20 ttl=82 time=202 ms
+[1762055866.988463] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=21 ttl=82 time=196 ms
+[1762055867.990360] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=22 ttl=82 time=196 ms
+[1762055868.992071] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=23 ttl=82 time=196 ms
+[1762055869.994158] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=24 ttl=82 time=196 ms
+[1762055870.994944] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=25 ttl=82 time=196 ms
+[1762055871.996942] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=26 ttl=82 time=196 ms
+[1762055872.998090] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=27 ttl=82 time=196 ms
+[1762055874.001121] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=28 ttl=82 time=198 ms
+[1762055874.998782] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=29 ttl=82 time=196 ms
+[1762055876.001009] 64 bytes from 47.239.114.42 (47.239.114.42): icmp_seq=30 ttl=82 time=196 ms
+
+--- oklink.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 195.543/197.021/222.288/4.828 ms

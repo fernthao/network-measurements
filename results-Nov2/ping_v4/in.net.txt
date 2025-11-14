@@ -1,0 +1,35 @@
+PING in.net (139.59.225.91) 56(84) bytes of data.
+[1762046015.238069] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=1 ttl=42 time=218 ms
+[1762046016.045075] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=2 ttl=42 time=262 ms
+[1762046017.012600] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=3 ttl=42 time=229 ms
+[1762046018.002943] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=4 ttl=42 time=219 ms
+[1762046019.022845] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=5 ttl=42 time=239 ms
+[1762046020.002552] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=6 ttl=42 time=218 ms
+[1762046021.025643] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=7 ttl=42 time=240 ms
+[1762046022.003715] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=8 ttl=42 time=218 ms
+[1762046023.007940] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=9 ttl=42 time=221 ms
+[1762046024.007788] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=10 ttl=42 time=221 ms
+[1762046025.028830] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=11 ttl=42 time=241 ms
+[1762046026.005699] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=12 ttl=42 time=218 ms
+[1762046027.010751] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=13 ttl=42 time=222 ms
+[1762046028.007964] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=14 ttl=42 time=219 ms
+[1762046029.008743] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=15 ttl=42 time=220 ms
+[1762046030.008969] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=16 ttl=42 time=219 ms
+[1762046031.008228] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=17 ttl=42 time=218 ms
+[1762046032.076023] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=18 ttl=42 time=285 ms
+[1762046033.012703] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=19 ttl=42 time=222 ms
+[1762046034.009690] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=20 ttl=42 time=218 ms
+[1762046035.024218] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=21 ttl=42 time=232 ms
+[1762046036.010049] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=22 ttl=42 time=218 ms
+[1762046037.041634] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=23 ttl=42 time=248 ms
+[1762046038.012176] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=24 ttl=42 time=218 ms
+[1762046039.041732] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=25 ttl=42 time=247 ms
+[1762046040.051811] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=26 ttl=42 time=257 ms
+[1762046041.014748] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=27 ttl=42 time=220 ms
+[1762046042.013546] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=28 ttl=42 time=218 ms
+[1762046043.014481] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=29 ttl=42 time=218 ms
+[1762046044.014517] 64 bytes from 139.59.225.91 (139.59.225.91): icmp_seq=30 ttl=42 time=218 ms
+
+--- in.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29014ms
+rtt min/avg/max/mdev = 217.570/228.643/285.490/16.560 ms

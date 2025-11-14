@@ -1,0 +1,35 @@
+PING njav.com (172.67.197.4) 56(84) bytes of data.
+[1762460316.974396] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=1 ttl=52 time=8.20 ms
+[1762460317.972013] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=2 ttl=52 time=19.2 ms
+[1762460318.976949] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=3 ttl=52 time=22.5 ms
+[1762460319.964428] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=4 ttl=52 time=8.16 ms
+[1762460320.966024] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=5 ttl=52 time=8.29 ms
+[1762460321.970968] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=6 ttl=52 time=11.6 ms
+[1762460322.969459] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=7 ttl=52 time=8.24 ms
+[1762460324.025032] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=8 ttl=52 time=62.1 ms
+[1762460324.971684] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=9 ttl=52 time=8.27 ms
+[1762460325.981837] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=10 ttl=52 time=16.8 ms
+[1762460326.974544] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=11 ttl=52 time=8.24 ms
+[1762460327.982867] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=12 ttl=52 time=15.0 ms
+[1762460328.982049] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=13 ttl=52 time=12.7 ms
+[1762460329.986907] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=14 ttl=52 time=16.6 ms
+[1762460330.981021] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=15 ttl=52 time=8.67 ms
+[1762460331.982730] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=16 ttl=52 time=8.25 ms
+[1762460332.984459] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=17 ttl=52 time=8.27 ms
+[1762460333.987993] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=18 ttl=52 time=10.1 ms
+[1762460335.018019] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=19 ttl=52 time=38.6 ms
+[1762460335.996022] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=20 ttl=52 time=15.6 ms
+[1762460336.998984] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=21 ttl=52 time=16.7 ms
+[1762460337.992460] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=22 ttl=52 time=8.14 ms
+[1762460339.019081] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=23 ttl=52 time=33.2 ms
+[1762460340.032158] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=24 ttl=52 time=45.5 ms
+[1762460340.999137] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=25 ttl=52 time=11.5 ms
+[1762460341.997622] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=26 ttl=52 time=8.12 ms
+[1762460343.002056] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=27 ttl=52 time=11.0 ms
+[1762460344.009789] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=28 ttl=52 time=18.4 ms
+[1762460345.000474] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=29 ttl=52 time=8.24 ms
+[1762460346.027040] 64 bytes from 172.67.197.4 (172.67.197.4): icmp_seq=30 ttl=52 time=34.1 ms
+
+--- njav.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 8.121/17.017/62.143/12.903 ms

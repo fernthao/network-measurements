@@ -1,0 +1,35 @@
+PING casaevideo.com.br (34.120.54.55) 56(84) bytes of data.
+[1762062084.123069] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=1 ttl=114 time=14.2 ms
+[1762062085.095354] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=2 ttl=114 time=14.0 ms
+[1762062086.096738] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=3 ttl=114 time=14.1 ms
+[1762062087.098014] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=4 ttl=114 time=14.0 ms
+[1762062088.099612] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=5 ttl=114 time=14.2 ms
+[1762062089.101247] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=6 ttl=114 time=14.2 ms
+[1762062090.102677] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=7 ttl=114 time=14.1 ms
+[1762062091.104149] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=8 ttl=114 time=14.1 ms
+[1762062092.105673] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=9 ttl=114 time=14.1 ms
+[1762062093.107178] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=10 ttl=114 time=14.1 ms
+[1762062094.109048] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=11 ttl=114 time=14.4 ms
+[1762062095.110642] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=12 ttl=114 time=14.2 ms
+[1762062096.111981] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=13 ttl=114 time=14.0 ms
+[1762062097.113694] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=14 ttl=114 time=14.3 ms
+[1762062098.115267] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=15 ttl=114 time=14.1 ms
+[1762062099.117907] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=16 ttl=114 time=15.2 ms
+[1762062100.118542] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=17 ttl=114 time=14.3 ms
+[1762062101.120122] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=18 ttl=114 time=14.3 ms
+[1762062102.121590] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=19 ttl=114 time=14.1 ms
+[1762062103.123009] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=20 ttl=114 time=14.0 ms
+[1762062104.128900] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=21 ttl=114 time=18.5 ms
+[1762062105.126268] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=22 ttl=114 time=14.1 ms
+[1762062106.127562] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=23 ttl=114 time=14.0 ms
+[1762062107.129103] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=24 ttl=114 time=14.2 ms
+[1762062108.130749] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=25 ttl=114 time=14.3 ms
+[1762062109.132140] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=26 ttl=114 time=14.1 ms
+[1762062110.133603] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=27 ttl=114 time=14.2 ms
+[1762062111.135183] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=28 ttl=114 time=14.2 ms
+[1762062112.136741] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=29 ttl=114 time=14.3 ms
+[1762062113.138258] 64 bytes from 55.54.120.34.bc.googleusercontent.com (34.120.54.55): icmp_seq=30 ttl=114 time=14.2 ms
+
+--- casaevideo.com.br ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 13.983/14.340/18.469/0.796 ms

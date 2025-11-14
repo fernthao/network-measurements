@@ -1,0 +1,18 @@
+{"content-type":["text/html; charset=utf-8"],
+"server":["openresty"],
+"x-arc-pb-mx-id":["00000000"],
+"x-arc-pb-request-id":["72d7b3d9-13c2-4bb7-96ec-746319666692"],
+"etag":["W/\"135e40-eVTHrsyFazDweDT/GpYCxw3uvgA\""],
+"last-modified":["Thu, 06 Nov 2025 20:26:09 GMT"],
+"x-akamai-transformed":["9 181608 0 pmb=mRUM,2"],
+"cache-control":["private, max-age=60"],
+"expires":["Thu, 06 Nov 2025 20:28:41 GMT"],
+"date":["Thu, 06 Nov 2025 20:27:41 GMT"],
+"server-timing":["cdn-cache; desc=HIT","edge; dur=84","origin; dur=0","ak_p; desc=\"1762460861384_389546467_1159747487_8423_16640_18_75_15\";dur=1"],
+"content-security-policy":["upgrade-insecure-requests"],
+"referrer-policy":["no-referrer-when-downgrade"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["SAMEORIGIN"],
+"x-arc-ttl":["-1"],
+"x-arc-request-id":["0.e3013817.1762460861.4520579f"]
+}

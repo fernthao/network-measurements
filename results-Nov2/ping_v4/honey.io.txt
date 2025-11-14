@@ -1,0 +1,35 @@
+PING honey.io (107.178.251.16) 56(84) bytes of data.
+[1762048184.977777] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=1 ttl=114 time=14.7 ms
+[1762048185.941068] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=2 ttl=114 time=14.9 ms
+[1762048186.941530] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=3 ttl=114 time=14.1 ms
+[1762048187.943048] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=4 ttl=114 time=14.2 ms
+[1762048188.944483] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=5 ttl=114 time=14.1 ms
+[1762048189.946155] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=6 ttl=114 time=14.2 ms
+[1762048190.957053] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=7 ttl=114 time=23.4 ms
+[1762048191.949556] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=8 ttl=114 time=14.1 ms
+[1762048192.952929] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=9 ttl=114 time=16.1 ms
+[1762048193.966656] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=10 ttl=114 time=28.3 ms
+[1762048194.954159] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=11 ttl=114 time=14.2 ms
+[1762048195.955570] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=12 ttl=114 time=14.1 ms
+[1762048196.957183] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=13 ttl=114 time=14.2 ms
+[1762048198.011016] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=14 ttl=114 time=66.4 ms
+[1762048198.976110] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=15 ttl=114 time=30.6 ms
+[1762048199.961530] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=16 ttl=114 time=14.1 ms
+[1762048200.963068] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=17 ttl=114 time=14.1 ms
+[1762048201.982931] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=18 ttl=114 time=32.4 ms
+[1762048202.966202] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=19 ttl=114 time=14.0 ms
+[1762048203.967611] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=20 ttl=114 time=14.1 ms
+[1762048204.990806] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=21 ttl=114 time=35.8 ms
+[1762048205.970110] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=22 ttl=114 time=14.0 ms
+[1762048206.971526] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=23 ttl=114 time=14.1 ms
+[1762048207.972916] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=24 ttl=114 time=14.0 ms
+[1762048208.974300] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=25 ttl=114 time=14.1 ms
+[1762048209.977030] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=26 ttl=114 time=15.4 ms
+[1762048210.976386] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=27 ttl=114 time=14.1 ms
+[1762048211.977745] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=28 ttl=114 time=14.0 ms
+[1762048212.987804] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=29 ttl=114 time=22.9 ms
+[1762048213.981215] 64 bytes from 16.251.178.107.bc.googleusercontent.com (107.178.251.16): icmp_seq=30 ttl=114 time=14.1 ms
+
+--- honey.io ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 13.956/18.961/66.383/10.766 ms

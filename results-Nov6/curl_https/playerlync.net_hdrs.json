@@ -1,0 +1,16 @@
+{"content-type":["text/html"],
+"content-length":["2168"],
+"connection":["keep-alive"],
+"last-modified":["Thu, 18 May 2023 01:49:01 GMT"],
+"x-amz-server-side-encryption":["AES256"],
+"x-amz-version-id":["kth4XYlTbwHqowBEs2Rr902gDFlBNGNE"],
+"accept-ranges":["bytes"],
+"server":["AmazonS3"],
+"date":["Thu, 06 Nov 2025 22:41:19 GMT"],
+"etag":["\"0e868889b8a99935f133f300e593cbe0\""],
+"x-cache":["Hit from cloudfront"],
+"via":["1.1 afd1b400a88cc839b600a3bbf971b382.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P4"],
+"x-amz-cf-id":["qs4xTXSZg0D6JX1KhszG5xdYajvEKEpIZB3a1553n4tsaQtOLV5iLQ=="],
+"age":["1"]
+}

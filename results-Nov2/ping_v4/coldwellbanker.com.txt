@@ -1,0 +1,35 @@
+PING coldwellbanker.com (3.33.168.255) 56(84) bytes of data.
+[1762054486.725554] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=1 ttl=242 time=8.51 ms
+[1762054487.716634] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=2 ttl=242 time=19.9 ms
+[1762054488.724838] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=3 ttl=242 time=25.9 ms
+[1762054489.708484] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=4 ttl=242 time=8.37 ms
+[1762054490.710464] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=5 ttl=242 time=8.45 ms
+[1762054491.712459] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=6 ttl=242 time=8.57 ms
+[1762054492.714238] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=7 ttl=242 time=8.40 ms
+[1762054493.716088] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=8 ttl=242 time=8.53 ms
+[1762054494.718050] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=9 ttl=242 time=8.60 ms
+[1762054495.719957] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=10 ttl=242 time=8.52 ms
+[1762054496.721928] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=11 ttl=242 time=8.51 ms
+[1762054497.723796] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=12 ttl=242 time=8.53 ms
+[1762054498.725314] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=13 ttl=242 time=8.33 ms
+[1762054499.726868] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=14 ttl=242 time=8.36 ms
+[1762054500.737797] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=15 ttl=242 time=17.7 ms
+[1762054501.730298] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=16 ttl=242 time=8.30 ms
+[1762054502.732081] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=17 ttl=242 time=8.50 ms
+[1762054503.735816] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=18 ttl=242 time=10.5 ms
+[1762054504.735408] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=19 ttl=242 time=8.30 ms
+[1762054505.737280] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=20 ttl=242 time=8.60 ms
+[1762054506.739083] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=21 ttl=242 time=8.56 ms
+[1762054507.740309] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=22 ttl=242 time=8.40 ms
+[1762054508.785884] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=23 ttl=242 time=52.3 ms
+[1762054509.750791] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=24 ttl=242 time=15.6 ms
+[1762054510.745532] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=25 ttl=242 time=8.43 ms
+[1762054511.747375] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=26 ttl=242 time=8.56 ms
+[1762054512.752618] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=27 ttl=242 time=12.0 ms
+[1762054513.750028] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=28 ttl=242 time=8.27 ms
+[1762054514.762838] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=29 ttl=242 time=19.5 ms
+[1762054515.798757] 64 bytes from a5e6e5875811b641b.awsglobalaccelerator.com (3.33.168.255): icmp_seq=30 ttl=242 time=53.7 ms
+
+--- coldwellbanker.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 8.266/13.483/53.654/11.419 ms

@@ -1,0 +1,35 @@
+PING entrust.com (104.18.23.106) 56(84) bytes of data.
+[1762458464.836737] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=1 ttl=52 time=79.6 ms
+[1762458465.753024] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=2 ttl=52 time=9.00 ms
+[1762458466.755148] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=3 ttl=52 time=9.71 ms
+[1762458467.778207] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=4 ttl=52 time=31.2 ms
+[1762458468.757427] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=5 ttl=52 time=8.78 ms
+[1762458469.763182] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=6 ttl=52 time=13.3 ms
+[1762458470.760221] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=7 ttl=52 time=8.78 ms
+[1762458471.766202] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=8 ttl=52 time=12.4 ms
+[1762458472.764144] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=9 ttl=52 time=9.32 ms
+[1762458473.766021] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=10 ttl=52 time=9.61 ms
+[1762458474.767235] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=11 ttl=52 time=8.75 ms
+[1762458475.790261] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=12 ttl=52 time=30.6 ms
+[1762458476.770183] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=13 ttl=52 time=8.54 ms
+[1762458477.772443] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=14 ttl=52 time=8.88 ms
+[1762458478.780496] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=15 ttl=52 time=15.3 ms
+[1762458479.788190] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=16 ttl=52 time=21.3 ms
+[1762458480.777155] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=17 ttl=52 time=8.68 ms
+[1762458481.845156] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=18 ttl=52 time=74.6 ms
+[1762458482.783288] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=19 ttl=52 time=10.8 ms
+[1762458483.790140] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=20 ttl=52 time=16.5 ms
+[1762458484.784203] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=21 ttl=52 time=8.71 ms
+[1762458485.822217] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=22 ttl=52 time=44.6 ms
+[1762458486.788741] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=23 ttl=52 time=9.21 ms
+[1762458487.798097] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=24 ttl=52 time=17.0 ms
+[1762458488.799194] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=25 ttl=52 time=16.7 ms
+[1762458489.796295] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=26 ttl=52 time=11.7 ms
+[1762458490.837059] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=27 ttl=52 time=50.4 ms
+[1762458491.812100] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=28 ttl=52 time=24.2 ms
+[1762458492.798122] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=29 ttl=52 time=8.76 ms
+[1762458493.800404] 64 bytes from 104.18.23.106 (104.18.23.106): icmp_seq=30 ttl=52 time=8.89 ms
+
+--- entrust.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 8.539/19.859/79.631/18.561 ms

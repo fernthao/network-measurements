@@ -1,0 +1,1 @@
+traceroute6: fc-zenit.ru: No address associated with hostname

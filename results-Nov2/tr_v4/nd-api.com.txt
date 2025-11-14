@@ -1,0 +1,2 @@
+nd-api.com: No address associated with hostname
+Cannot handle "host" cmdline arg `nd-api.com' on position 1 (argc 6)

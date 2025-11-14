@@ -1,0 +1,5 @@
+PING porkbun.com (44.240.137.208) 56(84) bytes of data.
+
+--- porkbun.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29696ms
+

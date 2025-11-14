@@ -1,0 +1,9 @@
+{"date":["Thu, 06 Nov 2025 20:25:04 GMT"],
+"content-type":["text/html"],
+"server":["cloudflare"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"cf-cache-status":["DYNAMIC"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7WSOrQlkgmkhH0loZ7JYSNN3TXLpyir1Tole9HMduRt1bMY%2FB8%2Fo%2F4W9yH%2BTC%2FH%2FdHym1syb%2BE94BTfMvJHUmOByn2CCUdoMNmO5\"}]}"],
+"cf-ray":["99a7516cfe410293-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

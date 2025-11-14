@@ -1,0 +1,5 @@
+PING encar.com (15.165.21.222) 56(84) bytes of data.
+
+--- encar.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29675ms
+

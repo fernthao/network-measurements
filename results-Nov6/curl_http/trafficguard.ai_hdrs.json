@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 19:10:33 GMT"],
+"content-type":["text/html"],
+"server":["cloudflare"],
+"cf-ray":["99a6e4418d196e89-ORD"],
+"cf-cache-status":["HIT"],
+"age":["145161"],
+"last-modified":["Wed, 05 Nov 2025 02:41:28 GMT"],
+"content-security-policy":["frame-ancestors 'self'"],
+"surrogate-control":["max-age=432000"],
+"surrogate-key":["www.trafficguard.ai 63cfbc0c205c00a3b5aa213e pageId:673afa0e4aa5405d9b01d52f 65c4b5761454f5cfcfe63a7a 659be5d075f30e8564ef83df 64dca2b61bb0399ff86393be"],
+"x-frame-options":["SAMEORIGIN"],
+"x-lambda-id":["d842d94f-4d1b-4571-8c7a-e1dd0b9e76b6"],
+"vary":["accept-encoding"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"set-cookie":["_cfuvid=lBY2ZwNS.Y0eUe4TgxVeWqlwZJAYxA2m9mm8Oudl8Do-1762456233301-0.0.1.1-604800000; path=/; domain=.www.trafficguard.ai; HttpOnly; Secure; SameSite=None"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

@@ -1,0 +1,1 @@
+traceroute6: set.or.th: No address associated with hostname

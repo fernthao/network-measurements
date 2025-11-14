@@ -1,0 +1,2 @@
+amzndns.org: No address associated with hostname
+Cannot handle "host" cmdline arg `amzndns.org' on position 1 (argc 7)

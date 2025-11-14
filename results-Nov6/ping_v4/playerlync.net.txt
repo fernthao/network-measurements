@@ -1,0 +1,35 @@
+PING playerlync.net (3.160.5.60) 56(84) bytes of data.
+[1762468834.708846] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=1 ttl=243 time=9.19 ms
+[1762468835.717579] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=2 ttl=243 time=18.3 ms
+[1762468836.707063] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=3 ttl=243 time=6.06 ms
+[1762468837.712619] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=4 ttl=243 time=10.1 ms
+[1762468838.723441] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=5 ttl=243 time=19.4 ms
+[1762468839.716428] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=6 ttl=243 time=10.6 ms
+[1762468840.715579] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=7 ttl=243 time=7.72 ms
+[1762468841.722610] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=8 ttl=243 time=13.6 ms
+[1762468842.716986] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=9 ttl=243 time=5.90 ms
+[1762468843.718222] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=10 ttl=243 time=5.75 ms
+[1762468844.719477] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=11 ttl=243 time=5.94 ms
+[1762468845.754528] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=12 ttl=243 time=39.7 ms
+[1762468846.722617] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=13 ttl=243 time=5.86 ms
+[1762468847.755688] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=14 ttl=243 time=36.6 ms
+[1762468848.728997] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=15 ttl=243 time=7.85 ms
+[1762468849.761525] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=16 ttl=243 time=39.2 ms
+[1762468850.798523] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=17 ttl=243 time=74.6 ms
+[1762468851.732536] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=18 ttl=243 time=6.58 ms
+[1762468852.758513] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=19 ttl=243 time=30.7 ms
+[1762468853.736415] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=20 ttl=243 time=6.58 ms
+[1762468854.737795] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=21 ttl=243 time=5.94 ms
+[1762468855.761484] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=22 ttl=243 time=28.3 ms
+[1762468856.744362] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=23 ttl=243 time=9.56 ms
+[1762468857.742739] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=24 ttl=243 time=6.02 ms
+[1762468858.750353] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=25 ttl=243 time=12.3 ms
+[1762468859.783790] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=26 ttl=243 time=44.0 ms
+[1762468860.747414] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=27 ttl=243 time=6.31 ms
+[1762468861.749386] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=28 ttl=243 time=6.62 ms
+[1762468862.760630] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=29 ttl=243 time=15.8 ms
+[1762468863.786556] 64 bytes from server-3-160-5-60.cmh68.r.cloudfront.net (3.160.5.60): icmp_seq=30 ttl=243 time=40.5 ms
+
+--- playerlync.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 5.746/17.847/74.571/16.329 ms

@@ -1,0 +1,35 @@
+PING somosbelcorp.com (44.219.214.178) 56(84) bytes of data.
+[1762056142.256289] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=1 ttl=238 time=26.3 ms
+[1762056143.226925] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=2 ttl=238 time=26.3 ms
+[1762056144.228543] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=3 ttl=238 time=26.3 ms
+[1762056145.230287] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=4 ttl=238 time=26.4 ms
+[1762056146.232100] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=5 ttl=238 time=26.4 ms
+[1762056147.233792] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=6 ttl=238 time=26.3 ms
+[1762056148.235161] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=7 ttl=238 time=26.1 ms
+[1762056149.236547] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=8 ttl=238 time=26.1 ms
+[1762056150.238157] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=9 ttl=238 time=26.2 ms
+[1762056151.239487] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=10 ttl=238 time=26.1 ms
+[1762056152.241083] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=11 ttl=238 time=26.3 ms
+[1762056153.242715] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=12 ttl=238 time=26.3 ms
+[1762056154.244208] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=13 ttl=238 time=26.2 ms
+[1762056155.245815] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=14 ttl=238 time=26.2 ms
+[1762056156.247348] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=15 ttl=238 time=26.1 ms
+[1762056157.248358] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=16 ttl=238 time=26.1 ms
+[1762056158.249978] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=17 ttl=238 time=26.3 ms
+[1762056159.251190] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=18 ttl=238 time=26.0 ms
+[1762056160.252181] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=19 ttl=238 time=26.2 ms
+[1762056161.253770] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=20 ttl=238 time=26.1 ms
+[1762056162.255450] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=21 ttl=238 time=26.2 ms
+[1762056163.257288] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=22 ttl=238 time=26.4 ms
+[1762056164.258844] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=23 ttl=238 time=26.3 ms
+[1762056165.260528] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=24 ttl=238 time=26.4 ms
+[1762056166.262316] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=25 ttl=238 time=26.3 ms
+[1762056167.263959] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=26 ttl=238 time=26.2 ms
+[1762056168.265791] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=27 ttl=238 time=26.4 ms
+[1762056169.267602] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=28 ttl=238 time=26.4 ms
+[1762056170.269361] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=29 ttl=238 time=26.3 ms
+[1762056171.271144] 64 bytes from ec2-44-219-214-178.compute-1.amazonaws.com (44.219.214.178): icmp_seq=30 ttl=238 time=26.4 ms
+
+--- somosbelcorp.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 25.984/26.256/26.436/0.110 ms

@@ -1,0 +1,35 @@
+PING bunnings.com.au (20.53.194.10) 56(84) bytes of data.
+[1762047631.500845] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=1 ttl=102 time=191 ms
+[1762047632.466188] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=2 ttl=102 time=188 ms
+[1762047633.467502] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=3 ttl=102 time=188 ms
+[1762047634.468872] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=4 ttl=102 time=188 ms
+[1762047635.470254] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=5 ttl=102 time=188 ms
+[1762047636.471577] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=6 ttl=102 time=188 ms
+[1762047637.472951] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=7 ttl=102 time=188 ms
+[1762047638.488777] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=8 ttl=102 time=203 ms
+[1762047639.487846] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=9 ttl=102 time=200 ms
+[1762047640.477261] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=10 ttl=102 time=188 ms
+[1762047641.478551] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=11 ttl=102 time=188 ms
+[1762047642.480016] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=12 ttl=102 time=188 ms
+[1762047643.496889] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=13 ttl=102 time=204 ms
+[1762047644.483279] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=14 ttl=102 time=188 ms
+[1762047645.484714] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=15 ttl=102 time=188 ms
+[1762047646.486219] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=16 ttl=102 time=188 ms
+[1762047647.502036] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=17 ttl=102 time=203 ms
+[1762047648.489393] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=18 ttl=102 time=188 ms
+[1762047649.490904] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=19 ttl=102 time=188 ms
+[1762047650.492299] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=20 ttl=102 time=188 ms
+[1762047651.513041] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=21 ttl=102 time=207 ms
+[1762047652.504868] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=22 ttl=102 time=198 ms
+[1762047653.497160] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=23 ttl=102 time=188 ms
+[1762047654.498690] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=24 ttl=102 time=188 ms
+[1762047655.499959] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=25 ttl=102 time=188 ms
+[1762047656.500940] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=26 ttl=102 time=188 ms
+[1762047657.502083] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=27 ttl=102 time=188 ms
+[1762047658.503344] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=28 ttl=102 time=188 ms
+[1762047659.504865] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=29 ttl=102 time=188 ms
+[1762047660.524042] 64 bytes from 20.53.194.10 (20.53.194.10): icmp_seq=30 ttl=102 time=206 ms
+
+--- bunnings.com.au ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 187.917/191.669/207.395/6.354 ms

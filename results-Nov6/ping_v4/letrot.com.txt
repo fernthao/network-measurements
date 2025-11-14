@@ -1,0 +1,35 @@
+PING letrot.com (185.12.32.87) 56(84) bytes of data.
+[1762467601.940809] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=1 ttl=46 time=111 ms
+[1762467602.833371] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=2 ttl=46 time=119 ms
+[1762467603.827070] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=3 ttl=46 time=111 ms
+[1762467604.828530] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=4 ttl=46 time=110 ms
+[1762467605.829636] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=5 ttl=46 time=110 ms
+[1762467606.830698] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=6 ttl=46 time=110 ms
+[1762467607.860268] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=7 ttl=46 time=138 ms
+[1762467608.836581] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=8 ttl=46 time=113 ms
+[1762467609.834932] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=9 ttl=46 time=110 ms
+[1762467610.842312] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=10 ttl=46 time=116 ms
+[1762467611.839237] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=11 ttl=46 time=112 ms
+[1762467612.839540] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=12 ttl=46 time=110 ms
+[1762467613.841118] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=13 ttl=46 time=110 ms
+[1762467614.842698] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=14 ttl=46 time=110 ms
+[1762467615.859438] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=15 ttl=46 time=126 ms
+[1762467616.859495] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=16 ttl=46 time=124 ms
+[1762467617.848015] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=17 ttl=46 time=110 ms
+[1762467618.849685] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=18 ttl=46 time=110 ms
+[1762467619.852461] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=19 ttl=46 time=112 ms
+[1762467620.854532] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=20 ttl=46 time=113 ms
+[1762467621.854048] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=21 ttl=46 time=110 ms
+[1762467622.864417] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=22 ttl=46 time=119 ms
+[1762467623.856844] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=23 ttl=46 time=110 ms
+[1762467624.859446] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=24 ttl=46 time=111 ms
+[1762467625.860070] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=25 ttl=46 time=110 ms
+[1762467626.862517] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=26 ttl=46 time=111 ms
+[1762467627.909421] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=27 ttl=46 time=157 ms
+[1762467628.866476] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=28 ttl=46 time=112 ms
+[1762467629.866074] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=29 ttl=46 time=110 ms
+[1762467630.893543] 64 bytes from 185.12.32.87 (185.12.32.87): icmp_seq=30 ttl=46 time=136 ms
+
+--- letrot.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 110.030/115.772/156.659/10.544 ms

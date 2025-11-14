@@ -1,0 +1,1 @@
+traceroute6: nic.team: No address associated with hostname

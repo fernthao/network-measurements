@@ -1,0 +1,5 @@
+PING birmingham.ac.uk (147.188.217.187) 56(84) bytes of data.
+
+--- birmingham.ac.uk ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29677ms
+

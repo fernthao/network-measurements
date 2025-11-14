@@ -1,0 +1,35 @@
+PING cern.ch (188.184.77.250) 56(84) bytes of data.
+[1762046093.763331] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=1 ttl=44 time=94.4 ms
+[1762046094.655898] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=2 ttl=44 time=94.2 ms
+[1762046095.657295] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=3 ttl=44 time=94.1 ms
+[1762046096.658955] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=4 ttl=44 time=94.3 ms
+[1762046097.660341] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=5 ttl=44 time=94.1 ms
+[1762046098.662035] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=6 ttl=44 time=94.3 ms
+[1762046099.663396] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=7 ttl=44 time=94.1 ms
+[1762046100.664805] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=8 ttl=44 time=94.2 ms
+[1762046101.666266] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=9 ttl=44 time=94.2 ms
+[1762046102.667866] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=10 ttl=44 time=94.2 ms
+[1762046103.669309] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=11 ttl=44 time=94.1 ms
+[1762046104.671017] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=12 ttl=44 time=94.3 ms
+[1762046105.672697] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=13 ttl=44 time=94.3 ms
+[1762046106.674599] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=14 ttl=44 time=94.6 ms
+[1762046107.676544] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=15 ttl=44 time=94.4 ms
+[1762046108.678150] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=16 ttl=44 time=94.3 ms
+[1762046109.679845] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=17 ttl=44 time=94.3 ms
+[1762046110.681536] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=18 ttl=44 time=94.3 ms
+[1762046111.682861] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=19 ttl=44 time=94.6 ms
+[1762046112.684174] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=20 ttl=44 time=94.0 ms
+[1762046113.685690] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=21 ttl=44 time=94.3 ms
+[1762046114.687268] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=22 ttl=44 time=94.2 ms
+[1762046115.688993] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=23 ttl=44 time=94.4 ms
+[1762046116.690724] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=24 ttl=44 time=94.3 ms
+[1762046117.692357] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=25 ttl=44 time=94.2 ms
+[1762046118.693901] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=26 ttl=44 time=94.3 ms
+[1762046119.695444] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=27 ttl=44 time=94.3 ms
+[1762046120.696755] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=28 ttl=44 time=94.0 ms
+[1762046121.698482] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=29 ttl=44 time=94.3 ms
+[1762046122.700127] 64 bytes from lbaas-73ae2b4e-5554-441e-b8e3-8d558b25f161.cern.ch (188.184.77.250): icmp_seq=30 ttl=44 time=94.3 ms
+
+--- cern.ch ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 94.018/94.265/94.602/0.133 ms

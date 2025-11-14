@@ -1,0 +1,2 @@
+garmincdn.com: No address associated with hostname
+Cannot handle "host" cmdline arg `garmincdn.com' on position 1 (argc 6)

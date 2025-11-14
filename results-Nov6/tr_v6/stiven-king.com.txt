@@ -1,0 +1,1 @@
+traceroute6: stiven-king.com: No address associated with hostname

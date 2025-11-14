@@ -1,0 +1,5 @@
+PING doxo.com (18.205.98.15) 56(84) bytes of data.
+
+--- doxo.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29687ms
+

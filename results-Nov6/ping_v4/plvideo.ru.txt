@@ -1,0 +1,35 @@
+PING plvideo.ru (5.188.179.88) 56(84) bytes of data.
+[1762464487.919840] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=1 ttl=43 time=175 ms
+[1762464488.757582] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=2 ttl=43 time=193 ms
+[1762464489.718512] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=3 ttl=43 time=152 ms
+[1762464490.715620] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=4 ttl=43 time=148 ms
+[1762464491.714511] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=5 ttl=43 time=146 ms
+[1762464492.703664] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=6 ttl=43 time=134 ms
+[1762464493.698509] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=7 ttl=43 time=128 ms
+[1762464494.732730] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=8 ttl=43 time=160 ms
+[1762464495.749718] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=9 ttl=43 time=176 ms
+[1762464496.714686] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=10 ttl=43 time=139 ms
+[1762464497.722589] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=11 ttl=43 time=146 ms
+[1762464498.733759] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=12 ttl=43 time=155 ms
+[1762464499.734639] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=13 ttl=43 time=155 ms
+[1762464500.773723] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=14 ttl=43 time=192 ms
+[1762464501.734418] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=15 ttl=43 time=152 ms
+[1762464502.714577] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=16 ttl=43 time=130 ms
+[1762464503.712728] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=17 ttl=43 time=127 ms
+[1762464504.715504] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=18 ttl=43 time=128 ms
+[1762464505.722733] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=19 ttl=43 time=134 ms
+[1762464506.753671] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=20 ttl=43 time=164 ms
+[1762464507.748726] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=21 ttl=43 time=157 ms
+[1762464508.719637] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=22 ttl=43 time=127 ms
+[1762464509.737657] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=23 ttl=43 time=143 ms
+[1762464510.722628] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=24 ttl=43 time=127 ms
+[1762464511.724781] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=25 ttl=43 time=127 ms
+[1762464512.771560] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=26 ttl=43 time=173 ms
+[1762464513.727471] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=27 ttl=43 time=127 ms
+[1762464514.751767] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=28 ttl=43 time=149 ms
+[1762464515.754614] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=29 ttl=43 time=151 ms
+[1762464516.780620] 64 bytes from 5.188.179.88 (5.188.179.88): icmp_seq=30 ttl=43 time=175 ms
+
+--- plvideo.ru ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 126.645/149.474/192.751/19.303 ms

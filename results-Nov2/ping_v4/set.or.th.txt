@@ -1,0 +1,34 @@
+PING set.or.th (45.60.48.141) 56(84) bytes of data.
+[1762056853.654097] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=1 ttl=46 time=56.3 ms
+[1762056854.642111] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=2 ttl=46 time=57.7 ms
+[1762056855.663963] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=3 ttl=46 time=77.5 ms
+[1762056856.645479] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=4 ttl=46 time=57.1 ms
+[1762056857.647107] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=5 ttl=46 time=57.2 ms
+[1762056858.651959] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=6 ttl=46 time=60.1 ms
+[1762056859.649142] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=7 ttl=46 time=55.9 ms
+[1762056860.650580] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=8 ttl=46 time=56.1 ms
+[1762056861.657985] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=9 ttl=46 time=62.0 ms
+[1762056862.653354] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=10 ttl=46 time=56.1 ms
+[1762056863.654844] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=11 ttl=46 time=56.1 ms
+[1762056865.672372] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=13 ttl=46 time=56.2 ms
+[1762056866.673905] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=14 ttl=46 time=56.2 ms
+[1762056867.675555] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=15 ttl=46 time=56.3 ms
+[1762056868.693549] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=16 ttl=46 time=72.5 ms
+[1762056869.679066] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=17 ttl=46 time=56.2 ms
+[1762056870.680881] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=18 ttl=46 time=56.4 ms
+[1762056871.682322] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=19 ttl=46 time=56.1 ms
+[1762056872.683777] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=20 ttl=46 time=56.1 ms
+[1762056873.685383] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=21 ttl=46 time=56.2 ms
+[1762056874.687265] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=22 ttl=46 time=56.5 ms
+[1762056875.689221] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=23 ttl=46 time=56.5 ms
+[1762056876.691193] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=24 ttl=46 time=56.9 ms
+[1762056877.694046] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=25 ttl=46 time=58.4 ms
+[1762056878.693599] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=26 ttl=46 time=56.2 ms
+[1762056879.695058] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=27 ttl=46 time=56.0 ms
+[1762056880.696901] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=28 ttl=46 time=56.5 ms
+[1762056881.697678] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=29 ttl=46 time=56.3 ms
+[1762056882.699079] 64 bytes from 45.60.48.141 (45.60.48.141): icmp_seq=30 ttl=46 time=56.1 ms
+
+--- set.or.th ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29061ms
+rtt min/avg/max/mdev = 55.878/58.053/77.452/4.832 ms

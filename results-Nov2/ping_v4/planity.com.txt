@@ -1,0 +1,35 @@
+PING planity.com (52.223.53.203) 56(84) bytes of data.
+[1762057431.271431] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=1 ttl=244 time=8.11 ms
+[1762057432.249731] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=2 ttl=244 time=8.00 ms
+[1762057433.250966] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=3 ttl=244 time=7.86 ms
+[1762057434.252155] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=4 ttl=244 time=7.95 ms
+[1762057435.257713] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=5 ttl=244 time=12.3 ms
+[1762057436.254768] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=6 ttl=244 time=7.78 ms
+[1762057437.257081] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=7 ttl=244 time=8.04 ms
+[1762057438.258099] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=8 ttl=244 time=7.84 ms
+[1762057439.260269] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=9 ttl=244 time=7.93 ms
+[1762057440.261546] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=10 ttl=244 time=7.89 ms
+[1762057441.262820] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=11 ttl=244 time=8.02 ms
+[1762057442.270648] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=12 ttl=244 time=14.5 ms
+[1762057443.267764] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=13 ttl=244 time=9.83 ms
+[1762057444.268033] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=14 ttl=244 time=8.00 ms
+[1762057445.269207] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=15 ttl=244 time=7.93 ms
+[1762057446.270389] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=16 ttl=244 time=7.91 ms
+[1762057447.275590] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=17 ttl=244 time=11.8 ms
+[1762057448.273880] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=18 ttl=244 time=7.96 ms
+[1762057449.275240] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=19 ttl=244 time=8.06 ms
+[1762057450.276736] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=20 ttl=244 time=8.19 ms
+[1762057451.277956] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=21 ttl=244 time=7.94 ms
+[1762057452.279115] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=22 ttl=244 time=7.86 ms
+[1762057453.280334] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=23 ttl=244 time=7.89 ms
+[1762057454.306713] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=24 ttl=244 time=33.1 ms
+[1762057455.283059] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=25 ttl=244 time=8.05 ms
+[1762057456.284249] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=26 ttl=244 time=7.89 ms
+[1762057457.285492] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=27 ttl=244 time=7.91 ms
+[1762057458.286694] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=28 ttl=244 time=7.89 ms
+[1762057459.287814] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=29 ttl=244 time=8.13 ms
+[1762057460.289108] 64 bytes from aac3fde1e70d827ee.awsglobalaccelerator.com (52.223.53.203): icmp_seq=30 ttl=244 time=7.99 ms
+
+--- planity.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 7.783/9.350/33.089/4.667 ms

@@ -1,0 +1,1 @@
+ping: qwtag.com: No address associated with hostname

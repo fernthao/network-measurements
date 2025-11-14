@@ -1,0 +1,1 @@
+traceroute6: healthdirect.gov.au: No address associated with hostname

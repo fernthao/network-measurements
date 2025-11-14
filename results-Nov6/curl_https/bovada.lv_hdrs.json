@@ -1,0 +1,15 @@
+{"date":["Thu, 06 Nov 2025 19:09:52 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"etag":["W/\"en|||v:0|lgn:0|dt:d|os:ns|cntry:US|cur:USD|jn:0|rt:o|pb:0|control|Thu,-06-Nov-2025-18:21:03-GMT\""],
+"referrer-policy":["strict-origin"],
+"cache-control":["public, max-age=0, s-maxage=60, stale-while-revalidate=172800, stale-if-error=0"],
+"x-override-cache-control":["true"],
+"set-cookie":["VISITED=true;domain=.bovada.lv;expires=Sun, 04 Nov 2035 19:09:50 GMT;path=/;Secure;SameSite=Lax","LANG=en;domain=.bovada.lv;path=/;Secure;SameSite=Lax","Device-Type=Desktop|false;expires=Sun, 04 Nov 2035 19:09:50 GMT;path=/;Domain=.bovada.lv;Secure;SameSite=Lax","variant=v:0|lgn:0|dt:d|os:ns|cntry:US|cur:USD|jn:0|rt:o|pb:0;expires=Sun, 04 Nov 2035 19:09:50 GMT;path=/;Domain=.bovada.lv;Secure;SameSite=Lax","AB=control;Secure;SameSite=Lax","TS01890ddd=014b5d5d078f414e020fb70849a3e5cb7ee45594dbd74ca0c2803cdf8bc13b0eb528f2be681e2fc2662a60235081c8837ddef705688fd8a2d6f19129cd55a06b0b21576c139c66576e859f81c4a44bf27a22c94a7a1f3335b7b8c75faf944378a35e19bf3b111f41b2af27ae24ad7c360812d59429319681ba08841be07ecbc24248a0617a; Path=/; Domain=.bovada.lv"],
+"accept-ranges":["bytes"],
+"age":["2"],
+"x-ws-request-id":["690cf280_PS-IAD-04Vwx35_33641-18969"],
+"server":["PWS/8.3.1.0.8"],
+"via":["0.0 PS-IAD-04Vwx35:3 (W)"],
+"strict-transport-security":["max-age=16070400"],
+"x-px":["ht PS-IAD-04Vwx35IAD"]
+}

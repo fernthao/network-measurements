@@ -1,0 +1,35 @@
+PING vavadacvvf.com (172.67.222.11) 56(84) bytes of data.
+[1762456505.235930] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=1 ttl=52 time=9.03 ms
+[1762456506.225594] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=2 ttl=52 time=10.4 ms
+[1762456507.225677] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=3 ttl=52 time=8.72 ms
+[1762456508.227967] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=4 ttl=52 time=8.90 ms
+[1762456509.229039] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=5 ttl=52 time=8.78 ms
+[1762456510.230929] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=6 ttl=52 time=8.62 ms
+[1762456511.249646] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=7 ttl=52 time=25.4 ms
+[1762456512.234896] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=8 ttl=52 time=8.95 ms
+[1762456513.236122] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=9 ttl=52 time=8.92 ms
+[1762456514.315634] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=10 ttl=52 time=87.2 ms
+[1762456515.238730] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=11 ttl=52 time=8.80 ms
+[1762456516.256677] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=12 ttl=52 time=24.6 ms
+[1762456517.259580] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=13 ttl=52 time=25.7 ms
+[1762456518.271465] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=14 ttl=52 time=35.6 ms
+[1762456519.251396] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=15 ttl=52 time=13.8 ms
+[1762456520.280642] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=16 ttl=52 time=41.0 ms
+[1762456521.250377] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=17 ttl=52 time=9.53 ms
+[1762456522.298520] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=18 ttl=52 time=55.9 ms
+[1762456523.254550] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=19 ttl=52 time=10.7 ms
+[1762456524.254588] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=20 ttl=52 time=8.72 ms
+[1762456525.280613] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=21 ttl=52 time=32.7 ms
+[1762456526.258646] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=22 ttl=52 time=8.72 ms
+[1762456527.302484] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=23 ttl=52 time=50.6 ms
+[1762456528.273548] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=24 ttl=52 time=19.8 ms
+[1762456529.293715] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=25 ttl=52 time=37.8 ms
+[1762456530.269623] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=26 ttl=52 time=11.7 ms
+[1762456531.269000] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=27 ttl=52 time=9.04 ms
+[1762456532.275464] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=28 ttl=52 time=14.2 ms
+[1762456533.299760] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=29 ttl=52 time=37.0 ms
+[1762456534.272808] 64 bytes from 172.67.222.11 (172.67.222.11): icmp_seq=30 ttl=52 time=8.76 ms
+
+--- vavadacvvf.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 8.617/21.645/87.174/18.361 ms

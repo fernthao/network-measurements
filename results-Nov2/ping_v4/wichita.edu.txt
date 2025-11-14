@@ -1,0 +1,35 @@
+PING wichita.edu (45.60.108.78) 56(84) bytes of data.
+[1762061775.122738] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=1 ttl=51 time=30.2 ms
+[1762061776.108982] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=2 ttl=51 time=29.9 ms
+[1762061777.110239] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=3 ttl=51 time=29.9 ms
+[1762061778.111520] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=4 ttl=51 time=29.9 ms
+[1762061779.117942] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=5 ttl=51 time=35.0 ms
+[1762061780.114954] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=6 ttl=51 time=30.7 ms
+[1762061781.116190] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=7 ttl=51 time=29.9 ms
+[1762061782.117699] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=8 ttl=51 time=30.2 ms
+[1762061783.118979] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=9 ttl=51 time=30.0 ms
+[1762061784.120340] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=10 ttl=51 time=30.0 ms
+[1762061785.121734] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=11 ttl=51 time=30.1 ms
+[1762061786.123165] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=12 ttl=51 time=30.0 ms
+[1762061787.129808] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=13 ttl=51 time=35.2 ms
+[1762061788.126284] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=14 ttl=51 time=30.1 ms
+[1762061789.127557] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=15 ttl=51 time=29.9 ms
+[1762061790.128892] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=16 ttl=51 time=29.9 ms
+[1762061791.130252] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=17 ttl=51 time=30.0 ms
+[1762061792.131972] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=18 ttl=51 time=30.3 ms
+[1762061793.133372] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=19 ttl=51 time=30.1 ms
+[1762061794.135000] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=20 ttl=51 time=30.3 ms
+[1762061795.136250] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=21 ttl=51 time=30.0 ms
+[1762061796.137648] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=22 ttl=51 time=30.0 ms
+[1762061797.139887] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=23 ttl=51 time=30.9 ms
+[1762061798.140223] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=24 ttl=51 time=30.0 ms
+[1762061799.141396] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=25 ttl=51 time=29.9 ms
+[1762061800.142228] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=26 ttl=51 time=30.0 ms
+[1762061801.143827] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=27 ttl=51 time=30.2 ms
+[1762061802.145266] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=28 ttl=51 time=30.0 ms
+[1762061803.150882] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=29 ttl=51 time=34.2 ms
+[1762061804.149865] 64 bytes from 45.60.108.78 (45.60.108.78): icmp_seq=30 ttl=51 time=31.7 ms
+
+--- wichita.edu ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 29.852/30.621/35.222/1.450 ms

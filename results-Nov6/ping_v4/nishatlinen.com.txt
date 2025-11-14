@@ -1,0 +1,35 @@
+PING nishatlinen.com (23.227.38.32) 56(84) bytes of data.
+[1762455122.391213] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=1 ttl=52 time=8.85 ms
+[1762455123.379309] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=2 ttl=52 time=8.76 ms
+[1762455124.388050] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=3 ttl=52 time=15.8 ms
+[1762455125.386307] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=4 ttl=52 time=11.8 ms
+[1762455126.429042] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=5 ttl=52 time=53.4 ms
+[1762455127.418141] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=6 ttl=52 time=40.8 ms
+[1762455128.400061] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=7 ttl=52 time=21.6 ms
+[1762455129.390245] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=8 ttl=52 time=9.78 ms
+[1762455130.391025] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=9 ttl=52 time=9.17 ms
+[1762455131.492284] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=10 ttl=52 time=109 ms
+[1762455132.408100] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=11 ttl=52 time=23.8 ms
+[1762455133.394155] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=12 ttl=52 time=8.64 ms
+[1762455134.413135] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=13 ttl=52 time=25.7 ms
+[1762455135.407039] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=14 ttl=52 time=17.7 ms
+[1762455136.405030] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=15 ttl=52 time=13.6 ms
+[1762455137.443230] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=16 ttl=52 time=49.8 ms
+[1762455138.403635] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=17 ttl=52 time=9.04 ms
+[1762455139.404875] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=18 ttl=52 time=8.87 ms
+[1762455140.406183] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=19 ttl=52 time=8.92 ms
+[1762455141.408023] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=20 ttl=52 time=9.43 ms
+[1762455142.411094] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=21 ttl=52 time=10.7 ms
+[1762455143.417274] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=22 ttl=52 time=14.7 ms
+[1762455144.413569] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=23 ttl=52 time=8.88 ms
+[1762455145.420015] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=24 ttl=52 time=14.1 ms
+[1762455146.416126] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=25 ttl=52 time=8.81 ms
+[1762455147.427965] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=26 ttl=52 time=18.5 ms
+[1762455148.432130] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=27 ttl=52 time=20.9 ms
+[1762455149.421979] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=28 ttl=52 time=9.58 ms
+[1762455150.423141] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=29 ttl=52 time=8.94 ms
+[1762455151.424085] 64 bytes from myshopify.com (23.227.38.32): icmp_seq=30 ttl=52 time=8.74 ms
+
+--- nishatlinen.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 8.635/19.601/108.891/20.291 ms

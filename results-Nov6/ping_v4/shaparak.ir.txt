@@ -1,0 +1,5 @@
+PING shaparak.ir (185.167.73.34) 56(84) bytes of data.
+
+--- shaparak.ir ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29695ms
+

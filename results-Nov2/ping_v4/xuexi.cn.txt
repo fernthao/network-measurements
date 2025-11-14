@@ -1,0 +1,35 @@
+PING xuexi.cn.w.alikunlun.com (180.163.44.90) 56(84) bytes of data.
+[1762052000.665443] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=1 ttl=14 time=201 ms
+[1762052001.455238] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=2 ttl=14 time=204 ms
+[1762052002.458218] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=3 ttl=14 time=206 ms
+[1762052003.457318] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=4 ttl=14 time=204 ms
+[1762052004.455652] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=5 ttl=14 time=201 ms
+[1762052005.459552] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=6 ttl=14 time=204 ms
+[1762052006.458870] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=7 ttl=14 time=201 ms
+[1762052007.462115] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=8 ttl=14 time=203 ms
+[1762052008.461259] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=9 ttl=14 time=201 ms
+[1762052009.464136] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=10 ttl=14 time=203 ms
+[1762052010.466645] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=11 ttl=14 time=203 ms
+[1762052011.465955] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=12 ttl=14 time=201 ms
+[1762052012.469836] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=13 ttl=14 time=204 ms
+[1762052013.468819] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=14 ttl=14 time=201 ms
+[1762052014.470224] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=15 ttl=14 time=201 ms
+[1762052015.471372] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=16 ttl=14 time=201 ms
+[1762052016.497983] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=17 ttl=14 time=226 ms
+[1762052017.474228] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=18 ttl=14 time=201 ms
+[1762052018.475532] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=19 ttl=14 time=201 ms
+[1762052019.480203] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=20 ttl=14 time=205 ms
+[1762052020.478358] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=21 ttl=14 time=201 ms
+[1762052021.482133] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=22 ttl=14 time=204 ms
+[1762052022.481154] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=23 ttl=14 time=201 ms
+[1762052023.482428] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=24 ttl=14 time=201 ms
+[1762052024.486376] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=25 ttl=14 time=204 ms
+[1762052025.484738] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=26 ttl=14 time=201 ms
+[1762052026.488918] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=27 ttl=14 time=204 ms
+[1762052027.487111] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=28 ttl=14 time=201 ms
+[1762052028.488304] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=29 ttl=14 time=201 ms
+[1762052029.491824] 64 bytes from 180.163.44.90 (180.163.44.90): icmp_seq=30 ttl=14 time=203 ms
+
+--- xuexi.cn.w.alikunlun.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29038ms
+rtt min/avg/max/mdev = 200.903/203.147/226.497/4.561 ms

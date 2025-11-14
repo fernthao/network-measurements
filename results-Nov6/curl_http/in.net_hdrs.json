@@ -1,0 +1,11 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 16:31:20 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"vary":["Accept-Encoding"],
+"expires":["Thu, 19 Nov 1981 08:52:00 GMT"],
+"cache-control":["no-store, no-cache, must-revalidate, post-check=0, pre-check=0"],
+"pragma":["no-cache"],
+"set-cookie":["PHPSESSID=aee837f02fcc9bfcd12c94c4ce0c80d1; path=/"]
+}

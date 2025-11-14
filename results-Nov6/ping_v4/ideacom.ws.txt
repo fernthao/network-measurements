@@ -1,0 +1,35 @@
+PING ideacom.ws (89.42.231.152) 56(84) bytes of data.
+[1762465219.505628] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=1 ttl=46 time=91.8 ms
+[1762465220.313694] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=2 ttl=46 time=114 ms
+[1762465221.299732] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=3 ttl=46 time=98.6 ms
+[1762465222.304646] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=4 ttl=46 time=102 ms
+[1762465223.302493] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=5 ttl=46 time=97.6 ms
+[1762465224.298670] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=6 ttl=46 time=91.8 ms
+[1762465225.303501] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=7 ttl=46 time=95.5 ms
+[1762465226.360684] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=8 ttl=46 time=151 ms
+[1762465227.302761] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=9 ttl=46 time=91.8 ms
+[1762465228.324646] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=10 ttl=46 time=112 ms
+[1762465229.336701] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=11 ttl=46 time=123 ms
+[1762465230.312633] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=12 ttl=46 time=97.6 ms
+[1762465231.327729] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=13 ttl=46 time=111 ms
+[1762465232.309721] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=14 ttl=46 time=91.6 ms
+[1762465233.364680] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=15 ttl=46 time=145 ms
+[1762465234.314569] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=16 ttl=46 time=92.5 ms
+[1762465235.352612] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=17 ttl=46 time=129 ms
+[1762465236.322591] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=18 ttl=46 time=96.7 ms
+[1762465237.323580] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=19 ttl=46 time=96.7 ms
+[1762465238.325725] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=20 ttl=46 time=96.7 ms
+[1762465239.322000] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=21 ttl=46 time=91.9 ms
+[1762465240.357582] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=22 ttl=46 time=126 ms
+[1762465241.344586] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=23 ttl=46 time=112 ms
+[1762465242.329669] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=24 ttl=46 time=94.7 ms
+[1762465243.327864] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=25 ttl=46 time=91.8 ms
+[1762465244.336561] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=26 ttl=46 time=99.3 ms
+[1762465245.429699] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=27 ttl=46 time=191 ms
+[1762465246.398644] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=28 ttl=46 time=159 ms
+[1762465247.372573] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=29 ttl=46 time=131 ms
+[1762465248.359633] 64 bytes from 89.42.231.152 (89.42.231.152): icmp_seq=30 ttl=46 time=116 ms
+
+--- ideacom.ws ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 91.572/111.231/190.747/23.718 ms

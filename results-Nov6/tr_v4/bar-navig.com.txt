@@ -1,0 +1,2 @@
+bar-navig.com: No address associated with hostname
+Cannot handle "host" cmdline arg `bar-navig.com' on position 1 (argc 6)

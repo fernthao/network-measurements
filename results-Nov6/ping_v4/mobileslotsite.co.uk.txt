@@ -1,0 +1,35 @@
+PING mobileslotsite.co.uk (104.21.77.235) 56(84) bytes of data.
+[1762464991.934108] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=1 ttl=52 time=8.15 ms
+[1762464992.927772] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=2 ttl=52 time=15.3 ms
+[1762464993.951705] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=3 ttl=52 time=37.5 ms
+[1762464994.925443] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=4 ttl=52 time=9.57 ms
+[1762464995.925934] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=5 ttl=52 time=8.11 ms
+[1762464996.927342] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=6 ttl=52 time=8.06 ms
+[1762464997.928869] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=7 ttl=52 time=8.15 ms
+[1762464998.930326] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=8 ttl=52 time=8.21 ms
+[1762464999.931955] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=9 ttl=52 time=8.27 ms
+[1762465000.937587] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=10 ttl=52 time=12.3 ms
+[1762465001.935539] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=11 ttl=52 time=8.60 ms
+[1762465002.937171] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=12 ttl=52 time=8.28 ms
+[1762465004.010624] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=13 ttl=52 time=80.1 ms
+[1762465004.943704] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=14 ttl=52 time=12.7 ms
+[1762465005.954584] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=15 ttl=52 time=22.3 ms
+[1762465006.999825] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=16 ttl=52 time=65.8 ms
+[1762465007.946687] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=17 ttl=52 time=11.4 ms
+[1762465008.977720] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=18 ttl=52 time=40.6 ms
+[1762465009.954486] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=19 ttl=52 time=15.5 ms
+[1762465010.949090] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=20 ttl=52 time=8.21 ms
+[1762465011.950583] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=21 ttl=52 time=8.09 ms
+[1762465012.963582] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=22 ttl=52 time=19.6 ms
+[1762465013.954614] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=23 ttl=52 time=8.67 ms
+[1762465014.956572] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=24 ttl=52 time=8.53 ms
+[1762465016.020802] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=25 ttl=52 time=70.9 ms
+[1762465016.958320] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=26 ttl=52 time=8.12 ms
+[1762465017.960596] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=27 ttl=52 time=8.85 ms
+[1762465018.961093] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=28 ttl=52 time=8.14 ms
+[1762465019.972465] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=29 ttl=52 time=18.0 ms
+[1762465020.971463] 64 bytes from 104.21.77.235 (104.21.77.235): icmp_seq=30 ttl=52 time=15.7 ms
+
+--- mobileslotsite.co.uk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.062/19.054/80.148/19.517 ms

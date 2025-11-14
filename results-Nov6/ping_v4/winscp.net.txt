@@ -1,0 +1,35 @@
+PING winscp.net (88.198.21.111) 56(84) bytes of data.
+[1762455263.106550] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=1 ttl=47 time=120 ms
+[1762455263.997049] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=2 ttl=47 time=131 ms
+[1762455265.047062] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=3 ttl=47 time=180 ms
+[1762455265.999142] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=4 ttl=47 time=131 ms
+[1762455266.988889] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=5 ttl=47 time=120 ms
+[1762455267.991015] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=6 ttl=47 time=120 ms
+[1762455268.994107] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=7 ttl=47 time=122 ms
+[1762455269.992696] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=8 ttl=47 time=119 ms
+[1762455270.998037] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=9 ttl=47 time=123 ms
+[1762455271.995798] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=10 ttl=47 time=120 ms
+[1762455273.004237] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=11 ttl=47 time=126 ms
+[1762455274.133066] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=12 ttl=47 time=255 ms
+[1762455275.070061] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=13 ttl=47 time=191 ms
+[1762455275.998812] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=14 ttl=47 time=120 ms
+[1762455277.000676] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=15 ttl=47 time=120 ms
+[1762455278.001360] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=16 ttl=47 time=119 ms
+[1762455279.031056] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=17 ttl=47 time=148 ms
+[1762455280.002890] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=18 ttl=47 time=120 ms
+[1762455281.003596] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=19 ttl=47 time=120 ms
+[1762455282.004475] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=20 ttl=47 time=120 ms
+[1762455283.005411] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=21 ttl=47 time=120 ms
+[1762455284.008009] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=22 ttl=47 time=121 ms
+[1762455285.008036] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=23 ttl=47 time=121 ms
+[1762455286.011088] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=24 ttl=47 time=124 ms
+[1762455287.008094] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=25 ttl=47 time=120 ms
+[1762455288.024883] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=26 ttl=47 time=136 ms
+[1762455289.011983] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=27 ttl=47 time=122 ms
+[1762455290.013092] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=28 ttl=47 time=123 ms
+[1762455291.010001] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=29 ttl=47 time=120 ms
+[1762455292.011069] 64 bytes from teamforge.net (88.198.21.111): icmp_seq=30 ttl=47 time=120 ms
+
+--- winscp.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29026ms
+rtt min/avg/max/mdev = 119.486/131.628/254.628/28.319 ms

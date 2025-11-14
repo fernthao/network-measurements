@@ -1,0 +1,35 @@
+PING novaposhta.ua (34.128.190.243) 56(84) bytes of data.
+[1762058702.321223] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=1 ttl=114 time=14.5 ms
+[1762058703.294691] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=2 ttl=114 time=14.2 ms
+[1762058704.296068] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=3 ttl=114 time=14.1 ms
+[1762058705.297648] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=4 ttl=114 time=14.1 ms
+[1762058706.299250] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=5 ttl=114 time=14.2 ms
+[1762058707.300811] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=6 ttl=114 time=14.1 ms
+[1762058708.302117] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=7 ttl=114 time=13.9 ms
+[1762058709.303775] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=8 ttl=114 time=14.3 ms
+[1762058710.305154] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=9 ttl=114 time=14.2 ms
+[1762058711.306439] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=10 ttl=114 time=14.0 ms
+[1762058712.307828] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=11 ttl=114 time=14.0 ms
+[1762058713.309098] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=12 ttl=114 time=14.0 ms
+[1762058714.309581] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=13 ttl=114 time=14.2 ms
+[1762058715.311131] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=14 ttl=114 time=14.2 ms
+[1762058716.312744] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=15 ttl=114 time=14.2 ms
+[1762058717.314507] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=16 ttl=114 time=14.3 ms
+[1762058718.315957] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=17 ttl=114 time=14.0 ms
+[1762058719.317505] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=18 ttl=114 time=14.2 ms
+[1762058720.332972] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=19 ttl=114 time=28.1 ms
+[1762058721.320605] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=20 ttl=114 time=14.3 ms
+[1762058722.322100] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=21 ttl=114 time=14.1 ms
+[1762058723.327809] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=22 ttl=114 time=18.3 ms
+[1762058724.325675] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=23 ttl=114 time=14.6 ms
+[1762058725.327411] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=24 ttl=114 time=14.2 ms
+[1762058726.329124] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=25 ttl=114 time=14.4 ms
+[1762058727.330486] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=26 ttl=114 time=14.1 ms
+[1762058728.332170] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=27 ttl=114 time=14.3 ms
+[1762058729.333788] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=28 ttl=114 time=14.2 ms
+[1762058730.337836] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=29 ttl=114 time=16.7 ms
+[1762058731.337552] 64 bytes from 243.190.128.34.bc.googleusercontent.com (34.128.190.243): icmp_seq=30 ttl=114 time=14.3 ms
+
+--- novaposhta.ua ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 13.882/14.884/28.084/2.599 ms

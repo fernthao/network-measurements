@@ -1,0 +1,5 @@
+PING wiley.com (63.97.118.67) 56(84) bytes of data.
+
+--- wiley.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29698ms
+

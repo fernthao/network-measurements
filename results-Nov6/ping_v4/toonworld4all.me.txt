@@ -1,0 +1,35 @@
+PING toonworld4all.me (172.67.129.69) 56(84) bytes of data.
+[1762461654.651872] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=1 ttl=52 time=9.09 ms
+[1762461655.639124] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=2 ttl=52 time=8.87 ms
+[1762461656.651172] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=3 ttl=52 time=19.7 ms
+[1762461657.642417] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=4 ttl=52 time=8.81 ms
+[1762461658.643421] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=5 ttl=52 time=8.81 ms
+[1762461659.645668] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=6 ttl=52 time=8.91 ms
+[1762461660.661696] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=7 ttl=52 time=23.6 ms
+[1762461661.652659] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=8 ttl=52 time=12.6 ms
+[1762461662.656695] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=9 ttl=52 time=14.7 ms
+[1762461663.652852] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=10 ttl=52 time=8.80 ms
+[1762461664.688515] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=11 ttl=52 time=42.3 ms
+[1762461665.700585] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=12 ttl=52 time=52.8 ms
+[1762461666.658459] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=13 ttl=52 time=8.85 ms
+[1762461667.686781] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=14 ttl=52 time=35.8 ms
+[1762461668.660763] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=15 ttl=52 time=8.72 ms
+[1762461669.674716] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=16 ttl=52 time=20.5 ms
+[1762461670.675652] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=17 ttl=52 time=19.5 ms
+[1762461671.666739] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=18 ttl=52 time=8.68 ms
+[1762461672.669019] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=19 ttl=52 time=9.03 ms
+[1762461673.699574] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=20 ttl=52 time=38.2 ms
+[1762461674.671795] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=21 ttl=52 time=8.94 ms
+[1762461675.674544] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=22 ttl=52 time=10.4 ms
+[1762461676.674800] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=23 ttl=52 time=8.91 ms
+[1762461677.702675] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=24 ttl=52 time=35.6 ms
+[1762461678.701597] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=25 ttl=52 time=32.7 ms
+[1762461679.702679] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=26 ttl=52 time=31.8 ms
+[1762461680.682657] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=27 ttl=52 time=9.65 ms
+[1762461681.685897] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=28 ttl=52 time=10.8 ms
+[1762461682.687717] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=29 ttl=52 time=11.5 ms
+[1762461683.686791] 64 bytes from 172.67.129.69 (172.67.129.69): icmp_seq=30 ttl=52 time=8.77 ms
+
+--- toonworld4all.me ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 8.681/17.907/52.782/12.423 ms

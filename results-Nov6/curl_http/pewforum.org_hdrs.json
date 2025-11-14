@@ -1,0 +1,14 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 21:34:59 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"x-elasticpress-query":["true"],
+"x-hacker":["If you're reading this, you should visit https://join.a8c.com/viphacker and apply to join the fun, mention this header."],
+"x-powered-by":["WordPress VIP <https://wpvip.com>"],
+"host-header":["a9130478a60e5f9135f765b23f26593b"],
+"link":["<https://www.pewresearch.org/wp-json/>; rel=\"https://api.w.org/\"","<https://www.pewresearch.org/wp-json/wp/v2/categories/24>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\""],
+"cache-control":["private"],
+"accept-ranges":["bytes"],
+"x-cache":["STALE"],
+"x-rq":["mdw2 181 253 80"],
+"strict-transport-security":["max-age=31536000;includeSubdomains;preload"]
+}

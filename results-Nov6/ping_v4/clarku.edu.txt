@@ -1,0 +1,35 @@
+PING clarku.edu (52.20.87.7) 56(84) bytes of data.
+[1762464945.930041] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=1 ttl=50 time=19.9 ms
+[1762464946.901219] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=2 ttl=50 time=19.9 ms
+[1762464947.903526] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=3 ttl=50 time=19.9 ms
+[1762464948.904751] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=4 ttl=50 time=19.9 ms
+[1762464949.905999] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=5 ttl=50 time=19.9 ms
+[1762464950.907304] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=6 ttl=50 time=20.0 ms
+[1762464951.908587] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=7 ttl=50 time=19.8 ms
+[1762464952.909757] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=8 ttl=50 time=19.7 ms
+[1762464953.910915] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=9 ttl=50 time=19.7 ms
+[1762464954.912090] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=10 ttl=50 time=19.8 ms
+[1762464955.913276] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=11 ttl=50 time=19.8 ms
+[1762464956.914383] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=12 ttl=50 time=19.9 ms
+[1762464957.915416] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=13 ttl=50 time=19.7 ms
+[1762464958.916803] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=14 ttl=50 time=19.9 ms
+[1762464959.918540] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=15 ttl=50 time=20.5 ms
+[1762464960.919837] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=16 ttl=50 time=19.9 ms
+[1762464961.920965] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=17 ttl=50 time=19.9 ms
+[1762464962.923052] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=18 ttl=50 time=19.7 ms
+[1762464963.925023] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=19 ttl=50 time=19.7 ms
+[1762464964.927059] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=20 ttl=50 time=19.7 ms
+[1762464965.929151] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=21 ttl=50 time=19.8 ms
+[1762464966.930322] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=22 ttl=50 time=19.8 ms
+[1762464967.931646] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=23 ttl=50 time=20.0 ms
+[1762464968.933204] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=24 ttl=50 time=20.1 ms
+[1762464969.934174] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=25 ttl=50 time=19.8 ms
+[1762464970.936198] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=26 ttl=50 time=19.8 ms
+[1762464971.938234] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=27 ttl=50 time=19.7 ms
+[1762464972.940476] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=28 ttl=50 time=19.9 ms
+[1762464973.941527] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=29 ttl=50 time=19.8 ms
+[1762464974.943848] 64 bytes from ec2-52-20-87-7.compute-1.amazonaws.com (52.20.87.7): icmp_seq=30 ttl=50 time=19.9 ms
+
+--- clarku.edu ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 19.650/19.860/20.464/0.154 ms

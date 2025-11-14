@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 15:51:58 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"cf-ray":["99a5c15bdf5be80c-ORD"],
+"vary":["Accept-Encoding","User-Agent"],
+"strict-transport-security":["max-age=31536000; includeSubDomains; preload"],
+"x-frame-options":["SAMEORIGIN"],
+"content-security-policy":["frame-ancestors 'self'"],
+"set-cookie":["cookie_accept_v2=%7B%22e%22%3A1%2C%22f%22%3A1%2C%22t%22%3A1%2C%22a%22%3A1%7D; expires=Fri, 06 Nov 2026 15:51:58 GMT; Max-Age=31536000; path=/; domain=.xhamster.com","recs_show_time=1762444318; expires=Thu, 06 Nov 2025 16:06:58 GMT; Max-Age=900; path=/; domain=.xhamster.com","moments_listing_ad_offset=1; expires=Fri, 06 Nov 2026 15:51:58 GMT; Max-Age=31536000; path=/; domain=.xhamster.com","_cfg=146ae859d32aaba8ba0aa836948c9848; expires=Sat, 06 Dec 2025 15:51:58 GMT; Max-Age=2592000; path=/; domain=.xhamster.com; secure; HttpOnly; SameSite=Lax"],
+"cf-cache-status":["DYNAMIC"],
+"report-to":["{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=Ga6C4JPCdRURg0V5rjR8CYhkQETdadg3%2FItjqzsLCSje%2FLB6GJpAwZaBie%2B4OHIK06OcF6ZTHsu9XtjcJUBfqTAlZdSFsurd6f72LMg3K%2FL4iVQFAQgnS5YhgWFA5w%3D%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}"],
+"nel":["{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}"],
+"server":["cloudflare"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

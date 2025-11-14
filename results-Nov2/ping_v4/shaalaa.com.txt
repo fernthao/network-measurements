@@ -1,0 +1,35 @@
+PING shaalaa.com (104.26.13.31) 56(84) bytes of data.
+[1762045269.431489] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=1 ttl=52 time=8.16 ms
+[1762045270.421739] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=2 ttl=52 time=9.97 ms
+[1762045271.460652] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=3 ttl=52 time=47.5 ms
+[1762045272.446640] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=4 ttl=52 time=31.7 ms
+[1762045273.425012] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=5 ttl=52 time=8.11 ms
+[1762045274.449630] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=6 ttl=52 time=31.3 ms
+[1762045275.499673] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=7 ttl=52 time=79.6 ms
+[1762045276.429940] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=8 ttl=52 time=8.02 ms
+[1762045277.431418] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=9 ttl=52 time=8.18 ms
+[1762045278.432823] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=10 ttl=52 time=8.11 ms
+[1762045279.434112] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=11 ttl=52 time=8.08 ms
+[1762045280.438530] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=12 ttl=52 time=11.1 ms
+[1762045281.436798] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=13 ttl=52 time=8.00 ms
+[1762045282.438552] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=14 ttl=52 time=8.50 ms
+[1762045283.492767] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=15 ttl=52 time=60.9 ms
+[1762045284.440962] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=16 ttl=52 time=7.99 ms
+[1762045285.442296] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=17 ttl=52 time=8.02 ms
+[1762045286.443717] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=18 ttl=52 time=8.12 ms
+[1762045287.445311] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=19 ttl=52 time=8.22 ms
+[1762045288.463835] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=20 ttl=52 time=25.2 ms
+[1762045289.461644] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=21 ttl=52 time=21.5 ms
+[1762045290.452668] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=22 ttl=52 time=10.8 ms
+[1762045291.460591] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=23 ttl=52 time=16.6 ms
+[1762045292.453847] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=24 ttl=52 time=7.92 ms
+[1762045293.455143] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=25 ttl=52 time=7.99 ms
+[1762045294.456852] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=26 ttl=52 time=8.38 ms
+[1762045295.466708] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=27 ttl=52 time=16.5 ms
+[1762045296.472754] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=28 ttl=52 time=20.7 ms
+[1762045297.462266] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=29 ttl=52 time=8.21 ms
+[1762045298.463690] 64 bytes from 104.26.13.31 (104.26.13.31): icmp_seq=30 ttl=52 time=8.16 ms
+
+--- shaalaa.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 7.920/17.382/79.599/17.078 ms

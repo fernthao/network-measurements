@@ -1,0 +1,1 @@
+ping: wsssec.com: No address associated with hostname

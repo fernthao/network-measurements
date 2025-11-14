@@ -1,0 +1,1 @@
+traceroute6: easycounter.com: No address associated with hostname

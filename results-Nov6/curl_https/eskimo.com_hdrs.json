@@ -1,0 +1,15 @@
+{"strict-transport-security":["max-age=63072000;"],
+"x-xss-protection":["1;mode=block"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"vary":["User-Agent,Accept-Encoding"],
+"last-modified":["Thu, 06 Nov 2025 20:47:37 GMT"],
+"accept-ranges":["bytes"],
+"content-length":["58674"],
+"cache-control":["max-age=0, no-cache, no-store, must-revalidate"],
+"pragma":["no-cache"],
+"expires":["Mon, 29 Oct 1923 20:30:00 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"date":["Thu, 06 Nov 2025 21:33:28 GMT"],
+"server":["Apache"]
+}

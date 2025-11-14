@@ -1,0 +1,12 @@
+{"content-type":["text/html; charset=utf-8"],
+"pragma":["no-cache"],
+"strict-transport-security":["max-age=7776000; includeSubDomains; preload"],
+"link":["</assets/fonts/proximanova-extrabold-webfont.woff2>; rel=preload; as=font; crossorigin; type=\"font/woff2\", </assets/fonts/proximanova-regular-webfont.woff2>; rel=preload; as=font; crossorigin; type=\"font/woff2\", </assets/fonts/proximanova-bold-webfont.woff2>; rel=preload; as=font; crossorigin; type=\"font/woff2\", </assets/fonts/proximanova-semibold-webfont.woff2>; rel=preload; as=font; crossorigin; type=\"font/woff2\", </assets/shared-images/logos/wbir.png>; rel=preload; as=image, </assets/shared-images/backgrounds/diag-5x5-blue-2x.png>; rel=preload; as=image"],
+"x-frame-options":["SAMEORIGIN","SAMEORIGIN"],
+"x-powered-by":["ASP.NET"],
+"cache-control":["max-age=144"],
+"expires":["Thu, 06 Nov 2025 22:31:10 GMT"],
+"date":["Thu, 06 Nov 2025 22:28:46 GMT"],
+"x-content-type-options":["nosniff"],
+"x-xss-protection":["1; mode=block"]
+}

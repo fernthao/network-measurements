@@ -1,0 +1,35 @@
+PING asoview.com (108.156.184.16) 56(84) bytes of data.
+[1762058576.323128] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=1 ttl=243 time=5.90 ms
+[1762058577.321039] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=2 ttl=243 time=17.2 ms
+[1762058578.315933] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=3 ttl=243 time=10.5 ms
+[1762058579.321595] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=4 ttl=243 time=14.4 ms
+[1762058580.314762] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=5 ttl=243 time=5.87 ms
+[1762058581.316833] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=6 ttl=243 time=6.68 ms
+[1762058582.318083] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=7 ttl=243 time=5.93 ms
+[1762058583.360774] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=8 ttl=243 time=47.3 ms
+[1762058584.338758] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=9 ttl=243 time=24.5 ms
+[1762058585.321883] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=10 ttl=243 time=5.83 ms
+[1762058586.323342] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=11 ttl=243 time=6.02 ms
+[1762058587.324677] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=12 ttl=243 time=6.07 ms
+[1762058588.325968] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=13 ttl=243 time=5.87 ms
+[1762058589.327593] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=14 ttl=243 time=6.18 ms
+[1762058590.328768] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=15 ttl=243 time=5.84 ms
+[1762058591.330895] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=16 ttl=243 time=6.64 ms
+[1762058592.332129] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=17 ttl=243 time=6.02 ms
+[1762058593.333596] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=18 ttl=243 time=6.10 ms
+[1762058594.335076] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=19 ttl=243 time=5.92 ms
+[1762058595.354927] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=20 ttl=243 time=24.5 ms
+[1762058596.338165] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=21 ttl=243 time=6.04 ms
+[1762058597.339426] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=22 ttl=243 time=5.96 ms
+[1762058598.340780] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=23 ttl=243 time=5.97 ms
+[1762058599.342154] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=24 ttl=243 time=6.14 ms
+[1762058600.355571] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=25 ttl=243 time=18.1 ms
+[1762058601.349812] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=26 ttl=243 time=10.9 ms
+[1762058602.346091] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=27 ttl=243 time=5.93 ms
+[1762058603.347267] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=28 ttl=243 time=5.88 ms
+[1762058604.350405] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=29 ttl=243 time=7.86 ms
+[1762058605.349925] 64 bytes from server-108-156-184-16.cmh68.r.cloudfront.net (108.156.184.16): icmp_seq=30 ttl=243 time=6.09 ms
+
+--- asoview.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 5.826/10.067/47.292/8.720 ms

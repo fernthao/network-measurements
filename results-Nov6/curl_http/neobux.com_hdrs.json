@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 22:17:35 GMT"],
+"content-type":["text/html"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"cache-control":["private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"],
+"expires":["Thu, 01 Jan 1970 00:00:01 GMT"],
+"referrer-policy":["same-origin"],
+"x-frame-options":["SAMEORIGIN"],
+"speculation-rules":["\"/cdn-cgi/speculation\""],
+"server":["cloudflare"],
+"set-cookie":["__cf_bm=uua2bc21_lRcJipnodLh_3y5h6W9U7ed0ogQKv7d.xQ-1762467455.4626348-1.0.1.1-yHwtTG0n5si2.mBHXHCebL7YYzfS8.9Ab49g8vDy84XbZ8d1FIzionXq1s8Xw_g82NdP.nUC3hjGsXPSV7v11ZYNQv9B9wCUxd5nOh3qTTv7F0uv4BSBw5ZnjstarEfz; HttpOnly; Path=/; Domain=neobux.com; Expires=Thu, 06 Nov 2025 22:47:35 GMT"],
+"cf-ray":["99a7f63ca8a1e24a-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

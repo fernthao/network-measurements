@@ -1,0 +1,35 @@
+PING citizensadvice.org.uk (3.170.131.108) 56(84) bytes of data.
+[1762052713.969813] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=1 ttl=243 time=6.21 ms
+[1762052714.956074] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=2 ttl=243 time=5.97 ms
+[1762052715.957139] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=3 ttl=243 time=5.79 ms
+[1762052716.959186] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=4 ttl=243 time=5.83 ms
+[1762052717.961460] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=5 ttl=243 time=5.96 ms
+[1762052718.969848] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=6 ttl=243 time=13.0 ms
+[1762052719.964195] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=7 ttl=243 time=6.05 ms
+[1762052720.966130] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=8 ttl=243 time=6.59 ms
+[1762052721.967341] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=9 ttl=243 time=5.91 ms
+[1762052722.968732] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=10 ttl=243 time=6.09 ms
+[1762052723.970076] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=11 ttl=243 time=5.99 ms
+[1762052724.971290] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=12 ttl=243 time=5.99 ms
+[1762052725.972616] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=13 ttl=243 time=6.02 ms
+[1762052726.973699] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=14 ttl=243 time=5.84 ms
+[1762052727.976052] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=15 ttl=243 time=6.05 ms
+[1762052728.977349] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=16 ttl=243 time=5.98 ms
+[1762052729.978557] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=17 ttl=243 time=5.88 ms
+[1762052730.979900] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=18 ttl=243 time=6.05 ms
+[1762052731.982909] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=19 ttl=243 time=7.65 ms
+[1762052732.983336] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=20 ttl=243 time=6.13 ms
+[1762052733.984697] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=21 ttl=243 time=6.04 ms
+[1762052734.986052] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=22 ttl=243 time=6.03 ms
+[1762052735.987375] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=23 ttl=243 time=6.01 ms
+[1762052736.988691] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=24 ttl=243 time=5.99 ms
+[1762052737.992844] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=25 ttl=243 time=8.92 ms
+[1762052738.991056] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=26 ttl=243 time=5.99 ms
+[1762052739.992414] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=27 ttl=243 time=6.06 ms
+[1762052740.993767] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=28 ttl=243 time=6.08 ms
+[1762052741.995228] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=29 ttl=243 time=6.15 ms
+[1762052742.996272] 64 bytes from server-3-170-131-108.cmh68.r.cloudfront.net (3.170.131.108): icmp_seq=30 ttl=243 time=5.74 ms
+
+--- citizensadvice.org.uk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 5.744/6.399/13.010/1.369 ms

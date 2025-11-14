@@ -1,0 +1,2 @@
+govdnr.ru: Temporary failure in name resolution
+Cannot handle "host" cmdline arg `govdnr.ru' on position 1 (argc 6)

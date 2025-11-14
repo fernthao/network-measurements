@@ -1,0 +1,35 @@
+PING vergleich.org (52.29.26.17) 56(84) bytes of data.
+[1762468231.915523] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=1 ttl=45 time=126 ms
+[1762468232.841502] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=2 ttl=45 time=105 ms
+[1762468233.841436] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=3 ttl=45 time=103 ms
+[1762468234.844482] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=4 ttl=45 time=104 ms
+[1762468235.849638] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=5 ttl=45 time=107 ms
+[1762468236.859572] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=6 ttl=45 time=116 ms
+[1762468237.858589] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=7 ttl=45 time=113 ms
+[1762468238.850703] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=8 ttl=45 time=103 ms
+[1762468239.850870] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=9 ttl=45 time=103 ms
+[1762468240.857578] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=10 ttl=45 time=107 ms
+[1762468241.854567] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=11 ttl=45 time=103 ms
+[1762468242.861408] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=12 ttl=45 time=108 ms
+[1762468243.889428] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=13 ttl=45 time=134 ms
+[1762468244.860746] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=14 ttl=45 time=103 ms
+[1762468245.861844] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=15 ttl=45 time=103 ms
+[1762468246.864003] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=16 ttl=45 time=103 ms
+[1762468247.864946] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=17 ttl=45 time=103 ms
+[1762468248.867039] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=18 ttl=45 time=103 ms
+[1762468249.868082] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=19 ttl=45 time=103 ms
+[1762468250.869015] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=20 ttl=45 time=103 ms
+[1762468251.908630] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=21 ttl=45 time=140 ms
+[1762468252.872614] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=22 ttl=45 time=103 ms
+[1762468253.875302] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=23 ttl=45 time=103 ms
+[1762468254.876339] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=24 ttl=45 time=103 ms
+[1762468255.877431] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=25 ttl=45 time=103 ms
+[1762468256.878641] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=26 ttl=45 time=103 ms
+[1762468257.879578] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=27 ttl=45 time=103 ms
+[1762468258.881561] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=28 ttl=45 time=103 ms
+[1762468259.883535] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=29 ttl=45 time=103 ms
+[1762468260.885486] 64 bytes from ec2-52-29-26-17.eu-central-1.compute.amazonaws.com (52.29.26.17): icmp_seq=30 ttl=45 time=103 ms
+
+--- vergleich.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 102.578/107.126/140.313/9.424 ms

@@ -1,0 +1,35 @@
+PING citizensadvice.org.uk (3.170.131.73) 56(84) bytes of data.
+[1762455451.010103] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=1 ttl=244 time=5.89 ms
+[1762455452.009566] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=2 ttl=244 time=6.03 ms
+[1762455453.010957] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=3 ttl=244 time=6.01 ms
+[1762455454.012145] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=4 ttl=244 time=5.90 ms
+[1762455455.055168] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=5 ttl=244 time=47.6 ms
+[1762455456.026082] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=6 ttl=244 time=16.5 ms
+[1762455457.068164] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=7 ttl=244 time=56.6 ms
+[1762455458.033564] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=8 ttl=244 time=20.1 ms
+[1762455459.020824] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=9 ttl=244 time=5.81 ms
+[1762455460.022166] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=10 ttl=244 time=5.88 ms
+[1762455461.023286] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=11 ttl=244 time=5.86 ms
+[1762455462.024516] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=12 ttl=244 time=5.91 ms
+[1762455463.029017] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=13 ttl=244 time=9.10 ms
+[1762455464.074255] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=14 ttl=244 time=52.8 ms
+[1762455465.028880] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=15 ttl=244 time=6.35 ms
+[1762455466.030085] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=16 ttl=244 time=5.76 ms
+[1762455467.062059] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=17 ttl=244 time=36.6 ms
+[1762455468.037071] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=18 ttl=244 time=9.70 ms
+[1762455469.035295] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=19 ttl=244 time=5.90 ms
+[1762455470.037194] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=20 ttl=244 time=6.47 ms
+[1762455471.067127] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=21 ttl=244 time=34.6 ms
+[1762455472.040293] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=22 ttl=244 time=5.80 ms
+[1762455473.049099] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=23 ttl=244 time=13.3 ms
+[1762455474.043391] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=24 ttl=244 time=5.90 ms
+[1762455475.062151] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=25 ttl=244 time=23.4 ms
+[1762455476.046355] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=26 ttl=244 time=5.77 ms
+[1762455477.082141] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=27 ttl=244 time=40.3 ms
+[1762455478.049455] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=28 ttl=244 time=5.91 ms
+[1762455479.057080] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=29 ttl=244 time=12.2 ms
+[1762455480.072001] 64 bytes from server-3-170-131-73.cmh68.r.cloudfront.net (3.170.131.73): icmp_seq=30 ttl=244 time=25.6 ms
+
+--- citizensadvice.org.uk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 5.757/16.452/56.622/15.540 ms

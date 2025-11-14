@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 22:32:42 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"x-dns-prefetch-control":["off"],
+"expect-ct":["max-age=0"],
+"x-frame-options":["SAMEORIGIN"],
+"x-download-options":["noopen"],
+"x-content-type-options":["nosniff"],
+"x-permitted-cross-domain-policies":["none"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"x-xss-protection":["0"],
+"cache-control":["no-cache, max-age=0, must-revalidate, no-store"],
+"vary":["Accept-Encoding"],
+"cf-cache-status":["DYNAMIC"],
+"server":["cloudflare"],
+"set-cookie":["TRACKER_20210813=true; SameSite=None; Secure; Path=/; Max-Age=94608000; Expires=Sun, 05 Nov 2028 22:32:42 GMT","FGB_ID=246fe024-2484-4ac1-8366-d4982d2de44d; SameSite=None; Secure; Path=/; Max-Age=94608000; Expires=Sun, 05 Nov 2028 22:32:42 GMT","sameSite=lax; Path=/; Max-Age=94608000; Expires=Sun, 05 Nov 2028 22:32:42 GMT","GEO_HASH=*; SameSite=None; Secure; Path=/; Max-Age=1800; Expires=Thu, 06 Nov 2025 23:02:42 GMT","TRACKING_PROPS=j%3A%7B%22geoHash%22%3Anull%2C%22user_id%22%3Anull%2C%22user_email%22%3Anull%2C%22user_name%22%3Anull%2C%22device%22%3A%22bot%22%7D; SameSite=None; Secure; Path=/; Max-Age=2592000; Expires=Sat, 06 Dec 2025 22:32:42 GMT","_csrf=0jDuI4KRa9Sw8JmYIi3W8gEB; Path=/"],
+"cf-ray":["99a80c5fd851e802-ORD"]
+}

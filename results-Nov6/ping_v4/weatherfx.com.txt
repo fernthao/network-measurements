@@ -1,0 +1,5 @@
+PING weatherfx.com (3.220.186.215) 56(84) bytes of data.
+
+--- weatherfx.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29678ms
+

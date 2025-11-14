@@ -1,0 +1,18 @@
+{"date":["Thu, 06 Nov 2025 20:23:40 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"server":["Apache"],
+"cache-control":["max-age=0, private, must-revalidate"],
+"vary":["Accept,Accept-Encoding,User-Agent"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"x-permitted-cross-domain-policies":["none"],
+"x-xss-protection":["0","0"],
+"x-request-id":["9efc160e-7b68-4cf5-bf2c-54dc86f0a50c"],
+"link":["</css/top.css?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=style; nopush,</js/swiper/swiper.min.css?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=style; nopush,</css/slick-theme.css?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=style; nopush,</css/slick.css?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=style; nopush,</css/layout.css?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=style; nopush,</js/fancybox/jquery.fancybox.min.css?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=style; nopush,</js/jquery.js?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=script; nopush,</js/common.js?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=script; nopush,</js/swiper/swiper.min.js?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=script; nopush,</js/slick.min.js?df649b73f762fb6e1120df6dc7d38bec5baf2ac9>; rel=preload; as=script; nopush"],
+"x-frame-options":["SAMEORIGIN"],
+"x-content-type-options":["nosniff"],
+"set-cookie":["_bsp_lt_pro_general_sid=73cd7977e028c42bf19fe69e8aaacc11; path=/; expires=Fri, 07 Nov 2025 08:23:40 GMT; secure; httponly"],
+"etag":["W/\"6d8bbbf1368289d64d064e66d9b80029\""],
+"status":["200 OK"]
+}

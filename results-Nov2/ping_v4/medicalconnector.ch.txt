@@ -1,0 +1,35 @@
+PING medicalconnector.ch (217.26.52.26) 56(84) bytes of data.
+[1762046135.604324] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=1 ttl=49 time=170 ms
+[1762046136.346544] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=2 ttl=49 time=101 ms
+[1762046137.348007] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=3 ttl=49 time=101 ms
+[1762046138.351838] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=4 ttl=49 time=104 ms
+[1762046139.466898] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=5 ttl=49 time=217 ms
+[1762046140.352103] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=6 ttl=49 time=101 ms
+[1762046141.353421] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=7 ttl=49 time=101 ms
+[1762046142.354858] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=8 ttl=49 time=101 ms
+[1762046143.360779] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=9 ttl=49 time=106 ms
+[1762046144.446890] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=10 ttl=49 time=190 ms
+[1762046145.377610] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=11 ttl=49 time=120 ms
+[1762046146.369852] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=12 ttl=49 time=110 ms
+[1762046147.414928] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=13 ttl=49 time=154 ms
+[1762046148.379876] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=14 ttl=49 time=117 ms
+[1762046149.370852] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=15 ttl=49 time=106 ms
+[1762046150.407197] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=16 ttl=49 time=140 ms
+[1762046151.409519] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=17 ttl=49 time=141 ms
+[1762046152.371208] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=18 ttl=49 time=101 ms
+[1762046153.423567] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=19 ttl=49 time=152 ms
+[1762046154.379771] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=20 ttl=49 time=107 ms
+[1762046155.387711] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=21 ttl=49 time=114 ms
+[1762046156.387715] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=22 ttl=49 time=112 ms
+[1762046157.378906] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=23 ttl=49 time=102 ms
+[1762046158.419729] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=24 ttl=49 time=142 ms
+[1762046159.381265] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=25 ttl=49 time=101 ms
+[1762046160.435850] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=26 ttl=49 time=154 ms
+[1762046161.422761] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=27 ttl=49 time=140 ms
+[1762046162.386385] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=28 ttl=49 time=101 ms
+[1762046163.387777] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=29 ttl=49 time=101 ms
+[1762046164.395776] 64 bytes from sl47.web.hostpoint.ch (217.26.52.26): icmp_seq=30 ttl=49 time=108 ms
+
+--- medicalconnector.ch ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 101.066/123.727/216.802/29.491 ms

@@ -1,0 +1,35 @@
+PING kottke.org (104.21.36.86) 56(84) bytes of data.
+[1762058274.178632] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=1 ttl=52 time=8.94 ms
+[1762058275.164905] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=2 ttl=52 time=8.71 ms
+[1762058276.167169] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=3 ttl=52 time=8.82 ms
+[1762058277.168297] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=4 ttl=52 time=8.76 ms
+[1762058278.170462] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=5 ttl=52 time=8.85 ms
+[1762058279.171759] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=6 ttl=52 time=8.90 ms
+[1762058280.174914] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=7 ttl=52 time=10.7 ms
+[1762058281.174081] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=8 ttl=52 time=8.84 ms
+[1762058282.175590] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=9 ttl=52 time=9.07 ms
+[1762058283.176734] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=10 ttl=52 time=8.91 ms
+[1762058284.178004] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=11 ttl=52 time=8.84 ms
+[1762058285.179765] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=12 ttl=52 time=9.28 ms
+[1762058286.201832] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=13 ttl=52 time=29.7 ms
+[1762058287.183071] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=14 ttl=52 time=8.84 ms
+[1762058288.186623] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=15 ttl=52 time=11.2 ms
+[1762058289.185852] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=16 ttl=52 time=8.78 ms
+[1762058290.187036] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=17 ttl=52 time=8.97 ms
+[1762058291.188153] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=18 ttl=52 time=8.88 ms
+[1762058292.189599] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=19 ttl=52 time=9.05 ms
+[1762058293.190798] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=20 ttl=52 time=8.87 ms
+[1762058294.192121] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=21 ttl=52 time=8.90 ms
+[1762058295.193507] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=22 ttl=52 time=9.02 ms
+[1762058296.196664] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=23 ttl=52 time=10.8 ms
+[1762058297.196973] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=24 ttl=52 time=8.88 ms
+[1762058298.198217] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=25 ttl=52 time=8.86 ms
+[1762058299.199176] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=26 ttl=52 time=8.72 ms
+[1762058300.201065] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=27 ttl=52 time=8.61 ms
+[1762058301.203117] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=28 ttl=52 time=8.73 ms
+[1762058302.233801] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=29 ttl=52 time=37.3 ms
+[1762058303.206871] 64 bytes from 104.21.36.86 (104.21.36.86): icmp_seq=30 ttl=52 time=8.70 ms
+
+--- kottke.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 8.607/10.710/37.266/6.190 ms

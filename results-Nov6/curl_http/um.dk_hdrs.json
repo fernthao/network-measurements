@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 22:14:27 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"cache-control":["no-cache, no-store"],
+"pragma":["no-cache"],
+"expires":["-1"],
+"vary":["Accept-Encoding"],
+"server":["cloudflare"],
+"access-control-allow-methods":["GET, PUT, POST, DELETE, OPTIONS"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"x-frame-options":["SAMEORIGIN"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["ASP.NET_SessionId=fyej0otowehxuzm1vt2je3v1; HttpOnly; SameSite=Lax; Secure; Path=/","ADC_SESSION=!EP1cdyNbFEsLaVRP1SkhujfhAdBHb4U4ncoQhdwYDVaRFAMtj75eOD9m+ucIev9rOXB4YrM86UvL3behbDe6DFIQaVnb7onF02PWFkaTWA==; HttpOnly; Secure; Path=/"],
+"cf-ray":["99a7f1a4cdc19123-ORD"]
+}

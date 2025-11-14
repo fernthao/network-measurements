@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 18:22:14 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"server":["cloudflare"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"vary":["accept-encoding"],
+"x-served-by":["postheaven.net"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vulFOl7fOaaBITdvclewpt36F%2FhfjLeFYo2KbsA2hcL3yeSONCJmnNEjrmM%2Bwvc4jHuheD%2BAckZCgrdJU4Z0nxYebpSsE1Lpyp1WhXff\"}]}"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["wfu=MTc2MjQ1MzMzNHxXdm9HdjMtSURkMmItQzhDRTl2eEhYeGt2ek8tN1RkZVEtYzhQdG9QSkZ2OGcwb0F8EvcWstI4X5sqijQ-_KEXNmdHt3cIl2Frnus3GLPoLXk=; HttpOnly; Secure; Path=/; Max-Age=15552000; Expires=Tue, 05 May 2026 18:22:14 GMT"],
+"cf-ray":["99a69d7daae50293-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

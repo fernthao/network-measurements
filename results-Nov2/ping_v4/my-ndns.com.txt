@@ -1,0 +1,1 @@
+ping: my-ndns.com: No address associated with hostname

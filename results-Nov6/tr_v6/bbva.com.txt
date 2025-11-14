@@ -1,0 +1,1 @@
+traceroute6: bbva.com: No address associated with hostname

@@ -1,0 +1,35 @@
+PING coralproject.net (192.0.66.133) 56(84) bytes of data.
+[1762057806.829962] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=1 ttl=51 time=15.1 ms
+[1762057807.812283] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=2 ttl=51 time=15.0 ms
+[1762057808.813674] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=3 ttl=51 time=15.0 ms
+[1762057809.814857] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=4 ttl=51 time=14.9 ms
+[1762057810.816048] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=5 ttl=51 time=14.9 ms
+[1762057811.817103] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=6 ttl=51 time=14.9 ms
+[1762057812.818452] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=7 ttl=51 time=15.0 ms
+[1762057813.819621] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=8 ttl=51 time=14.9 ms
+[1762057814.820890] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=9 ttl=51 time=14.9 ms
+[1762057815.825786] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=10 ttl=51 time=18.6 ms
+[1762057816.823902] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=11 ttl=51 time=14.8 ms
+[1762057817.825224] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=12 ttl=51 time=15.0 ms
+[1762057818.826526] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=13 ttl=51 time=14.9 ms
+[1762057819.828068] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=14 ttl=51 time=15.1 ms
+[1762057820.829419] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=15 ttl=51 time=15.1 ms
+[1762057821.830662] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=16 ttl=51 time=15.0 ms
+[1762057822.832068] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=17 ttl=51 time=15.1 ms
+[1762057823.833624] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=18 ttl=51 time=15.2 ms
+[1762057824.834817] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=19 ttl=51 time=14.9 ms
+[1762057825.836106] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=20 ttl=51 time=14.9 ms
+[1762057826.837871] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=21 ttl=51 time=15.3 ms
+[1762057827.839481] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=22 ttl=51 time=15.2 ms
+[1762057828.840729] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=23 ttl=51 time=14.9 ms
+[1762057829.874888] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=24 ttl=51 time=47.8 ms
+[1762057830.843303] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=25 ttl=51 time=15.0 ms
+[1762057831.844707] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=26 ttl=51 time=15.0 ms
+[1762057832.846288] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=27 ttl=51 time=15.2 ms
+[1762057833.850901] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=28 ttl=51 time=18.2 ms
+[1762057834.849854] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=29 ttl=51 time=15.5 ms
+[1762057835.851398] 64 bytes from 192.0.66.133 (192.0.66.133): icmp_seq=30 ttl=51 time=15.1 ms
+
+--- coralproject.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 14.823/16.344/47.764/5.896 ms

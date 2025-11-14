@@ -1,0 +1,16 @@
+{"date":["Thu, 06 Nov 2025 21:31:18 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"cf-ray":["99a7b272ec7f1d01-ORD"],
+"vary":["Accept-Encoding","Accept-Encoding","Accept-Encoding","Accept-Encoding,Cookie"],
+"p3p":["CP=\"NOI ADM DEV COM NAV OUR STP\""],
+"last-modified":["Tue, 04 Nov 2025 11:52:25 GMT"],
+"x-powered-by":["WP Engine"],
+"x-cacheable":["SHORT"],
+"cache-control":["max-age=600, must-revalidate"],
+"x-cache":["HIT: 14"],
+"x-cache-group":["normal"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["__cf_bm=at2Ab47ZdFsX_82F8fJA3Oy5fu0RizPywrcXXKdnfNw-1762464678-1.0.1.1-F_LlmOsNemjSHaxWTmqp1I_XuqJHW8I41Qn.aTBYcaAh9k39uk40SaC8x6sCuat7.0qPKj.4sbk.CNyHfvDsfbpZohphMMlw4Uvqwc_vuxA; path=/; expires=Thu, 06-Nov-25 22:01:18 GMT; domain=.nerdist.com; HttpOnly; Secure; SameSite=None"],
+"server":["cloudflare"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

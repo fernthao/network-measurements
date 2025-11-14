@@ -1,0 +1,35 @@
+PING wbs.legal (81.27.231.97) 56(84) bytes of data.
+[1762049987.964517] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=1 ttl=46 time=102 ms
+[1762049988.821648] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=2 ttl=46 time=102 ms
+[1762049989.825263] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=3 ttl=46 time=104 ms
+[1762049990.824641] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=4 ttl=46 time=102 ms
+[1762049991.826301] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=5 ttl=46 time=102 ms
+[1762049992.827973] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=6 ttl=46 time=102 ms
+[1762049993.829558] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=7 ttl=46 time=102 ms
+[1762049994.831115] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=8 ttl=46 time=102 ms
+[1762049995.832867] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=9 ttl=46 time=102 ms
+[1762049996.834107] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=10 ttl=46 time=102 ms
+[1762049997.835591] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=11 ttl=46 time=102 ms
+[1762049998.837034] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=12 ttl=46 time=102 ms
+[1762049999.838826] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=13 ttl=46 time=103 ms
+[1762050000.841068] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=14 ttl=46 time=103 ms
+[1762050001.841355] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=15 ttl=46 time=102 ms
+[1762050002.842777] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=16 ttl=46 time=102 ms
+[1762050003.844174] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=17 ttl=46 time=102 ms
+[1762050004.845420] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=18 ttl=46 time=102 ms
+[1762050005.888323] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=19 ttl=46 time=144 ms
+[1762050006.847392] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=20 ttl=46 time=102 ms
+[1762050007.848632] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=21 ttl=46 time=102 ms
+[1762050008.849791] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=22 ttl=46 time=102 ms
+[1762050009.853035] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=23 ttl=46 time=104 ms
+[1762050010.878118] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=24 ttl=46 time=128 ms
+[1762050011.853297] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=25 ttl=46 time=102 ms
+[1762050012.854352] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=26 ttl=46 time=102 ms
+[1762050013.856006] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=27 ttl=46 time=102 ms
+[1762050014.857680] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=28 ttl=46 time=102 ms
+[1762050015.860207] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=29 ttl=46 time=103 ms
+[1762050016.860601] 64 bytes from hpm1046.hpress.de (81.27.231.97): icmp_seq=30 ttl=46 time=102 ms
+
+--- wbs.legal ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 101.929/104.600/144.069/8.655 ms

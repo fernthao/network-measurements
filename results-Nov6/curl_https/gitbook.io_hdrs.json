@@ -1,0 +1,15 @@
+{"date":["Thu, 06 Nov 2025 16:35:51 GMT"],
+"content-type":["text/html"],
+"cf-ray":["99a601a5ea176095-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"],
+"cache-control":["public, max-age=0, must-revalidate"],
+"etag":["W/\"46d9915fe6909b3dc429bc61f466ac4d\""],
+"last-modified":["Tue, 04 Nov 2025 15:44:10 GMT"],
+"link":["<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\""],
+"server-timing":["region;desc=\"us-east-1\", cache;desc=\"cached\", ssg-status;desc=\"optimized\", version;desc=\"c9e6be0\""],
+"strict-transport-security":["max-age=31536000"],
+"vary":["Accept-Encoding"],
+"x-content-type-options":["nosniff"],
+"cf-cache-status":["DYNAMIC"],
+"server":["cloudflare"]
+}

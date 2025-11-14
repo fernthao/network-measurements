@@ -1,0 +1,5 @@
+PING adidas.co.in (87.237.217.231) 56(84) bytes of data.
+
+--- adidas.co.in ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29696ms
+

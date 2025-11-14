@@ -1,0 +1,18 @@
+{"date":["Thu, 06 Nov 2025 18:01:45 GMT"],
+"content-type":["text/html"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"x-frame-options":["SAMEORIGIN"],
+"content-security-policy":["frame-ancestors 'self'"],
+"x-lambda-id":["c571d34d-9867-489e-bbe5-c24d861c5ccc"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=x3m4keanblNN1QA6YoW36u3ySHrvX%2Frv77cuyUApWh4WXPlLKnqhdm4xv4fVUJYE1RtfrNHU8HvZK0RwS3K8ulJSglzSPg%3D%3D\"}]}"],
+"age":["1481793"],
+"x-served-by":["cache-chi-klot8100065-CHI"],
+"x-cache":["HIT"],
+"x-cache-hits":["0"],
+"x-timer":["S1762452106.561604,VS0,VE1"],
+"vary":["x-wf-forwarded-proto, Accept-Encoding"],
+"cf-cache-status":["DYNAMIC"],
+"server":["cloudflare"],
+"cf-ray":["99a67f7baabca6ee-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

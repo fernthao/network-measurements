@@ -1,0 +1,35 @@
+PING nya2.com (104.18.41.59) 56(84) bytes of data.
+[1762445581.709607] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=1 ttl=52 time=8.12 ms
+[1762445582.692125] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=2 ttl=52 time=8.18 ms
+[1762445583.697693] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=3 ttl=52 time=12.2 ms
+[1762445584.695122] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=4 ttl=52 time=8.06 ms
+[1762445585.696642] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=5 ttl=52 time=8.11 ms
+[1762445586.698061] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=6 ttl=52 time=8.09 ms
+[1762445587.702693] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=7 ttl=52 time=11.2 ms
+[1762445588.761899] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=8 ttl=52 time=68.8 ms
+[1762445589.702143] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=9 ttl=52 time=8.03 ms
+[1762445590.715533] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=10 ttl=52 time=20.0 ms
+[1762445591.720689] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=11 ttl=52 time=23.7 ms
+[1762445592.707287] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=12 ttl=52 time=8.20 ms
+[1762445593.714829] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=13 ttl=52 time=14.1 ms
+[1762445594.710106] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=14 ttl=52 time=7.98 ms
+[1762445595.711257] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=15 ttl=52 time=7.83 ms
+[1762445596.717987] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=16 ttl=52 time=13.4 ms
+[1762445597.741648] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=17 ttl=52 time=35.3 ms
+[1762445598.716135] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=18 ttl=52 time=8.09 ms
+[1762445599.720608] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=19 ttl=52 time=11.1 ms
+[1762445600.749734] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=20 ttl=52 time=38.7 ms
+[1762445601.721179] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=21 ttl=52 time=8.10 ms
+[1762445602.722306] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=22 ttl=52 time=7.90 ms
+[1762445603.723731] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=23 ttl=52 time=8.03 ms
+[1762445604.725521] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=24 ttl=52 time=8.44 ms
+[1762445605.737679] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=25 ttl=52 time=18.8 ms
+[1762445606.728229] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=26 ttl=52 time=8.14 ms
+[1762445607.773539] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=27 ttl=52 time=51.9 ms
+[1762445608.745625] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=28 ttl=52 time=22.7 ms
+[1762445609.733284] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=29 ttl=52 time=8.25 ms
+[1762445610.734583] 64 bytes from 104.18.41.59 (104.18.41.59): icmp_seq=30 ttl=52 time=7.94 ms
+
+--- nya2.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 7.825/15.975/68.801/14.405 ms

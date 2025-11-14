@@ -1,0 +1,35 @@
+PING uppcl.org (20.198.92.34) 56(84) bytes of data.
+[1762451687.519366] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=1 ttl=96 time=214 ms
+[1762451688.489356] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=2 ttl=96 time=216 ms
+[1762451689.511269] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=3 ttl=96 time=237 ms
+[1762451690.496407] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=4 ttl=96 time=221 ms
+[1762451691.511505] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=5 ttl=96 time=235 ms
+[1762451692.494413] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=6 ttl=96 time=217 ms
+[1762451693.493121] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=7 ttl=96 time=214 ms
+[1762451694.494727] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=8 ttl=96 time=213 ms
+[1762451695.503444] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=9 ttl=96 time=220 ms
+[1762451696.498206] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=10 ttl=96 time=214 ms
+[1762451697.513296] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=11 ttl=96 time=227 ms
+[1762451698.502487] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=12 ttl=96 time=215 ms
+[1762451699.502378] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=13 ttl=96 time=214 ms
+[1762451700.504044] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=14 ttl=96 time=213 ms
+[1762451701.601173] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=15 ttl=96 time=309 ms
+[1762451702.512433] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=16 ttl=96 time=219 ms
+[1762451703.586477] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=17 ttl=96 time=292 ms
+[1762451704.570525] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=18 ttl=96 time=275 ms
+[1762451705.550305] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=19 ttl=96 time=254 ms
+[1762451706.522332] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=20 ttl=96 time=224 ms
+[1762451707.547500] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=21 ttl=96 time=248 ms
+[1762451708.514354] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=22 ttl=96 time=214 ms
+[1762451709.526455] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=23 ttl=96 time=224 ms
+[1762451710.531950] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=24 ttl=96 time=224 ms
+[1762451711.529399] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=25 ttl=96 time=224 ms
+[1762451712.532356] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=26 ttl=96 time=226 ms
+[1762451713.529426] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=27 ttl=96 time=222 ms
+[1762451714.540368] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=28 ttl=96 time=232 ms
+[1762451715.549406] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=29 ttl=96 time=240 ms
+[1762451716.558330] 64 bytes from 20.198.92.34 (20.198.92.34): icmp_seq=30 ttl=96 time=248 ms
+
+--- uppcl.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29039ms
+rtt min/avg/max/mdev = 213.461/231.385/308.945/23.381 ms

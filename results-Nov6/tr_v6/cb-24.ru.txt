@@ -1,0 +1,1 @@
+traceroute6: cb-24.ru: No address associated with hostname

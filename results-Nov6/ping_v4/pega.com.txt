@@ -1,0 +1,35 @@
+PING pega.com (54.163.224.231) 56(84) bytes of data.
+[1762463387.172360] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=1 ttl=50 time=18.3 ms
+[1762463388.144132] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=2 ttl=50 time=18.3 ms
+[1762463389.145608] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=3 ttl=50 time=18.2 ms
+[1762463390.147303] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=4 ttl=50 time=18.4 ms
+[1762463391.148971] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=5 ttl=50 time=18.4 ms
+[1762463392.150542] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=6 ttl=50 time=18.2 ms
+[1762463393.152230] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=7 ttl=50 time=18.3 ms
+[1762463394.153652] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=8 ttl=50 time=18.2 ms
+[1762463395.155349] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=9 ttl=50 time=18.4 ms
+[1762463396.156951] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=10 ttl=50 time=18.3 ms
+[1762463397.158441] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=11 ttl=50 time=18.2 ms
+[1762463398.159927] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=12 ttl=50 time=18.2 ms
+[1762463399.162156] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=13 ttl=50 time=18.4 ms
+[1762463400.162884] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=14 ttl=50 time=18.2 ms
+[1762463401.164497] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=15 ttl=50 time=18.3 ms
+[1762463402.165931] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=16 ttl=50 time=18.2 ms
+[1762463403.167296] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=17 ttl=50 time=18.1 ms
+[1762463404.168810] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=18 ttl=50 time=18.3 ms
+[1762463405.170333] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=19 ttl=50 time=18.3 ms
+[1762463406.171673] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=20 ttl=50 time=18.2 ms
+[1762463407.173069] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=21 ttl=50 time=18.2 ms
+[1762463408.174541] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=22 ttl=50 time=18.3 ms
+[1762463409.175964] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=23 ttl=50 time=18.2 ms
+[1762463410.177294] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=24 ttl=50 time=18.1 ms
+[1762463411.178575] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=25 ttl=50 time=18.1 ms
+[1762463412.179834] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=26 ttl=50 time=18.0 ms
+[1762463413.181272] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=27 ttl=50 time=18.2 ms
+[1762463414.182732] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=28 ttl=50 time=18.2 ms
+[1762463415.184200] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=29 ttl=50 time=18.2 ms
+[1762463416.185949] 64 bytes from ec2-54-163-224-231.compute-1.amazonaws.com (54.163.224.231): icmp_seq=30 ttl=50 time=18.4 ms
+
+--- pega.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 18.015/18.231/18.416/0.093 ms

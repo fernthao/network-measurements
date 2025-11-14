@@ -1,0 +1,32 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-06T17:57:51.771Z
+    response_time: !!timestamp 2025-11-06T17:57:51.771Z
+    message_size: 87b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 12972
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 3
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'tantora.jp. IN A'
+      ANSWER_SECTION:
+        - 'tantora.jp. 8 IN A 35.73.34.172'
+        - 'tantora.jp. 8 IN A 18.180.87.97'
+        - 'tantora.jp. 8 IN A 13.115.145.137'

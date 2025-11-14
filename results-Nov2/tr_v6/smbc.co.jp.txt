@@ -1,0 +1,1 @@
+traceroute6: smbc.co.jp: No address associated with hostname

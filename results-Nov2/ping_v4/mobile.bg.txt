@@ -1,0 +1,35 @@
+PING mobile.bg (172.67.70.22) 56(84) bytes of data.
+[1762056270.672345] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=1 ttl=52 time=8.26 ms
+[1762056271.657890] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=2 ttl=52 time=8.28 ms
+[1762056272.659308] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=3 ttl=52 time=8.14 ms
+[1762056273.682693] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=4 ttl=52 time=30.1 ms
+[1762056274.662103] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=5 ttl=52 time=8.16 ms
+[1762056275.663652] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=6 ttl=52 time=8.25 ms
+[1762056276.667556] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=7 ttl=52 time=10.6 ms
+[1762056277.666785] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=8 ttl=52 time=8.00 ms
+[1762056278.668039] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=9 ttl=52 time=8.01 ms
+[1762056279.669557] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=10 ttl=52 time=8.26 ms
+[1762056280.670904] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=11 ttl=52 time=8.05 ms
+[1762056281.672259] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=12 ttl=52 time=8.04 ms
+[1762056282.673701] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=13 ttl=52 time=8.06 ms
+[1762056283.675163] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=14 ttl=52 time=8.17 ms
+[1762056284.676750] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=15 ttl=52 time=8.32 ms
+[1762056285.678815] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=16 ttl=52 time=8.79 ms
+[1762056286.680127] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=17 ttl=52 time=8.09 ms
+[1762056287.681543] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=18 ttl=52 time=8.13 ms
+[1762056288.683775] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=19 ttl=52 time=9.01 ms
+[1762056289.684284] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=20 ttl=52 time=8.21 ms
+[1762056290.694602] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=21 ttl=52 time=17.1 ms
+[1762056291.686858] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=22 ttl=52 time=8.03 ms
+[1762056292.688308] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=23 ttl=52 time=8.15 ms
+[1762056293.689737] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=24 ttl=52 time=8.13 ms
+[1762056294.691161] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=25 ttl=52 time=8.21 ms
+[1762056295.698669] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=26 ttl=52 time=14.2 ms
+[1762056296.694086] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=27 ttl=52 time=8.14 ms
+[1762056297.695365] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=28 ttl=52 time=8.00 ms
+[1762056298.696677] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=29 ttl=52 time=8.00 ms
+[1762056299.698243] 64 bytes from 172.67.70.22 (172.67.70.22): icmp_seq=30 ttl=52 time=8.24 ms
+
+--- mobile.bg ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 7.995/9.505/30.063/4.282 ms

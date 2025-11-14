@@ -1,0 +1,35 @@
+PING macrumors.com (104.20.35.133) 56(84) bytes of data.
+[1762046555.907516] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=1 ttl=52 time=20.7 ms
+[1762046556.900973] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=2 ttl=52 time=27.0 ms
+[1762046557.885904] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=3 ttl=52 time=10.5 ms
+[1762046558.885448] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=4 ttl=52 time=8.22 ms
+[1762046559.886947] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=5 ttl=52 time=8.15 ms
+[1762046560.903947] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=6 ttl=52 time=23.6 ms
+[1762046561.924929] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=7 ttl=52 time=42.7 ms
+[1762046562.900645] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=8 ttl=52 time=16.5 ms
+[1762046563.894222] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=9 ttl=52 time=8.16 ms
+[1762046564.895667] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=10 ttl=52 time=8.19 ms
+[1762046565.899842] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=11 ttl=52 time=10.8 ms
+[1762046566.899081] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=12 ttl=52 time=8.77 ms
+[1762046567.899733] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=13 ttl=52 time=8.23 ms
+[1762046568.901582] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=14 ttl=52 time=8.44 ms
+[1762046569.903343] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=15 ttl=52 time=8.36 ms
+[1762046570.905064] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=16 ttl=52 time=8.21 ms
+[1762046571.906583] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=17 ttl=52 time=8.25 ms
+[1762046572.908279] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=18 ttl=52 time=8.28 ms
+[1762046573.909890] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=19 ttl=52 time=8.16 ms
+[1762046574.929654] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=20 ttl=52 time=26.5 ms
+[1762046575.919627] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=21 ttl=52 time=14.6 ms
+[1762046576.914901] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=22 ttl=52 time=7.94 ms
+[1762046577.916412] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=23 ttl=52 time=8.30 ms
+[1762046578.917967] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=24 ttl=52 time=8.13 ms
+[1762046579.919433] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=25 ttl=52 time=8.10 ms
+[1762046580.921003] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=26 ttl=52 time=8.20 ms
+[1762046581.922355] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=27 ttl=52 time=8.05 ms
+[1762046582.923714] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=28 ttl=52 time=8.02 ms
+[1762046583.926672] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=29 ttl=52 time=9.54 ms
+[1762046584.927127] 64 bytes from 104.20.35.133 (104.20.35.133): icmp_seq=30 ttl=52 time=8.12 ms
+
+--- macrumors.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 7.937/12.224/42.685/7.977 ms

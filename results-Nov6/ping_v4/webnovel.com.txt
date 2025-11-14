@@ -1,0 +1,35 @@
+PING webnovel.com.cdn.cloudflare.net (104.18.7.30) 56(84) bytes of data.
+[1762448284.899977] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=1 ttl=52 time=8.35 ms
+[1762448285.888704] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=2 ttl=52 time=10.3 ms
+[1762448286.887957] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=3 ttl=52 time=7.99 ms
+[1762448287.899730] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=4 ttl=52 time=18.6 ms
+[1762448288.891682] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=5 ttl=52 time=8.77 ms
+[1762448289.896777] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=6 ttl=52 time=11.8 ms
+[1762448290.901872] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=7 ttl=52 time=15.8 ms
+[1762448291.921769] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=8 ttl=52 time=33.7 ms
+[1762448292.936841] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=9 ttl=52 time=46.9 ms
+[1762448293.900815] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=10 ttl=52 time=9.81 ms
+[1762448294.921927] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=11 ttl=52 time=28.8 ms
+[1762448295.903350] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=12 ttl=52 time=8.17 ms
+[1762448296.907836] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=13 ttl=52 time=11.3 ms
+[1762448297.906337] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=14 ttl=52 time=8.17 ms
+[1762448298.915856] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=15 ttl=52 time=16.2 ms
+[1762448299.942959] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=16 ttl=52 time=41.8 ms
+[1762448300.911858] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=17 ttl=52 time=8.69 ms
+[1762448301.966871] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=18 ttl=52 time=61.7 ms
+[1762448302.956854] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=19 ttl=52 time=49.8 ms
+[1762448303.993944] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=20 ttl=52 time=84.8 ms
+[1762448305.020925] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=21 ttl=52 time=110 ms
+[1762448305.998939] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=22 ttl=52 time=86.7 ms
+[1762448306.922700] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=23 ttl=52 time=8.59 ms
+[1762448307.970877] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=24 ttl=52 time=54.8 ms
+[1762448308.976914] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=25 ttl=52 time=58.8 ms
+[1762448309.932841] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=26 ttl=52 time=12.7 ms
+[1762448310.955817] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=27 ttl=52 time=33.7 ms
+[1762448311.948736] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=28 ttl=52 time=24.7 ms
+[1762448312.940748] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=29 ttl=52 time=14.9 ms
+[1762448313.944887] 64 bytes from 104.18.7.30 (104.18.7.30): icmp_seq=30 ttl=52 time=17.9 ms
+
+--- webnovel.com.cdn.cloudflare.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 7.987/30.465/109.786/26.982 ms

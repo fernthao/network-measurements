@@ -1,0 +1,35 @@
+PING toledoblade.com (137.135.71.87) 56(84) bytes of data.
+[1762057850.064081] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=1 ttl=106 time=26.2 ms
+[1762057851.031397] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=2 ttl=106 time=26.0 ms
+[1762057852.032581] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=3 ttl=106 time=25.9 ms
+[1762057853.033865] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=4 ttl=106 time=26.0 ms
+[1762057854.034892] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=5 ttl=106 time=25.8 ms
+[1762057855.040755] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=6 ttl=106 time=29.5 ms
+[1762057856.038887] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=7 ttl=106 time=25.9 ms
+[1762057857.040167] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=8 ttl=106 time=25.9 ms
+[1762057858.041290] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=9 ttl=106 time=25.8 ms
+[1762057859.043556] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=10 ttl=106 time=26.0 ms
+[1762057860.044763] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=11 ttl=106 time=25.9 ms
+[1762057861.045978] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=12 ttl=106 time=25.9 ms
+[1762057862.047294] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=13 ttl=106 time=26.0 ms
+[1762057863.048593] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=14 ttl=106 time=26.0 ms
+[1762057864.049500] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=15 ttl=106 time=25.7 ms
+[1762057865.051640] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=16 ttl=106 time=25.9 ms
+[1762057866.052778] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=17 ttl=106 time=25.8 ms
+[1762057867.055027] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=18 ttl=106 time=26.0 ms
+[1762057868.056164] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=19 ttl=106 time=25.9 ms
+[1762057869.057543] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=20 ttl=106 time=26.1 ms
+[1762057870.058908] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=21 ttl=106 time=26.1 ms
+[1762057871.060207] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=22 ttl=106 time=26.0 ms
+[1762057872.071766] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=23 ttl=106 time=36.3 ms
+[1762057873.062809] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=24 ttl=106 time=25.8 ms
+[1762057874.064879] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=25 ttl=106 time=25.8 ms
+[1762057875.066805] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=26 ttl=106 time=25.8 ms
+[1762057876.070870] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=27 ttl=106 time=27.8 ms
+[1762057877.073434] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=28 ttl=106 time=26.2 ms
+[1762057878.073887] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=29 ttl=106 time=25.9 ms
+[1762057879.075662] 64 bytes from 137.135.71.87 (137.135.71.87): icmp_seq=30 ttl=106 time=25.7 ms
+
+--- toledoblade.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 25.705/26.446/36.276/1.963 ms

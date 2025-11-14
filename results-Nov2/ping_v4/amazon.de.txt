@@ -1,0 +1,5 @@
+PING amazon.de (3.253.168.19) 56(84) bytes of data.
+
+--- amazon.de ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29676ms
+

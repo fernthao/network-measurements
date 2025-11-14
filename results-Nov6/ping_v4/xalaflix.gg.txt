@@ -1,0 +1,35 @@
+PING xalaflix.gg (104.26.12.130) 56(84) bytes of data.
+[1762456462.985657] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=1 ttl=52 time=10.7 ms
+[1762456464.012758] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=2 ttl=52 time=53.7 ms
+[1762456464.969743] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=3 ttl=52 time=9.61 ms
+[1762456465.970948] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=4 ttl=52 time=8.80 ms
+[1762456466.972284] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=5 ttl=52 time=8.92 ms
+[1762456467.973575] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=6 ttl=52 time=8.88 ms
+[1762456468.974640] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=7 ttl=52 time=8.68 ms
+[1762456469.986614] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=8 ttl=52 time=18.6 ms
+[1762456470.978986] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=9 ttl=52 time=8.90 ms
+[1762456471.980754] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=10 ttl=52 time=9.36 ms
+[1762456473.003409] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=11 ttl=52 time=30.3 ms
+[1762456473.982819] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=12 ttl=52 time=9.03 ms
+[1762456474.984174] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=13 ttl=52 time=8.84 ms
+[1762456476.016864] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=14 ttl=52 time=40.2 ms
+[1762456476.987749] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=15 ttl=52 time=10.5 ms
+[1762456477.987968] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=16 ttl=52 time=8.93 ms
+[1762456479.013560] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=17 ttl=52 time=33.2 ms
+[1762456479.989811] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=18 ttl=52 time=8.83 ms
+[1762456480.991644] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=19 ttl=52 time=9.47 ms
+[1762456481.993077] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=20 ttl=52 time=8.88 ms
+[1762456482.994357] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=21 ttl=52 time=8.91 ms
+[1762456483.995603] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=22 ttl=52 time=8.84 ms
+[1762456485.051758] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=23 ttl=52 time=63.6 ms
+[1762456486.001732] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=24 ttl=52 time=12.7 ms
+[1762456486.999132] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=25 ttl=52 time=9.06 ms
+[1762456488.000543] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=26 ttl=52 time=9.04 ms
+[1762456489.032647] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=27 ttl=52 time=40.7 ms
+[1762456490.050621] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=28 ttl=52 time=57.4 ms
+[1762456491.005574] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=29 ttl=52 time=11.5 ms
+[1762456492.003647] 64 bytes from 104.26.12.130 (104.26.12.130): icmp_seq=30 ttl=52 time=8.78 ms
+
+--- xalaflix.gg ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29038ms
+rtt min/avg/max/mdev = 8.683/18.166/63.634/16.279 ms

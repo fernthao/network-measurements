@@ -1,0 +1,35 @@
+PING tasteatlas.com (104.17.37.105) 56(84) bytes of data.
+[1762059173.592811] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=1 ttl=52 time=9.20 ms
+[1762059174.579980] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=2 ttl=52 time=8.76 ms
+[1762059175.580972] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=3 ttl=52 time=8.64 ms
+[1762059176.582968] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=4 ttl=52 time=8.64 ms
+[1762059177.585056] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=5 ttl=52 time=8.78 ms
+[1762059178.587140] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=6 ttl=52 time=8.76 ms
+[1762059179.589551] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=7 ttl=52 time=8.97 ms
+[1762059180.590992] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=8 ttl=52 time=9.01 ms
+[1762059181.592348] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=9 ttl=52 time=8.91 ms
+[1762059182.617190] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=10 ttl=52 time=32.4 ms
+[1762059183.595400] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=11 ttl=52 time=8.79 ms
+[1762059184.596752] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=12 ttl=52 time=8.93 ms
+[1762059185.598208] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=13 ttl=52 time=9.04 ms
+[1762059186.599635] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=14 ttl=52 time=8.97 ms
+[1762059187.600886] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=15 ttl=52 time=8.81 ms
+[1762059188.602278] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=16 ttl=52 time=8.94 ms
+[1762059189.606030] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=17 ttl=52 time=11.3 ms
+[1762059190.605292] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=18 ttl=52 time=8.81 ms
+[1762059191.606477] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=19 ttl=52 time=8.85 ms
+[1762059192.612035] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=20 ttl=52 time=13.1 ms
+[1762059193.609217] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=21 ttl=52 time=8.85 ms
+[1762059194.610604] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=22 ttl=52 time=8.96 ms
+[1762059195.611965] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=23 ttl=52 time=8.90 ms
+[1762059196.613389] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=24 ttl=52 time=9.02 ms
+[1762059197.617039] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=25 ttl=52 time=11.3 ms
+[1762059198.616908] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=26 ttl=52 time=9.44 ms
+[1762059199.620207] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=27 ttl=52 time=10.8 ms
+[1762059200.619575] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=28 ttl=52 time=8.90 ms
+[1762059201.621087] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=29 ttl=52 time=9.05 ms
+[1762059202.622063] 64 bytes from 104.17.37.105 (104.17.37.105): icmp_seq=30 ttl=52 time=8.76 ms
+
+--- tasteatlas.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 8.635/10.051/32.409/4.266 ms

@@ -1,0 +1,35 @@
+PING wikimapia.org (88.99.95.134) 56(84) bytes of data.
+[1762047771.367118] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=1 ttl=46 time=113 ms
+[1762047772.255215] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=2 ttl=46 time=115 ms
+[1762047773.264131] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=3 ttl=46 time=122 ms
+[1762047774.256655] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=4 ttl=46 time=113 ms
+[1762047775.264831] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=5 ttl=46 time=120 ms
+[1762047776.261034] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=6 ttl=46 time=115 ms
+[1762047777.260454] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=7 ttl=46 time=113 ms
+[1762047778.262136] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=8 ttl=46 time=113 ms
+[1762047779.263698] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=9 ttl=46 time=113 ms
+[1762047780.274130] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=10 ttl=46 time=122 ms
+[1762047781.266956] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=11 ttl=46 time=113 ms
+[1762047782.268208] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=12 ttl=46 time=113 ms
+[1762047783.269763] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=13 ttl=46 time=113 ms
+[1762047784.273017] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=14 ttl=46 time=115 ms
+[1762047785.276842] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=15 ttl=46 time=118 ms
+[1762047786.279845] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=16 ttl=46 time=119 ms
+[1762047787.290007] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=17 ttl=46 time=127 ms
+[1762047788.281692] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=18 ttl=46 time=117 ms
+[1762047789.320926] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=19 ttl=46 time=155 ms
+[1762047790.304110] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=20 ttl=46 time=137 ms
+[1762047791.291695] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=21 ttl=46 time=123 ms
+[1762047792.306988] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=22 ttl=46 time=137 ms
+[1762047793.295465] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=23 ttl=46 time=124 ms
+[1762047794.303528] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=24 ttl=46 time=131 ms
+[1762047795.293438] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=25 ttl=46 time=120 ms
+[1762047796.291658] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=26 ttl=46 time=116 ms
+[1762047797.312985] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=27 ttl=46 time=136 ms
+[1762047798.330033] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=28 ttl=46 time=152 ms
+[1762047799.317068] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=29 ttl=46 time=137 ms
+[1762047800.296543] 64 bytes from app.wikimapia.org (88.99.95.134): icmp_seq=30 ttl=46 time=115 ms
+
+--- wikimapia.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 112.999/122.583/154.973/11.297 ms

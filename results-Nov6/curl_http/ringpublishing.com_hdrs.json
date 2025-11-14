@@ -1,0 +1,15 @@
+{"server":["Ring Publishing - Accelerator"],
+"date":["Thu, 06 Nov 2025 19:31:30 GMT"],
+"content-type":["text/html"],
+"content-length":["99564"],
+"vary":["Accept-Encoding","user-agent"],
+"link":["<https://img.ringpublishing.com/_astro/_path_.TwURoBT4.css>; rel=preload; as=style","<https://img.ringpublishing.com/_astro/_path_.DEDIwx0-.css>; rel=preload; as=style","<https://events.ocdn.eu>; rel=preconnect"],
+"cache-control":["s-maxage=0,stale-if-error=0,no-cache"],
+"etag":["\"99564-c092cceace29c00b\""],
+"x-powered-by":["Express"],
+"accept-ch":["ect"],
+"permissions-policy":["ch-ect=(self \"https://img.ringpublishing.com\")"],
+"x-content-type-options":["nosniff"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"set-cookie":["acc_segment=74; Path=/; Max-Age=31536000; SameSite=None; Secure","acc_segment_ts=1762457490; Path=/; Max-Age=31536000; SameSite=None; Secure"]
+}

@@ -1,0 +1,35 @@
+PING turnitin.com (151.101.2.133) 56(84) bytes of data.
+[1762046864.908989] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=1 ttl=53 time=8.07 ms
+[1762046865.933615] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=2 ttl=53 time=33.2 ms
+[1762046866.911646] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=3 ttl=53 time=9.62 ms
+[1762046867.912582] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=4 ttl=53 time=8.56 ms
+[1762046868.931710] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=5 ttl=53 time=25.7 ms
+[1762046869.916065] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=6 ttl=53 time=8.15 ms
+[1762046870.917527] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=7 ttl=53 time=8.19 ms
+[1762046871.919216] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=8 ttl=53 time=8.08 ms
+[1762046872.926657] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=9 ttl=53 time=14.0 ms
+[1762046873.922025] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=10 ttl=53 time=8.12 ms
+[1762046874.923274] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=11 ttl=53 time=8.03 ms
+[1762046875.924392] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=12 ttl=53 time=7.92 ms
+[1762046876.925691] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=13 ttl=53 time=8.06 ms
+[1762046877.927288] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=14 ttl=53 time=8.31 ms
+[1762046878.928623] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=15 ttl=53 time=7.98 ms
+[1762046879.930103] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=16 ttl=53 time=8.07 ms
+[1762046880.931785] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=17 ttl=53 time=8.24 ms
+[1762046881.933600] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=18 ttl=53 time=8.38 ms
+[1762046882.935071] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=19 ttl=53 time=8.03 ms
+[1762046883.936512] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=20 ttl=53 time=7.99 ms
+[1762046884.937979] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=21 ttl=53 time=8.17 ms
+[1762046885.948679] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=22 ttl=53 time=17.4 ms
+[1762046886.943557] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=23 ttl=53 time=10.4 ms
+[1762046887.943594] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=24 ttl=53 time=8.70 ms
+[1762046888.945062] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=25 ttl=53 time=8.08 ms
+[1762046889.946632] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=26 ttl=53 time=8.08 ms
+[1762046890.980496] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=27 ttl=53 time=40.5 ms
+[1762046891.956551] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=28 ttl=53 time=14.7 ms
+[1762046892.951970] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=29 ttl=53 time=8.08 ms
+[1762046893.964589] 64 bytes from 151.101.2.133 (151.101.2.133): icmp_seq=30 ttl=53 time=19.2 ms
+
+--- turnitin.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 7.916/11.866/40.544/7.879 ms

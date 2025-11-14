@@ -1,0 +1,35 @@
+PING tk0x1.com (35.214.165.164) 56(84) bytes of data.
+[1762050072.281612] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=1 ttl=98 time=107 ms
+[1762050073.248918] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=2 ttl=98 time=101 ms
+[1762050074.250044] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=3 ttl=98 time=101 ms
+[1762050075.251322] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=4 ttl=98 time=101 ms
+[1762050076.252761] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=5 ttl=98 time=101 ms
+[1762050077.272135] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=6 ttl=98 time=119 ms
+[1762050078.255710] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=7 ttl=98 time=101 ms
+[1762050079.256997] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=8 ttl=98 time=101 ms
+[1762050080.258308] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=9 ttl=98 time=101 ms
+[1762050081.269955] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=10 ttl=98 time=111 ms
+[1762050082.261246] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=11 ttl=98 time=101 ms
+[1762050083.262517] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=12 ttl=98 time=101 ms
+[1762050084.263964] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=13 ttl=98 time=101 ms
+[1762050085.265570] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=14 ttl=98 time=101 ms
+[1762050086.278085] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=15 ttl=98 time=112 ms
+[1762050087.270047] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=16 ttl=98 time=103 ms
+[1762050088.278146] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=17 ttl=98 time=109 ms
+[1762050089.288050] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=18 ttl=98 time=118 ms
+[1762050090.273544] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=19 ttl=98 time=101 ms
+[1762050091.274884] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=20 ttl=98 time=101 ms
+[1762050092.276253] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=21 ttl=98 time=101 ms
+[1762050093.277450] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=22 ttl=98 time=101 ms
+[1762050094.280996] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=23 ttl=98 time=103 ms
+[1762050095.280119] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=24 ttl=98 time=101 ms
+[1762050096.281252] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=25 ttl=98 time=101 ms
+[1762050097.282527] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=26 ttl=98 time=101 ms
+[1762050098.292359] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=27 ttl=98 time=109 ms
+[1762050099.296317] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=28 ttl=98 time=112 ms
+[1762050100.287723] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=29 ttl=98 time=101 ms
+[1762050101.289317] 64 bytes from 164.165.214.35.bc.googleusercontent.com (35.214.165.164): icmp_seq=30 ttl=98 time=101 ms
+
+--- tk0x1.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 100.754/104.066/119.044/5.285 ms

@@ -1,0 +1,35 @@
+PING evvelcevap.com (104.21.84.151) 56(84) bytes of data.
+[1762458238.369772] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=1 ttl=52 time=11.9 ms
+[1762458239.356119] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=2 ttl=52 time=12.1 ms
+[1762458240.380979] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=3 ttl=52 time=35.4 ms
+[1762458241.406091] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=4 ttl=52 time=58.7 ms
+[1762458242.384037] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=5 ttl=52 time=34.6 ms
+[1762458243.359098] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=6 ttl=52 time=8.31 ms
+[1762458244.398201] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=7 ttl=52 time=45.8 ms
+[1762458245.388960] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=8 ttl=52 time=34.5 ms
+[1762458246.364244] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=9 ttl=52 time=8.00 ms
+[1762458247.386095] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=10 ttl=52 time=28.5 ms
+[1762458248.396987] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=11 ttl=52 time=38.1 ms
+[1762458249.381963] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=12 ttl=52 time=21.7 ms
+[1762458250.381018] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=13 ttl=52 time=18.8 ms
+[1762458251.375994] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=14 ttl=52 time=11.7 ms
+[1762458252.431067] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=15 ttl=52 time=64.8 ms
+[1762458253.378909] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=16 ttl=52 time=11.0 ms
+[1762458254.377358] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=17 ttl=52 time=8.15 ms
+[1762458255.378743] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=18 ttl=52 time=8.04 ms
+[1762458256.380213] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=19 ttl=52 time=8.14 ms
+[1762458257.382041] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=20 ttl=52 time=8.50 ms
+[1762458258.383375] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=21 ttl=52 time=8.08 ms
+[1762458259.433049] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=22 ttl=52 time=56.3 ms
+[1762458260.404043] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=23 ttl=52 time=25.8 ms
+[1762458261.388676] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=24 ttl=52 time=8.32 ms
+[1762458262.390063] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=25 ttl=52 time=8.11 ms
+[1762458263.396041] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=26 ttl=52 time=12.7 ms
+[1762458264.410123] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=27 ttl=52 time=24.9 ms
+[1762458265.394426] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=28 ttl=52 time=8.02 ms
+[1762458266.416045] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=29 ttl=52 time=28.3 ms
+[1762458267.397296] 64 bytes from 104.21.84.151 (104.21.84.151): icmp_seq=30 ttl=52 time=8.06 ms
+
+--- evvelcevap.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 7.999/22.172/64.772/16.745 ms

@@ -1,0 +1,33 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-06T19:12:12.510Z
+    response_time: !!timestamp 2025-11-06T19:12:12.510Z
+    message_size: 100b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 56075
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 4
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'cbo.gov. IN A'
+      ANSWER_SECTION:
+        - 'cbo.gov. 202 IN A 151.101.66.216'
+        - 'cbo.gov. 202 IN A 151.101.194.216'
+        - 'cbo.gov. 202 IN A 151.101.130.216'
+        - 'cbo.gov. 202 IN A 151.101.2.216'

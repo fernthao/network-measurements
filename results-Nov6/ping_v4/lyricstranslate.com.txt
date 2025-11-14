@@ -1,0 +1,35 @@
+PING lyricstranslate.com (172.67.74.154) 56(84) bytes of data.
+[1762462754.547398] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=1 ttl=52 time=11.2 ms
+[1762462755.579716] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=2 ttl=52 time=56.9 ms
+[1762462756.541551] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=3 ttl=52 time=17.6 ms
+[1762462757.554574] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=4 ttl=52 time=28.6 ms
+[1762462758.537724] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=5 ttl=52 time=9.85 ms
+[1762462759.604777] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=6 ttl=52 time=72.8 ms
+[1762462760.584604] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=7 ttl=52 time=51.5 ms
+[1762462761.545573] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=8 ttl=52 time=10.7 ms
+[1762462762.545783] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=9 ttl=52 time=9.88 ms
+[1762462763.627711] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=10 ttl=52 time=90.5 ms
+[1762462764.547841] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=11 ttl=52 time=8.85 ms
+[1762462765.567788] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=12 ttl=52 time=27.9 ms
+[1762462766.550128] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=13 ttl=52 time=8.90 ms
+[1762462767.551364] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=14 ttl=52 time=8.93 ms
+[1762462768.586658] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=15 ttl=52 time=42.9 ms
+[1762462769.554733] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=16 ttl=52 time=9.67 ms
+[1762462770.556491] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=17 ttl=52 time=9.54 ms
+[1762462771.562077] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=18 ttl=52 time=13.1 ms
+[1762462772.559396] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=19 ttl=52 time=9.01 ms
+[1762462773.560542] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=20 ttl=52 time=8.84 ms
+[1762462774.562186] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=21 ttl=52 time=8.91 ms
+[1762462775.580742] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=22 ttl=52 time=26.1 ms
+[1762462776.580627] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=23 ttl=52 time=24.5 ms
+[1762462777.566903] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=24 ttl=52 time=8.85 ms
+[1762462778.569562] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=25 ttl=52 time=11.0 ms
+[1762462779.569416] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=26 ttl=52 time=9.56 ms
+[1762462780.606590] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=27 ttl=52 time=44.8 ms
+[1762462781.601579] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=28 ttl=52 time=38.7 ms
+[1762462782.588593] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=29 ttl=52 time=23.7 ms
+[1762462783.575694] 64 bytes from 172.67.74.154 (172.67.74.154): icmp_seq=30 ttl=52 time=8.71 ms
+
+--- lyricstranslate.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.709/23.732/90.516/20.983 ms

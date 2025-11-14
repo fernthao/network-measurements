@@ -1,0 +1,18 @@
+{"content-type":["text/html;charset=UTF-8"],
+"cf-ray":["99a745975a18dada-ORD"],
+"access-control-allow-origin":[""],
+"x-content-type-options":["nosniff"],
+"x-dw-request-base-id":["6DclprPbDGkBAAB_"],
+"content-security-policy":["frame-ancestors 'self'"],
+"x-xss-protection":["1; mode=block"],
+"cache-control":["no-cache, no-store, must-revalidate"],
+"pragma":["no-cache"],
+"expires":["Thu, 01 Dec 1994 16:00:00 GMT"],
+"cf-cache-status":["DYNAMIC"],
+"server":["cloudflare"],
+"x-akamai-transformed":["9 87235 0 pmb=mTOE,2mRUM,2"],
+"date":["Thu, 06 Nov 2025 20:17:00 GMT"],
+"set-cookie":["dwanonymous_3ebb7be66a5eb625174d4527e623b79c=acUEiOzDU7VlGURn8INFacQOrA; Version=1; Comment=\"Demandware anonymous cookie for site Sites-BrooksRunning-Site\"; Max-Age=15552000; Expires=Tue, 05 May 2026 20:16:59 GMT; Path=/; Secure; SameSite=None","sid=K-U_LRmm_Gsnyb4sp_sYqnEgJhSFqyOxPy4; Path=/; Secure; SameSite=None","__cq_dnt=1; Path=/; Secure; SameSite=None","dw_dnt=1; Path=/; Secure; SameSite=None","dwsid=BqU4zasGpiJ4jq7mQ87snVxgIfQ3C3n4YGlUajWQmURXraxrMgn8YWC-p_WRH_1T83XFMNjxgrEjtD_wNW0jzw==; path=/; HttpOnly; Secure; SameSite=None","_abck=201D06F5013B5ED92959FC9E7E9519F7~-1~YAAQ8NbXFz2vwTuaAQAAwrzQWg7jAkWrFSSb5upV4nIUwUPMUI+tsNING5kqwPUP0ILXcu4I/3CTvGppbbJ4Bhrn3zWGe8hKm9FGbogpUCbxiJDf32nwmONN3NE+Ay/3LO22s1ZbAO4jZpNyizFBkUwHLmii9Y7Y54FrDPnfzu92vhK9X+4ZKtmp7ieoGVMkOxLy9tUG+KRj6UEAUrACKJOu05SFFxYQI4BhezGeKLaoa4P/YK32qd+vcmtGVXABpJcOLadUNobRXWbeH2167dfHu3JFL+glvf0GxReRfbgSJDIW3I/N/YAkAzx7k8E7hD2D+HyPNif0Dwluzf7kgGmqpPrKyDLnB6+T/mPWWQHd1Nsb7FvFTlZX0xrgJEyDNADFz32FMtaF/IJHrIRx7MyaHFtvDx6kfma+YtJIrjNTKtxQoKW/rjJdL8hlM9rviJuRp8Q2jCT1i/Ey~-1~-1~-1~-1~-1; Domain=.brooksrunning.com; Path=/; Expires=Fri, 06 Nov 2026 20:17:00 GMT; Max-Age=31536000; Secure","bm_sz=F7F48F7584BE0BA005D50BD38446B443~YAAQ8NbXFz6vwTuaAQAAwrzQWh1CYaJOp+I99YJ58IHPyLrKIcrgtQdUzIAEaNNoTJ9GevpIa+zP1kxLulYcXhFOhiJ5AFDBTYGM1tWI54XFV3tUrFTGmi1wHnCFwMWJNevsEBw2gF4qdQDmZ6J4gjbksHkTGPLzGa1ZmnPqR7A2B3sI8lppW9nohSHLUhhsa/EGTn0bVY/Dtsih8pPKy2dJTryk7alFXwQGCivDdBlPorJPw/fbBQLOcieMjZcPYSIxI2T4+Yr7oIkK8KeaXwqH+yHqNopgNv+9XSb6cMeYW0lkDrs+LYblUb3p5dOsHRVIU0ySb18kIWBnxWD2HOKbuqvuJbsOCtjvse544LH0BkigFZkWc0cuLiXV~3490627~4469059; Domain=.brooksrunning.com; Path=/; Expires=Fri, 07 Nov 2025 00:17:00 GMT; Max-Age=14400"],
+"server-timing":["edge; dur=9","origin; dur=514","cdn-cache; desc=MISS","ak_p; desc=\"1762460220044_400021232_2062382650_52191_7042_11_0_15\";dur=1"],
+"x-akam-sw-version":["0.5.0"]
+}

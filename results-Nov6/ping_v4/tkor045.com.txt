@@ -1,0 +1,35 @@
+PING tkor045.com (104.21.29.45) 56(84) bytes of data.
+[1762456556.478604] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=1 ttl=52 time=8.99 ms
+[1762456557.465903] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=2 ttl=52 time=8.88 ms
+[1762456558.467342] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=3 ttl=52 time=9.07 ms
+[1762456559.468646] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=4 ttl=52 time=8.95 ms
+[1762456560.469890] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=5 ttl=52 time=8.88 ms
+[1762456561.474890] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=6 ttl=52 time=12.5 ms
+[1762456562.473617] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=7 ttl=52 time=9.46 ms
+[1762456563.482273] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=8 ttl=52 time=16.2 ms
+[1762456564.482682] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=9 ttl=52 time=15.1 ms
+[1762456565.500608] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=10 ttl=52 time=31.6 ms
+[1762456566.495693] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=11 ttl=52 time=24.7 ms
+[1762456567.488803] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=12 ttl=52 time=16.1 ms
+[1762456568.483138] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=13 ttl=52 time=8.90 ms
+[1762456569.484186] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=14 ttl=52 time=8.73 ms
+[1762456570.487718] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=15 ttl=52 time=10.1 ms
+[1762456571.487955] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=16 ttl=52 time=8.91 ms
+[1762456572.489314] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=17 ttl=52 time=8.95 ms
+[1762456573.495554] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=18 ttl=52 time=13.9 ms
+[1762456574.491810] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=19 ttl=52 time=8.85 ms
+[1762456575.493143] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=20 ttl=52 time=8.84 ms
+[1762456576.494373] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=21 ttl=52 time=8.90 ms
+[1762456577.536887] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=22 ttl=52 time=50.1 ms
+[1762456578.501645] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=23 ttl=52 time=13.4 ms
+[1762456579.498780] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=24 ttl=52 time=8.69 ms
+[1762456580.544786] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=25 ttl=52 time=52.6 ms
+[1762456581.502711] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=26 ttl=52 time=8.70 ms
+[1762456582.504976] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=27 ttl=52 time=8.80 ms
+[1762456583.506098] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=28 ttl=52 time=8.81 ms
+[1762456584.507324] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=29 ttl=52 time=8.84 ms
+[1762456585.508585] 64 bytes from 104.21.29.45 (104.21.29.45): icmp_seq=30 ttl=52 time=8.89 ms
+
+--- tkor045.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.692/14.177/52.632/11.171 ms

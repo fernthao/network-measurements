@@ -1,0 +1,35 @@
+PING avdbs.com (52.79.154.21) 56(84) bytes of data.
+[1762451373.408829] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=1 ttl=229 time=187 ms
+[1762451374.353380] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=2 ttl=229 time=187 ms
+[1762451375.358309] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=3 ttl=229 time=191 ms
+[1762451376.356891] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=4 ttl=229 time=187 ms
+[1762451377.358441] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=5 ttl=229 time=187 ms
+[1762451378.360040] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=6 ttl=229 time=187 ms
+[1762451379.361598] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=7 ttl=229 time=187 ms
+[1762451380.363231] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=8 ttl=229 time=187 ms
+[1762451381.364864] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=9 ttl=229 time=187 ms
+[1762451382.369260] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=10 ttl=229 time=190 ms
+[1762451383.382366] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=11 ttl=229 time=202 ms
+[1762451384.371393] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=12 ttl=229 time=190 ms
+[1762451385.370253] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=13 ttl=229 time=188 ms
+[1762451386.372304] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=14 ttl=229 time=188 ms
+[1762451387.386089] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=15 ttl=229 time=201 ms
+[1762451388.374698] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=16 ttl=229 time=187 ms
+[1762451389.381322] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=17 ttl=229 time=192 ms
+[1762451390.377921] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=18 ttl=229 time=187 ms
+[1762451391.379300] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=19 ttl=229 time=187 ms
+[1762451392.380905] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=20 ttl=229 time=187 ms
+[1762451393.382528] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=21 ttl=229 time=188 ms
+[1762451394.410093] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=22 ttl=229 time=214 ms
+[1762451395.402305] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=23 ttl=229 time=204 ms
+[1762451396.386893] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=24 ttl=229 time=187 ms
+[1762451397.388530] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=25 ttl=229 time=187 ms
+[1762451398.390196] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=26 ttl=229 time=188 ms
+[1762451399.391800] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=27 ttl=229 time=187 ms
+[1762451400.393203] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=28 ttl=229 time=187 ms
+[1762451401.395083] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=29 ttl=229 time=188 ms
+[1762451402.396745] 64 bytes from ec2-52-79-154-21.ap-northeast-2.compute.amazonaws.com (52.79.154.21): icmp_seq=30 ttl=229 time=187 ms
+
+--- avdbs.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 187.218/190.230/213.514/6.191 ms

@@ -1,0 +1,35 @@
+PING ddizi.im (104.26.11.10) 56(84) bytes of data.
+[1762049202.830405] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=1 ttl=52 time=8.19 ms
+[1762049203.811977] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=2 ttl=52 time=8.21 ms
+[1762049204.813246] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=3 ttl=52 time=8.09 ms
+[1762049205.819999] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=4 ttl=52 time=13.3 ms
+[1762049206.816282] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=5 ttl=52 time=8.05 ms
+[1762049207.817887] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=6 ttl=52 time=8.26 ms
+[1762049208.819302] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=7 ttl=52 time=8.22 ms
+[1762049209.820447] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=8 ttl=52 time=7.98 ms
+[1762049210.833954] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=9 ttl=52 time=20.1 ms
+[1762049211.823423] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=10 ttl=52 time=8.08 ms
+[1762049212.824391] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=11 ttl=52 time=8.29 ms
+[1762049213.831994] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=12 ttl=52 time=14.3 ms
+[1762049214.844838] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=13 ttl=52 time=25.6 ms
+[1762049215.829122] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=14 ttl=52 time=8.02 ms
+[1762049216.830543] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=15 ttl=52 time=8.04 ms
+[1762049217.844917] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=16 ttl=52 time=20.9 ms
+[1762049218.833946] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=17 ttl=52 time=8.70 ms
+[1762049219.835299] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=18 ttl=52 time=8.12 ms
+[1762049220.836906] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=19 ttl=52 time=8.18 ms
+[1762049221.838447] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=20 ttl=52 time=8.13 ms
+[1762049222.842736] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=21 ttl=52 time=10.9 ms
+[1762049223.840294] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=22 ttl=52 time=8.11 ms
+[1762049224.841754] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=23 ttl=52 time=8.11 ms
+[1762049225.860157] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=24 ttl=52 time=25.0 ms
+[1762049226.844944] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=25 ttl=52 time=8.32 ms
+[1762049227.846409] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=26 ttl=52 time=8.04 ms
+[1762049228.860896] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=27 ttl=52 time=21.3 ms
+[1762049229.849260] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=28 ttl=52 time=8.11 ms
+[1762049230.851996] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=29 ttl=52 time=9.28 ms
+[1762049231.852979] 64 bytes from 104.26.11.10 (104.26.11.10): icmp_seq=30 ttl=52 time=8.49 ms
+
+--- ddizi.im ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 7.975/11.079/25.565/5.419 ms

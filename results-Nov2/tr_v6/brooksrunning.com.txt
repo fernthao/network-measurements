@@ -1,0 +1,1 @@
+traceroute6: brooksrunning.com: No address associated with hostname

@@ -1,0 +1,35 @@
+PING vettix.org (18.238.25.26) 56(84) bytes of data.
+[1762466087.760212] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=1 ttl=243 time=20.1 ms
+[1762466088.751670] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=2 ttl=243 time=25.0 ms
+[1762466089.734233] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=3 ttl=243 time=6.11 ms
+[1762466090.802705] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=4 ttl=243 time=73.0 ms
+[1762466091.753704] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=5 ttl=243 time=22.6 ms
+[1762466092.762762] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=6 ttl=243 time=29.7 ms
+[1762466093.739940] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=7 ttl=243 time=5.94 ms
+[1762466094.742608] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=8 ttl=243 time=7.24 ms
+[1762466095.745664] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=9 ttl=243 time=8.68 ms
+[1762466096.766572] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=10 ttl=243 time=27.6 ms
+[1762466097.746861] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=11 ttl=243 time=5.98 ms
+[1762466098.748055] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=12 ttl=243 time=5.75 ms
+[1762466099.797583] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=13 ttl=243 time=54.1 ms
+[1762466100.772590] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=14 ttl=243 time=27.6 ms
+[1762466101.794665] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=15 ttl=243 time=47.7 ms
+[1762466102.756408] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=16 ttl=243 time=7.46 ms
+[1762466103.809606] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=17 ttl=243 time=58.8 ms
+[1762466104.764484] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=18 ttl=243 time=12.7 ms
+[1762466105.807675] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=19 ttl=243 time=53.8 ms
+[1762466106.785566] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=20 ttl=243 time=30.6 ms
+[1762466107.819633] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=21 ttl=243 time=62.7 ms
+[1762466108.764754] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=22 ttl=243 time=5.86 ms
+[1762466109.776627] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=23 ttl=243 time=16.4 ms
+[1762466110.767999] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=24 ttl=243 time=6.04 ms
+[1762466111.769256] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=25 ttl=243 time=5.97 ms
+[1762466112.845756] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=26 ttl=243 time=81.6 ms
+[1762466113.772097] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=27 ttl=243 time=5.99 ms
+[1762466114.773587] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=28 ttl=243 time=6.07 ms
+[1762466115.816459] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=29 ttl=243 time=47.5 ms
+[1762466116.781556] 64 bytes from server-18-238-25-26.cmh68.r.cloudfront.net (18.238.25.26): icmp_seq=30 ttl=243 time=10.8 ms
+
+--- vettix.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 5.753/25.984/81.608/22.673 ms

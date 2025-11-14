@@ -1,0 +1,35 @@
+PING prokabaddi.com (34.110.155.89) 56(84) bytes of data.
+[1762052337.394667] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=1 ttl=114 time=14.1 ms
+[1762052338.368486] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=2 ttl=114 time=14.4 ms
+[1762052339.370067] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=3 ttl=114 time=14.2 ms
+[1762052340.371637] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=4 ttl=114 time=14.2 ms
+[1762052341.373313] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=5 ttl=114 time=14.2 ms
+[1762052342.374857] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=6 ttl=114 time=14.1 ms
+[1762052343.397091] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=7 ttl=114 time=34.8 ms
+[1762052344.377446] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=8 ttl=114 time=14.1 ms
+[1762052345.378935] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=9 ttl=114 time=14.2 ms
+[1762052346.395131] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=10 ttl=114 time=28.8 ms
+[1762052347.389338] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=11 ttl=114 time=21.8 ms
+[1762052348.382826] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=12 ttl=114 time=14.1 ms
+[1762052349.384398] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=13 ttl=114 time=14.2 ms
+[1762052350.385848] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=14 ttl=114 time=14.1 ms
+[1762052351.387168] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=15 ttl=114 time=14.0 ms
+[1762052352.388613] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=16 ttl=114 time=14.1 ms
+[1762052353.390219] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=17 ttl=114 time=14.2 ms
+[1762052354.391798] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=18 ttl=114 time=14.2 ms
+[1762052355.393311] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=19 ttl=114 time=14.1 ms
+[1762052356.394617] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=20 ttl=114 time=14.1 ms
+[1762052357.396124] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=21 ttl=114 time=14.1 ms
+[1762052358.397387] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=22 ttl=114 time=14.0 ms
+[1762052359.399103] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=23 ttl=114 time=14.3 ms
+[1762052360.400851] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=24 ttl=114 time=14.3 ms
+[1762052361.402532] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=25 ttl=114 time=14.2 ms
+[1762052362.406231] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=26 ttl=114 time=16.3 ms
+[1762052363.405850] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=27 ttl=114 time=14.2 ms
+[1762052364.407581] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=28 ttl=114 time=14.3 ms
+[1762052365.409085] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=29 ttl=114 time=14.3 ms
+[1762052366.410870] 64 bytes from 89.155.110.34.bc.googleusercontent.com (34.110.155.89): icmp_seq=30 ttl=114 time=14.3 ms
+
+--- prokabaddi.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 14.014/15.673/34.838/4.600 ms

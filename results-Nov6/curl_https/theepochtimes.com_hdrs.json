@@ -1,0 +1,14 @@
+{"date":["Thu, 06 Nov 2025 16:53:59 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"cf-ray":["99a61c362ae1d130-ORD"],
+"cache-control":["s-maxage=60, stale-while-revalidate"],
+"vary":["RSC, Next-Router-State-Tree, Next-Router-Prefetch","accept-encoding"],
+"x-nextjs-cache":["HIT"],
+"x-powered-by":["Next.js"],
+"age":["6"],
+"cf-cache-status":["HIT"],
+"nel":["{\"success_fraction\":0.1,\"failure_fraction\":0.1,\"report_to\":\"cf-nel-endpoint\",\"max_age\":604800,\"include_subdomains\":true}"],
+"report-to":["{\"endpoints\":[{\"url\":\"https:\\/\\/v4.cf-nel.com\\/report\"}],\"group\":\"cf-nel-endpoint\",\"max_age\":604800},{\"endpoints\":[{\"url\":\"https:\\/\\/v4.cf-nel.com\\/report\"}],\"group\":\"default\",\"max_age\":604800}"],
+"reporting-endpoints":["cf-nel-endpoint=\"https://v4.cf-nel.com/report\", default=\"https://v4.cf-nel.com/report\""],
+"server":["cloudflare"]
+}

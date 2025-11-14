@@ -1,0 +1,35 @@
+PING immobilienscout24.de (3.170.131.121) 56(84) bytes of data.
+[1762447950.477611] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=1 ttl=243 time=102 ms
+[1762447951.376631] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=2 ttl=243 time=17.7 ms
+[1762447952.366680] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=3 ttl=243 time=5.80 ms
+[1762447953.483732] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=4 ttl=243 time=121 ms
+[1762447954.446804] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=5 ttl=243 time=81.8 ms
+[1762447955.465762] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=6 ttl=243 time=99.5 ms
+[1762447956.400697] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=7 ttl=243 time=32.5 ms
+[1762447957.396688] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=8 ttl=243 time=26.7 ms
+[1762447958.377904] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=9 ttl=243 time=5.93 ms
+[1762447959.381763] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=10 ttl=243 time=8.34 ms
+[1762447960.405537] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=11 ttl=243 time=30.4 ms
+[1762447961.394772] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=12 ttl=243 time=17.9 ms
+[1762447962.411713] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=13 ttl=243 time=33.7 ms
+[1762447963.386293] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=14 ttl=243 time=6.14 ms
+[1762447964.389733] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=15 ttl=243 time=8.05 ms
+[1762447965.395710] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=16 ttl=243 time=12.6 ms
+[1762447966.390953] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=17 ttl=243 time=5.88 ms
+[1762447967.475103] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=18 ttl=243 time=88.7 ms
+[1762447968.397924] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=19 ttl=243 time=10.5 ms
+[1762447969.398748] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=20 ttl=243 time=9.51 ms
+[1762447970.404650] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=21 ttl=243 time=13.6 ms
+[1762447971.407731] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=22 ttl=243 time=14.6 ms
+[1762447972.401702] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=23 ttl=243 time=6.69 ms
+[1762447973.481837] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=24 ttl=243 time=84.9 ms
+[1762447974.448713] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=25 ttl=243 time=50.5 ms
+[1762447975.436684] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=26 ttl=243 time=36.5 ms
+[1762447976.409868] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=27 ttl=243 time=7.77 ms
+[1762447977.444066] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=28 ttl=243 time=40.9 ms
+[1762447978.417939] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=29 ttl=243 time=13.5 ms
+[1762447979.427948] 64 bytes from server-3-170-131-121.cmh68.r.cloudfront.net (3.170.131.121): icmp_seq=30 ttl=243 time=21.7 ms
+
+--- immobilienscout24.de ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 5.799/33.831/120.661/33.716 ms

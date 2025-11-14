@@ -1,0 +1,35 @@
+PING somosbelcorp.com (54.204.198.80) 56(84) bytes of data.
+[1762460270.712689] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=1 ttl=241 time=19.5 ms
+[1762460271.682411] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=2 ttl=241 time=19.4 ms
+[1762460272.683895] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=3 ttl=241 time=19.1 ms
+[1762460273.685752] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=4 ttl=241 time=19.4 ms
+[1762460274.687463] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=5 ttl=241 time=19.3 ms
+[1762460275.689276] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=6 ttl=241 time=19.4 ms
+[1762460276.690876] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=7 ttl=241 time=19.2 ms
+[1762460277.692617] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=8 ttl=241 time=19.3 ms
+[1762460278.694074] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=9 ttl=241 time=19.1 ms
+[1762460279.695749] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=10 ttl=241 time=19.3 ms
+[1762460280.697479] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=11 ttl=241 time=19.3 ms
+[1762460281.699087] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=12 ttl=241 time=19.2 ms
+[1762460282.700583] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=13 ttl=241 time=19.2 ms
+[1762460283.702066] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=14 ttl=241 time=19.2 ms
+[1762460284.703621] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=15 ttl=241 time=19.2 ms
+[1762460285.704966] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=16 ttl=241 time=19.1 ms
+[1762460286.706728] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=17 ttl=241 time=19.3 ms
+[1762460287.708484] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=18 ttl=241 time=19.3 ms
+[1762460288.710488] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=19 ttl=241 time=19.5 ms
+[1762460289.712069] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=20 ttl=241 time=19.1 ms
+[1762460290.713851] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=21 ttl=241 time=19.3 ms
+[1762460291.715447] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=22 ttl=241 time=19.2 ms
+[1762460292.717050] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=23 ttl=241 time=19.3 ms
+[1762460293.718806] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=24 ttl=241 time=19.4 ms
+[1762460294.720248] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=25 ttl=241 time=19.1 ms
+[1762460295.722037] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=26 ttl=241 time=19.4 ms
+[1762460296.723805] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=27 ttl=241 time=19.4 ms
+[1762460297.725279] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=28 ttl=241 time=19.2 ms
+[1762460298.726856] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=29 ttl=241 time=19.4 ms
+[1762460299.728431] 64 bytes from ec2-54-204-198-80.compute-1.amazonaws.com (54.204.198.80): icmp_seq=30 ttl=241 time=19.3 ms
+
+--- somosbelcorp.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 19.083/19.281/19.532/0.112 ms

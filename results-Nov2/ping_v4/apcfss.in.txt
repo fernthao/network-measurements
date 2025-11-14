@@ -1,0 +1,35 @@
+PING apcfss.in (99.84.152.85) 56(84) bytes of data.
+[1762052804.091618] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=1 ttl=237 time=115 ms
+[1762052804.997492] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=2 ttl=237 time=109 ms
+[1762052805.999514] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=3 ttl=237 time=109 ms
+[1762052807.002077] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=4 ttl=237 time=109 ms
+[1762052808.001941] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=5 ttl=237 time=109 ms
+[1762052809.002736] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=6 ttl=237 time=109 ms
+[1762052810.003778] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=7 ttl=237 time=109 ms
+[1762052811.047120] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=8 ttl=237 time=152 ms
+[1762052812.003961] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=9 ttl=237 time=109 ms
+[1762052813.004905] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=10 ttl=237 time=109 ms
+[1762052814.007099] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=11 ttl=237 time=110 ms
+[1762052815.005997] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=12 ttl=237 time=109 ms
+[1762052816.019098] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=13 ttl=237 time=121 ms
+[1762052817.007240] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=14 ttl=237 time=109 ms
+[1762052818.008998] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=15 ttl=237 time=110 ms
+[1762052819.007825] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=16 ttl=237 time=109 ms
+[1762052820.008813] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=17 ttl=237 time=109 ms
+[1762052821.008856] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=18 ttl=237 time=109 ms
+[1762052822.011014] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=19 ttl=237 time=111 ms
+[1762052823.024161] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=20 ttl=237 time=124 ms
+[1762052824.049199] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=21 ttl=237 time=149 ms
+[1762052825.009165] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=22 ttl=237 time=109 ms
+[1762052826.010040] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=23 ttl=237 time=109 ms
+[1762052827.011154] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=24 ttl=237 time=109 ms
+[1762052828.011398] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=25 ttl=237 time=109 ms
+[1762052829.011261] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=26 ttl=237 time=109 ms
+[1762052830.012116] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=27 ttl=237 time=109 ms
+[1762052831.012092] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=28 ttl=237 time=109 ms
+[1762052832.013182] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=29 ttl=237 time=109 ms
+[1762052833.013082] 64 bytes from server-99-84-152-85.fra56.r.cloudfront.net (99.84.152.85): icmp_seq=30 ttl=237 time=109 ms
+
+--- apcfss.in ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29016ms
+rtt min/avg/max/mdev = 108.533/112.780/152.131/10.659 ms

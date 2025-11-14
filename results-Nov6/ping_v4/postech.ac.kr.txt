@@ -1,0 +1,35 @@
+PING postech.ac.kr (141.223.5.166) 56(84) bytes of data.
+[1762467701.990225] 64 bytes from 141.223.5.166: icmp_seq=1 ttl=229 time=190 ms
+[1762467702.170835] 64 bytes from 141.223.5.166: icmp_seq=2 ttl=229 time=180 ms
+[1762467703.180474] 64 bytes from 141.223.5.166: icmp_seq=3 ttl=229 time=189 ms
+[1762467704.174513] 64 bytes from 141.223.5.166: icmp_seq=4 ttl=229 time=183 ms
+[1762467705.180437] 64 bytes from 141.223.5.166: icmp_seq=5 ttl=229 time=188 ms
+[1762467706.183354] 64 bytes from 141.223.5.166: icmp_seq=6 ttl=229 time=191 ms
+[1762467707.174346] 64 bytes from 141.223.5.166: icmp_seq=7 ttl=229 time=181 ms
+[1762467708.170906] 64 bytes from 141.223.5.166: icmp_seq=8 ttl=229 time=177 ms
+[1762467709.171198] 64 bytes from 141.223.5.166: icmp_seq=9 ttl=229 time=177 ms
+[1762467710.171627] 64 bytes from 141.223.5.166: icmp_seq=10 ttl=229 time=177 ms
+[1762467711.172244] 64 bytes from 141.223.5.166: icmp_seq=11 ttl=229 time=177 ms
+[1762467712.191660] 64 bytes from 141.223.5.166: icmp_seq=12 ttl=229 time=196 ms
+[1762467713.186517] 64 bytes from 141.223.5.166: icmp_seq=13 ttl=229 time=191 ms
+[1762467714.178444] 64 bytes from 141.223.5.166: icmp_seq=14 ttl=229 time=182 ms
+[1762467715.174777] 64 bytes from 141.223.5.166: icmp_seq=15 ttl=229 time=177 ms
+[1762467716.175295] 64 bytes from 141.223.5.166: icmp_seq=16 ttl=229 time=177 ms
+[1762467717.175682] 64 bytes from 141.223.5.166: icmp_seq=17 ttl=229 time=177 ms
+[1762467718.176225] 64 bytes from 141.223.5.166: icmp_seq=18 ttl=229 time=177 ms
+[1762467719.257272] 64 bytes from 141.223.5.166: icmp_seq=19 ttl=229 time=258 ms
+[1762467720.176678] 64 bytes from 141.223.5.166: icmp_seq=20 ttl=229 time=177 ms
+[1762467721.180414] 64 bytes from 141.223.5.166: icmp_seq=21 ttl=229 time=181 ms
+[1762467722.177914] 64 bytes from 141.223.5.166: icmp_seq=22 ttl=229 time=177 ms
+[1762467723.226573] 64 bytes from 141.223.5.166: icmp_seq=23 ttl=229 time=224 ms
+[1762467724.181463] 64 bytes from 141.223.5.166: icmp_seq=24 ttl=229 time=178 ms
+[1762467725.182819] 64 bytes from 141.223.5.166: icmp_seq=25 ttl=229 time=177 ms
+[1762467726.184039] 64 bytes from 141.223.5.166: icmp_seq=26 ttl=229 time=177 ms
+[1762467727.185372] 64 bytes from 141.223.5.166: icmp_seq=27 ttl=229 time=177 ms
+[1762467728.186584] 64 bytes from 141.223.5.166: icmp_seq=28 ttl=229 time=177 ms
+[1762467729.206495] 64 bytes from 141.223.5.166: icmp_seq=29 ttl=229 time=196 ms
+[1762467730.190170] 64 bytes from 141.223.5.166: icmp_seq=30 ttl=229 time=177 ms
+
+--- postech.ac.kr ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 38223ms
+rtt min/avg/max/mdev = 177.039/185.516/257.910/16.582 ms

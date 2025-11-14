@@ -1,0 +1,35 @@
+PING decathlon.net (204.74.99.103) 56(84) bytes of data.
+[1762457220.008703] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=1 ttl=52 time=16.9 ms
+[1762457220.998872] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=2 ttl=52 time=25.8 ms
+[1762457221.996878] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=3 ttl=52 time=21.7 ms
+[1762457222.992432] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=4 ttl=52 time=15.2 ms
+[1762457223.994881] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=5 ttl=52 time=16.1 ms
+[1762457225.003945] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=6 ttl=52 time=23.6 ms
+[1762457225.997083] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=7 ttl=52 time=15.7 ms
+[1762457227.011946] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=8 ttl=52 time=29.5 ms
+[1762457228.068821] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=9 ttl=52 time=85.5 ms
+[1762457228.999592] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=10 ttl=52 time=15.4 ms
+[1762457230.001419] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=11 ttl=52 time=15.4 ms
+[1762457231.076030] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=12 ttl=52 time=89.2 ms
+[1762457232.002600] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=13 ttl=52 time=15.3 ms
+[1762457233.004940] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=14 ttl=52 time=16.9 ms
+[1762457234.013077] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=15 ttl=52 time=24.7 ms
+[1762457235.030906] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=16 ttl=52 time=42.5 ms
+[1762457236.005920] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=17 ttl=52 time=16.7 ms
+[1762457237.005523] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=18 ttl=52 time=15.2 ms
+[1762457238.026037] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=19 ttl=52 time=35.1 ms
+[1762457239.054959] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=20 ttl=52 time=63.6 ms
+[1762457240.022917] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=21 ttl=52 time=30.7 ms
+[1762457241.011749] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=22 ttl=52 time=18.6 ms
+[1762457242.029820] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=23 ttl=52 time=35.8 ms
+[1762457243.010336] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=24 ttl=52 time=15.2 ms
+[1762457244.058859] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=25 ttl=52 time=63.2 ms
+[1762457245.047982] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=26 ttl=52 time=51.8 ms
+[1762457246.011890] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=27 ttl=52 time=15.6 ms
+[1762457247.014818] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=28 ttl=52 time=17.6 ms
+[1762457248.013944] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=29 ttl=52 time=15.8 ms
+[1762457249.035957] 64 bytes from 204.74.99.103 (204.74.99.103): icmp_seq=30 ttl=52 time=36.7 ms
+
+--- decathlon.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29027ms
+rtt min/avg/max/mdev = 15.195/30.026/89.158/20.507 ms

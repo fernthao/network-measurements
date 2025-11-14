@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 19:47:00 GMT"],
+"content-type":["text/html"],
+"server":["cloudflare"],
+"cf-ray":["99a719aa7b32f824-ORD"],
+"cf-cache-status":["HIT"],
+"age":["194169"],
+"last-modified":["Tue, 04 Nov 2025 13:21:05 GMT"],
+"strict-transport-security":["max-age=31536000"],
+"content-security-policy":["frame-ancestors 'self'"],
+"surrogate-control":["max-age=432000"],
+"surrogate-key":["www.accedo.tv 66fee39c7a83b5fc86321572 pageId:66fee39c7a83b5fc86321571 66fee39c7a83b5fc863216e4 66fee39c7a83b5fc8632159c"],
+"x-frame-options":["SAMEORIGIN"],
+"x-lambda-id":["1fad5f67-35a5-44ca-8f58-7378146317cf"],
+"vary":["Accept-Encoding"],
+"set-cookie":["_cfuvid=sYkD0fUQQpnVJJSEnxwBGz6t38B6ZztkiA33FcWps3k-1762458420939-0.0.1.1-604800000; path=/; domain=.www.accedo.tv; HttpOnly; Secure; SameSite=None"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

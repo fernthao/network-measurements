@@ -1,0 +1,9 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 21:39:31 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"vary":["Accept-Encoding","Accept-Encoding"],
+"set-cookie":["s-common=hk9dgm5efuc0jhb46qilf58tho; path=/; domain=.svk-native.ru; secure; HttpOnly; SameSite=None","_csrf=814fffbec0b67ecb09ab1dec162dd6670735a2939a5399d27f88ac8f248d5adaa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22JJTfODTc8aIs9eX1XNG4-Onp5AOHmkn3%22%3B%7D; path=/; domain=.svk-native.ru; secure; HttpOnly; SameSite=None"],
+"expires":["Thu, 19 Nov 1981 08:52:00 GMT"],
+"cache-control":["no-store, no-cache, must-revalidate"],
+"pragma":["no-cache"]
+}

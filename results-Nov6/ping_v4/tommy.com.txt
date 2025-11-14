@@ -1,0 +1,35 @@
+PING tommy.com (23.202.5.88) 56(84) bytes of data.
+[1762452155.554666] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=1 ttl=52 time=104 ms
+[1762452156.456350] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=2 ttl=52 time=18.4 ms
+[1762452157.454572] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=3 ttl=52 time=14.8 ms
+[1762452158.541461] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=4 ttl=52 time=101 ms
+[1762452159.536380] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=5 ttl=52 time=93.5 ms
+[1762452160.488452] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=6 ttl=52 time=43.8 ms
+[1762452161.478452] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=7 ttl=52 time=31.6 ms
+[1762452162.472580] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=8 ttl=52 time=23.8 ms
+[1762452163.547518] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=9 ttl=52 time=97.5 ms
+[1762452164.492259] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=10 ttl=52 time=40.5 ms
+[1762452165.485520] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=11 ttl=52 time=31.9 ms
+[1762452166.487451] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=12 ttl=52 time=32.6 ms
+[1762452167.486653] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=13 ttl=52 time=29.7 ms
+[1762452168.496539] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=14 ttl=52 time=37.6 ms
+[1762452169.483550] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=15 ttl=52 time=22.6 ms
+[1762452170.552611] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=16 ttl=52 time=89.6 ms
+[1762452171.595421] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=17 ttl=52 time=130 ms
+[1762452172.551377] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=18 ttl=52 time=84.7 ms
+[1762452173.562568] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=19 ttl=52 time=93.9 ms
+[1762452174.522735] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=20 ttl=52 time=52.8 ms
+[1762452175.545321] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=21 ttl=52 time=74.2 ms
+[1762452176.492433] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=22 ttl=52 time=19.7 ms
+[1762452177.550438] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=23 ttl=52 time=76.6 ms
+[1762452178.601570] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=24 ttl=52 time=126 ms
+[1762452179.575390] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=25 ttl=52 time=98.5 ms
+[1762452180.539308] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=26 ttl=52 time=60.6 ms
+[1762452181.524480] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=27 ttl=52 time=43.8 ms
+[1762452182.504374] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=28 ttl=52 time=22.5 ms
+[1762452183.507486] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=29 ttl=52 time=23.7 ms
+[1762452184.515618] 64 bytes from a23-202-5-88.deploy.static.akamaitechnologies.com (23.202.5.88): icmp_seq=30 ttl=52 time=29.7 ms
+
+--- tommy.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 14.774/58.319/130.400/34.822 ms

@@ -1,0 +1,35 @@
+PING enjin.com (104.19.253.34) 56(84) bytes of data.
+[1762465078.847542] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=1 ttl=52 time=10.5 ms
+[1762465079.834828] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=2 ttl=52 time=8.94 ms
+[1762465080.835968] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=3 ttl=52 time=8.80 ms
+[1762465081.837977] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=4 ttl=52 time=8.69 ms
+[1762465082.840322] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=5 ttl=52 time=8.96 ms
+[1762465083.866622] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=6 ttl=52 time=34.0 ms
+[1762465084.842771] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=7 ttl=52 time=8.85 ms
+[1762465085.843707] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=8 ttl=52 time=8.66 ms
+[1762465086.846416] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=9 ttl=52 time=9.40 ms
+[1762465087.849418] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=10 ttl=52 time=10.7 ms
+[1762465088.849611] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=11 ttl=52 time=8.95 ms
+[1762465089.850839] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=12 ttl=52 time=8.90 ms
+[1762465090.852097] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=13 ttl=52 time=8.95 ms
+[1762465091.853477] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=14 ttl=52 time=9.14 ms
+[1762465092.854570] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=15 ttl=52 time=8.80 ms
+[1762465093.858415] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=16 ttl=52 time=10.6 ms
+[1762465094.858615] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=17 ttl=52 time=8.82 ms
+[1762465095.860769] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=18 ttl=52 time=8.83 ms
+[1762465096.862882] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=19 ttl=52 time=8.79 ms
+[1762465097.865021] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=20 ttl=52 time=8.85 ms
+[1762465098.868356] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=21 ttl=52 time=11.1 ms
+[1762465099.867327] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=22 ttl=52 time=8.72 ms
+[1762465100.869464] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=23 ttl=52 time=8.93 ms
+[1762465101.870456] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=24 ttl=52 time=8.74 ms
+[1762465102.875567] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=25 ttl=52 time=11.8 ms
+[1762465103.874742] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=26 ttl=52 time=8.89 ms
+[1762465104.878395] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=27 ttl=52 time=11.4 ms
+[1762465105.909363] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=28 ttl=52 time=40.7 ms
+[1762465106.902572] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=29 ttl=52 time=32.0 ms
+[1762465107.880898] 64 bytes from 104.19.253.34 (104.19.253.34): icmp_seq=30 ttl=52 time=9.06 ms
+
+--- enjin.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 8.656/11.979/40.670/7.995 ms

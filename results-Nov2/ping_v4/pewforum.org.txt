@@ -1,0 +1,35 @@
+PING pewforum.org (192.0.66.2) 56(84) bytes of data.
+[1762059335.537604] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=1 ttl=51 time=15.2 ms
+[1762059336.520696] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=2 ttl=51 time=14.8 ms
+[1762059337.525104] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=3 ttl=51 time=15.1 ms
+[1762059338.526878] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=4 ttl=51 time=15.3 ms
+[1762059339.528158] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=5 ttl=51 time=15.0 ms
+[1762059340.529550] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=6 ttl=51 time=15.0 ms
+[1762059341.536781] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=7 ttl=51 time=20.9 ms
+[1762059342.531915] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=8 ttl=51 time=14.9 ms
+[1762059343.586709] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=9 ttl=51 time=68.5 ms
+[1762059344.537299] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=10 ttl=51 time=17.3 ms
+[1762059345.536529] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=11 ttl=51 time=14.9 ms
+[1762059346.537816] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=12 ttl=51 time=15.0 ms
+[1762059347.574865] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=13 ttl=51 time=50.6 ms
+[1762059348.541396] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=14 ttl=51 time=15.1 ms
+[1762059349.543974] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=15 ttl=51 time=16.1 ms
+[1762059350.544413] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=16 ttl=51 time=15.0 ms
+[1762059351.545642] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=17 ttl=51 time=14.9 ms
+[1762059352.555679] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=18 ttl=51 time=23.7 ms
+[1762059353.560622] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=19 ttl=51 time=26.6 ms
+[1762059354.554680] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=20 ttl=51 time=18.8 ms
+[1762059355.552682] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=21 ttl=51 time=15.0 ms
+[1762059356.554023] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=22 ttl=51 time=15.0 ms
+[1762059357.555518] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=23 ttl=51 time=15.1 ms
+[1762059358.556844] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=24 ttl=51 time=15.1 ms
+[1762059359.558189] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=25 ttl=51 time=14.9 ms
+[1762059360.560153] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=26 ttl=51 time=15.0 ms
+[1762059361.561871] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=27 ttl=51 time=15.4 ms
+[1762059362.563180] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=28 ttl=51 time=15.0 ms
+[1762059363.564522] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=29 ttl=51 time=15.0 ms
+[1762059364.565888] 64 bytes from 192.0.66.2 (192.0.66.2): icmp_seq=30 ttl=51 time=15.1 ms
+
+--- pewforum.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 14.769/19.115/68.546/11.393 ms

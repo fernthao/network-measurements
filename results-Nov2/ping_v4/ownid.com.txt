@@ -1,0 +1,35 @@
+PING ownid.com (18.238.25.22) 56(84) bytes of data.
+[1762053883.665521] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=1 ttl=243 time=6.00 ms
+[1762053884.653782] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=2 ttl=243 time=20.9 ms
+[1762053885.639941] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=3 ttl=243 time=5.85 ms
+[1762053886.641334] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=4 ttl=243 time=5.95 ms
+[1762053887.642655] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=5 ttl=243 time=5.92 ms
+[1762053888.655947] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=6 ttl=243 time=17.9 ms
+[1762053889.645010] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=7 ttl=243 time=5.85 ms
+[1762053890.647341] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=8 ttl=243 time=5.91 ms
+[1762053891.651003] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=9 ttl=243 time=8.22 ms
+[1762053892.649432] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=10 ttl=243 time=5.89 ms
+[1762053893.650627] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=11 ttl=243 time=5.93 ms
+[1762053894.651822] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=12 ttl=243 time=5.99 ms
+[1762053895.653085] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=13 ttl=243 time=5.84 ms
+[1762053896.659961] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=14 ttl=243 time=11.4 ms
+[1762053897.662828] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=15 ttl=243 time=12.6 ms
+[1762053898.658179] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=16 ttl=243 time=6.01 ms
+[1762053899.659688] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=17 ttl=243 time=6.05 ms
+[1762053900.660840] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=18 ttl=243 time=5.78 ms
+[1762053901.662341] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=19 ttl=243 time=6.07 ms
+[1762053902.663750] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=20 ttl=243 time=5.95 ms
+[1762053903.664950] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=21 ttl=243 time=5.73 ms
+[1762053904.667195] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=22 ttl=243 time=6.85 ms
+[1762053905.667595] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=23 ttl=243 time=6.19 ms
+[1762053906.668969] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=24 ttl=243 time=6.03 ms
+[1762053907.670101] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=25 ttl=243 time=5.85 ms
+[1762053908.671372] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=26 ttl=243 time=5.93 ms
+[1762053909.672680] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=27 ttl=243 time=5.88 ms
+[1762053910.685995] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=28 ttl=243 time=17.9 ms
+[1762053911.685833] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=29 ttl=243 time=16.5 ms
+[1762053912.677162] 64 bytes from server-18-238-25-22.cmh68.r.cloudfront.net (18.238.25.22): icmp_seq=30 ttl=243 time=5.84 ms
+
+--- ownid.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 5.731/8.090/20.900/4.331 ms

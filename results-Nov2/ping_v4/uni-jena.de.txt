@@ -1,0 +1,35 @@
+PING uni-jena.de (141.35.104.79) 56(84) bytes of data.
+[1762054447.454457] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=1 ttl=42 time=115 ms
+[1762054448.326224] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=2 ttl=42 time=114 ms
+[1762054449.327999] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=3 ttl=42 time=115 ms
+[1762054450.329770] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=4 ttl=42 time=114 ms
+[1762054451.331581] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=5 ttl=42 time=115 ms
+[1762054452.333403] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=6 ttl=42 time=114 ms
+[1762054453.335397] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=7 ttl=42 time=115 ms
+[1762054454.336993] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=8 ttl=42 time=114 ms
+[1762054455.338636] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=9 ttl=42 time=114 ms
+[1762054456.340279] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=10 ttl=42 time=114 ms
+[1762054457.341943] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=11 ttl=42 time=114 ms
+[1762054458.343546] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=12 ttl=42 time=114 ms
+[1762054459.344983] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=13 ttl=42 time=114 ms
+[1762054460.346209] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=14 ttl=42 time=114 ms
+[1762054461.347533] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=15 ttl=42 time=114 ms
+[1762054462.349114] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=16 ttl=42 time=114 ms
+[1762054463.350621] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=17 ttl=42 time=114 ms
+[1762054464.352517] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=18 ttl=42 time=114 ms
+[1762054465.354380] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=19 ttl=42 time=114 ms
+[1762054466.356108] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=20 ttl=42 time=114 ms
+[1762054467.357885] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=21 ttl=42 time=114 ms
+[1762054468.359546] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=22 ttl=42 time=114 ms
+[1762054469.360963] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=23 ttl=42 time=114 ms
+[1762054470.362231] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=24 ttl=42 time=114 ms
+[1762054471.363664] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=25 ttl=42 time=114 ms
+[1762054472.365291] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=26 ttl=42 time=114 ms
+[1762054473.367299] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=27 ttl=42 time=115 ms
+[1762054474.368999] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=28 ttl=42 time=114 ms
+[1762054475.370887] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=29 ttl=42 time=114 ms
+[1762054476.372477] 64 bytes from cms-proxy-01.uni-jena.de (141.35.104.79): icmp_seq=30 ttl=42 time=114 ms
+
+--- uni-jena.de ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 114.161/114.381/114.627/0.119 ms

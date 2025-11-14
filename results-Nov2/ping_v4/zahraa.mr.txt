@@ -1,0 +1,35 @@
+PING zahraa.mr (172.67.162.38) 56(84) bytes of data.
+[1762050843.977363] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=1 ttl=52 time=8.41 ms
+[1762050844.966032] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=2 ttl=52 time=10.4 ms
+[1762050845.965542] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=3 ttl=52 time=8.13 ms
+[1762050846.967247] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=4 ttl=52 time=8.24 ms
+[1762050847.968802] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=5 ttl=52 time=8.11 ms
+[1762050848.970196] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=6 ttl=52 time=8.01 ms
+[1762050849.972041] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=7 ttl=52 time=8.35 ms
+[1762050850.973661] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=8 ttl=52 time=8.14 ms
+[1762050851.980352] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=9 ttl=52 time=13.3 ms
+[1762050852.978298] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=10 ttl=52 time=9.52 ms
+[1762050853.978710] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=11 ttl=52 time=8.08 ms
+[1762050854.980404] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=12 ttl=52 time=8.20 ms
+[1762050855.981970] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=13 ttl=52 time=8.16 ms
+[1762050856.987267] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=14 ttl=52 time=11.9 ms
+[1762050857.985165] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=15 ttl=52 time=8.43 ms
+[1762050858.986724] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=16 ttl=52 time=8.23 ms
+[1762050860.012322] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=17 ttl=52 time=32.1 ms
+[1762050860.988985] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=18 ttl=52 time=8.21 ms
+[1762050861.990474] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=19 ttl=52 time=8.05 ms
+[1762050862.992141] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=20 ttl=52 time=8.23 ms
+[1762050863.993774] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=21 ttl=52 time=8.18 ms
+[1762050864.995302] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=22 ttl=52 time=8.07 ms
+[1762050866.020391] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=23 ttl=52 time=31.6 ms
+[1762050867.034366] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=24 ttl=52 time=44.6 ms
+[1762050868.000243] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=25 ttl=52 time=9.57 ms
+[1762050869.016383] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=26 ttl=52 time=24.7 ms
+[1762050870.000131] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=27 ttl=52 time=8.32 ms
+[1762050871.000971] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=28 ttl=52 time=8.39 ms
+[1762050872.035315] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=29 ttl=52 time=41.9 ms
+[1762050873.034327] 64 bytes from 172.67.162.38 (172.67.162.38): icmp_seq=30 ttl=52 time=40.6 ms
+
+--- zahraa.mr ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 8.012/14.203/44.560/11.350 ms

@@ -1,0 +1,5 @@
+PING fix-price.com (91.221.165.158) 56(84) bytes of data.
+
+--- fix-price.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29682ms
+

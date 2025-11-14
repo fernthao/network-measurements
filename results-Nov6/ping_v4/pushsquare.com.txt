@@ -1,0 +1,35 @@
+PING pushsquare.com (104.26.15.246) 56(84) bytes of data.
+[1762461522.551062] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=1 ttl=52 time=33.0 ms
+[1762461523.562753] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=2 ttl=52 time=58.4 ms
+[1762461524.533003] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=3 ttl=52 time=26.8 ms
+[1762461525.515494] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=4 ttl=52 time=8.21 ms
+[1762461526.536457] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=5 ttl=52 time=27.7 ms
+[1762461527.518831] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=6 ttl=52 time=8.11 ms
+[1762461528.520420] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=7 ttl=52 time=8.24 ms
+[1762461529.521976] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=8 ttl=52 time=8.14 ms
+[1762461530.536459] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=9 ttl=52 time=21.2 ms
+[1762461531.530654] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=10 ttl=52 time=13.6 ms
+[1762461532.527613] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=11 ttl=52 time=8.52 ms
+[1762461533.528411] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=12 ttl=52 time=8.20 ms
+[1762461534.574607] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=13 ttl=52 time=52.9 ms
+[1762461535.532582] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=14 ttl=52 time=9.65 ms
+[1762461536.532448] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=15 ttl=52 time=8.36 ms
+[1762461537.557823] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=16 ttl=52 time=32.0 ms
+[1762461538.542737] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=17 ttl=52 time=15.5 ms
+[1762461539.537303] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=18 ttl=52 time=8.22 ms
+[1762461540.559702] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=19 ttl=52 time=29.1 ms
+[1762461541.541705] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=20 ttl=52 time=9.61 ms
+[1762461542.544593] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=21 ttl=52 time=10.4 ms
+[1762461543.573761] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=22 ttl=52 time=37.6 ms
+[1762461544.585730] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=23 ttl=52 time=47.6 ms
+[1762461545.548300] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=24 ttl=52 time=8.14 ms
+[1762461546.552861] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=25 ttl=52 time=11.2 ms
+[1762461547.553558] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=26 ttl=52 time=10.5 ms
+[1762461548.600615] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=27 ttl=52 time=55.7 ms
+[1762461549.554946] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=28 ttl=52 time=8.11 ms
+[1762461550.559684] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=29 ttl=52 time=11.4 ms
+[1762461551.558222] 64 bytes from 104.26.15.246 (104.26.15.246): icmp_seq=30 ttl=52 time=8.26 ms
+
+--- pushsquare.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 8.105/20.147/58.414/15.858 ms

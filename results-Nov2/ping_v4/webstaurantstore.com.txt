@@ -1,0 +1,35 @@
+PING webstaurantstore.com (104.17.74.50) 56(84) bytes of data.
+[1762047330.739222] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=1 ttl=52 time=8.77 ms
+[1762047331.727570] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=2 ttl=52 time=8.90 ms
+[1762047332.729830] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=3 ttl=52 time=9.87 ms
+[1762047333.729218] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=4 ttl=52 time=8.99 ms
+[1762047334.764026] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=5 ttl=52 time=42.3 ms
+[1762047335.762816] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=6 ttl=52 time=39.3 ms
+[1762047336.733868] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=7 ttl=52 time=8.76 ms
+[1762047337.736182] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=8 ttl=52 time=8.85 ms
+[1762047338.738800] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=9 ttl=52 time=10.1 ms
+[1762047339.738719] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=10 ttl=52 time=8.63 ms
+[1762047340.740864] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=11 ttl=52 time=8.80 ms
+[1762047341.755711] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=12 ttl=52 time=22.5 ms
+[1762047342.744033] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=13 ttl=52 time=9.00 ms
+[1762047343.748657] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=14 ttl=52 time=12.3 ms
+[1762047344.747016] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=15 ttl=52 time=8.88 ms
+[1762047345.753693] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=16 ttl=52 time=14.4 ms
+[1762047346.752974] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=17 ttl=52 time=11.8 ms
+[1762047347.779989] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=18 ttl=52 time=37.7 ms
+[1762047348.753247] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=19 ttl=52 time=8.92 ms
+[1762047349.766959] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=20 ttl=52 time=21.3 ms
+[1762047350.756317] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=21 ttl=52 time=9.01 ms
+[1762047351.757515] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=22 ttl=52 time=8.89 ms
+[1762047352.757775] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=23 ttl=52 time=8.65 ms
+[1762047353.760637] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=24 ttl=52 time=9.61 ms
+[1762047354.761794] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=25 ttl=52 time=8.81 ms
+[1762047355.837738] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=26 ttl=52 time=82.6 ms
+[1762047356.765749] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=27 ttl=52 time=8.74 ms
+[1762047357.768038] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=28 ttl=52 time=8.94 ms
+[1762047358.769246] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=29 ttl=52 time=8.78 ms
+[1762047359.770696] 64 bytes from 104.17.74.50 (104.17.74.50): icmp_seq=30 ttl=52 time=8.99 ms
+
+--- webstaurantstore.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.634/15.774/82.635/15.578 ms

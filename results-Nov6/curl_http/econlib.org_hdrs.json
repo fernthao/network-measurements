@@ -1,0 +1,17 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 22:09:36 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"content-length":["139777"],
+"vary":["Accept-Encoding","Accept-Encoding","Accept-Encoding","Accept-Encoding,Cookie"],
+"access-control-allow-headers":["X-API-KEY, Origin, X-Requested-With, Content-Type, Accept, Access-Control-Request-Method"],
+"access-control-allow-methods":["GET, POST"],
+"access-control-allow-origin":["\"*\""],
+"allow":["GET, POST"],
+"link":["<https://www.econlib.org/wp-json/>; rel=\"https://api.w.org/\""],
+"x-powered-by":["WP Engine"],
+"x-cacheable":["SHORT"],
+"cache-control":["max-age=600, must-revalidate"],
+"accept-ranges":["bytes"],
+"x-cache":["HIT: 17"],
+"x-cache-group":["normal"]
+}

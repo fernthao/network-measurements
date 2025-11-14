@@ -1,0 +1,35 @@
+PING newtrack.info (185.85.122.11) 56(84) bytes of data.
+[1762458423.320071] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=1 ttl=46 time=148 ms
+[1762458423.465904] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=2 ttl=46 time=146 ms
+[1762458424.474373] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=3 ttl=46 time=152 ms
+[1762458425.473218] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=4 ttl=46 time=150 ms
+[1762458426.532195] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=5 ttl=46 time=207 ms
+[1762458427.471800] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=6 ttl=46 time=145 ms
+[1762458428.501266] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=7 ttl=46 time=173 ms
+[1762458429.525209] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=8 ttl=46 time=196 ms
+[1762458430.480199] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=9 ttl=46 time=149 ms
+[1762458431.477919] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=10 ttl=46 time=146 ms
+[1762458432.485239] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=11 ttl=46 time=151 ms
+[1762458433.506362] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=12 ttl=46 time=171 ms
+[1762458434.483208] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=13 ttl=46 time=146 ms
+[1762458435.561482] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=14 ttl=46 time=223 ms
+[1762458436.486198] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=15 ttl=46 time=147 ms
+[1762458437.539186] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=16 ttl=46 time=198 ms
+[1762458438.515203] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=17 ttl=46 time=173 ms
+[1762458439.513303] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=18 ttl=46 time=170 ms
+[1762458440.490086] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=19 ttl=46 time=146 ms
+[1762458441.494180] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=20 ttl=46 time=148 ms
+[1762458442.508068] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=21 ttl=46 time=161 ms
+[1762458443.515244] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=22 ttl=46 time=166 ms
+[1762458444.495865] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=23 ttl=46 time=145 ms
+[1762458445.500115] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=24 ttl=46 time=148 ms
+[1762458446.498888] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=25 ttl=46 time=145 ms
+[1762458447.506300] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=26 ttl=46 time=151 ms
+[1762458448.502131] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=27 ttl=46 time=146 ms
+[1762458449.504050] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=28 ttl=46 time=146 ms
+[1762458450.505967] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=29 ttl=46 time=146 ms
+[1762458451.513227] 64 bytes from ns1.host-id.ru (185.85.122.11): icmp_seq=30 ttl=46 time=151 ms
+
+--- newtrack.info ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29318ms
+rtt min/avg/max/mdev = 145.418/159.561/222.856/20.532 ms

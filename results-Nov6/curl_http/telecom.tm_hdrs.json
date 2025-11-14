@@ -1,0 +1,13 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 19:55:36 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"content-length":["65868"],
+"x-frame-options":["DENY"],
+"content-language":["tk"],
+"vary":["origin, Cookie"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["same-origin"],
+"cross-origin-opener-policy":["same-origin"],
+"set-cookie":["sessionid=n8wsmw49zs5wwuudcdhoesgeg28lf2zj; expires=Thu, 20 Nov 2025 19:55:36 GMT; HttpOnly; Max-Age=1209600; Path=/; SameSite=Lax"],
+"x-cache":["BYPASS"]
+}

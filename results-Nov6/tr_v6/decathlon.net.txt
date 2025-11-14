@@ -1,0 +1,1 @@
+traceroute6: decathlon.net: No address associated with hostname

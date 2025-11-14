@@ -1,0 +1,35 @@
+PING dhl.com (156.137.3.32) 56(84) bytes of data.
+[1762444909.779592] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=1 ttl=239 time=18.9 ms
+[1762444910.657682] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=2 ttl=239 time=27.8 ms
+[1762444911.706493] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=3 ttl=239 time=75.4 ms
+[1762444912.676622] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=4 ttl=239 time=43.8 ms
+[1762444913.666354] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=5 ttl=239 time=32.5 ms
+[1762444914.654679] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=6 ttl=239 time=19.0 ms
+[1762444915.656081] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=7 ttl=239 time=19.0 ms
+[1762444916.657363] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=8 ttl=239 time=18.9 ms
+[1762444917.684463] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=9 ttl=239 time=44.7 ms
+[1762444918.691650] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=10 ttl=239 time=50.0 ms
+[1762444919.676677] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=11 ttl=239 time=33.8 ms
+[1762444920.664562] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=12 ttl=239 time=19.5 ms
+[1762444921.665819] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=13 ttl=239 time=18.9 ms
+[1762444922.702653] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=14 ttl=239 time=54.4 ms
+[1762444923.670830] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=15 ttl=239 time=20.8 ms
+[1762444924.678648] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=16 ttl=239 time=27.5 ms
+[1762444925.672512] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=17 ttl=239 time=19.5 ms
+[1762444926.677644] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=18 ttl=239 time=22.7 ms
+[1762444927.693442] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=19 ttl=239 time=37.5 ms
+[1762444928.676647] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=20 ttl=239 time=18.9 ms
+[1762444929.713699] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=21 ttl=239 time=54.7 ms
+[1762444930.679964] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=22 ttl=239 time=18.9 ms
+[1762444931.690482] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=23 ttl=239 time=28.1 ms
+[1762444932.685467] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=24 ttl=239 time=21.6 ms
+[1762444933.684872] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=25 ttl=239 time=19.0 ms
+[1762444934.704663] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=26 ttl=239 time=37.4 ms
+[1762444935.693626] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=27 ttl=239 time=24.6 ms
+[1762444936.690212] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=28 ttl=239 time=19.2 ms
+[1762444937.698515] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=29 ttl=239 time=26.0 ms
+[1762444938.692765] 64 bytes from 156.137.3.32 (156.137.3.32): icmp_seq=30 ttl=239 time=18.9 ms
+
+--- dhl.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 18.853/29.734/75.416/14.040 ms

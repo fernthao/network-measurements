@@ -1,0 +1,31 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-06T22:12:54.526Z
+    response_time: !!timestamp 2025-11-06T22:12:54.526Z
+    message_size: 70b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 45631
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 2
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'imgeng.in. IN A'
+      ANSWER_SECTION:
+        - 'imgeng.in. 7 IN A 18.220.36.161'
+        - 'imgeng.in. 7 IN A 3.134.173.125'

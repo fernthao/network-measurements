@@ -1,0 +1,12 @@
+{"date":["Thu, 06 Nov 2025 22:02:31 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"transfer-encoding":["chunked"],
+"connection":["keep-alive"],
+"x-frame-options":["SAMEORIGIN"],
+"referrer-policy":["same-origin"],
+"cache-control":["private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"],
+"expires":["Thu, 01 Jan 1970 00:00:01 GMT"],
+"server":["cloudflare"],
+"cf-ray":["99a7e02d3d32ee43-WAW"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

@@ -1,0 +1,16 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 21:11:56 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"strict-transport-security":["max-age=31536000"],
+"vary":["Accept-Encoding","accept, content-type, cookie"],
+"last-modified":["Thu, 06 Nov 2025 21:10:03 GMT"],
+"cache-control":["max-age=188, must-revalidate"],
+"x-nananana":["Batcache-Hit"],
+"x-hacker":["Want root?  Visit join.a8c.com/hacker and mention this header."],
+"host-header":["WordPress.com"],
+"x-frame-options":["SAMEORIGIN"],
+"link":["<https://wp.me/PabtcN-a>; rel=shortlink"],
+"x-ac":["31.mdw _dca HIT"],
+"alt-svc":["h3=\":443\"; ma=86400"],
+"server-timing":["a8c-cdn, dc;desc=mdw, cache;desc=HIT;dur=2.0"]
+}

@@ -1,0 +1,18 @@
+{"server":["CloudFront"],
+"content-type":["text/html; charset=UTF-8"],
+"date":["Thu, 06 Nov 2025 14:36:21 GMT"],
+"last-modified":["Thu, 06 Nov 2025 14:33:01 GMT"],
+"etag":["\"1762439581\""],
+"cache-control":["max-age=31536000, public"],
+"content-language":["en"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["SAMEORIGIN"],
+"expires":["Sun, 19 Nov 1978 05:00:00 GMT"],
+"vary":["Cookie,Accept-Encoding"],
+"x-cache":["Hit from cloudfront"],
+"via":["1.1 bbf175c94294473684e8193e0dd6dd0e.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P4"],
+"x-amz-cf-id":["1VuPDoizlvwQqSIzZUsL2ME5ATeXsqB3e3Fwh1PF-YR7hXZB4P79bQ=="],
+"age":["17853"],
+"x-xss-protection":["1; mode=block"]
+}

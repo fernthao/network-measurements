@@ -1,0 +1,13 @@
+{"date":["Thu, 06 Nov 2025 22:07:31 GMT"],
+"content-type":["text/plain; charset=UTF-8"],
+"content-length":["15"],
+"strict-transport-security":["max-age=31536000; includeSubDomains; preload"],
+"x-frame-options":["SAMEORIGIN"],
+"referrer-policy":["same-origin"],
+"cache-control":["private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"],
+"expires":["Thu, 01 Jan 1970 00:00:01 GMT"],
+"set-cookie":["_cfuvid=0okCX3oup8iLwEyA5ProCAmcjLAA0ssOmGnczZwnXTE-1762466851835-0.0.1.1-604800000; path=/; domain=.cfecdn.com; HttpOnly; Secure; SameSite=None"],
+"server":["cloudflare"],
+"cf-ray":["99a7e77eba1086d8-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

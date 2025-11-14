@@ -1,0 +1,11 @@
+{"server":["nginx"],
+"date":["Thu, 06 Nov 2025 22:22:27 GMT"],
+"content-type":["text/html;charset=UTF-8"],
+"connection":["close"],
+"cms-container":["8bfd23c0d51e67ac"],
+"set-cookie":["JSESSIONID=5CB77A111B2E9BAEDB0708FE83E927CF; Path=/; secure; HttpOnly; SameSite=Lax; HttpOnly","kor-month=Y; Max-Age=2592000; Expires=Sat, 06 Dec 2025 22:22:27 GMT; Path=/; secure; HttpOnly; SameSite=Laxkor/; HttpOnly","kor-day=Y; Max-Age=59853; Expires=Fri, 07 Nov 2025 15:00:00 GMT; Path=/; secure; HttpOnly; SameSite=Laxkor/; HttpOnly","kor-30min=Y; Max-Age=1800; Expires=Thu, 06 Nov 2025 22:52:27 GMT; Path=/; secure; HttpOnly; SameSite=Laxkor/; HttpOnly","locale=ko; Path=/; secure; HttpOnly; SameSite=Lax"],
+"content-security-policy":["","frame-ancestors 'self' https://*.postech.ac.kr"],
+"content-language":["ko-KR"],
+"x-xss-protection":["1; mode=block"],
+"x-frame-options":["ALLOW-FROM https://*.postech.ac.kr"]
+}

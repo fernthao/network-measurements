@@ -1,0 +1,35 @@
+PING solaredge.com (108.156.172.92) 56(84) bytes of data.
+[1762048365.481193] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=1 ttl=243 time=6.35 ms
+[1762048366.467558] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=2 ttl=243 time=6.02 ms
+[1762048367.469201] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=3 ttl=243 time=6.15 ms
+[1762048368.472845] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=4 ttl=243 time=8.31 ms
+[1762048369.472297] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=5 ttl=243 time=6.01 ms
+[1762048370.474866] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=6 ttl=243 time=7.12 ms
+[1762048371.475141] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=7 ttl=243 time=5.96 ms
+[1762048372.476589] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=8 ttl=243 time=6.01 ms
+[1762048373.477928] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=9 ttl=243 time=5.99 ms
+[1762048374.479226] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=10 ttl=243 time=6.07 ms
+[1762048375.482745] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=11 ttl=243 time=8.28 ms
+[1762048376.481955] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=12 ttl=243 time=5.83 ms
+[1762048377.483294] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=13 ttl=243 time=6.00 ms
+[1762048378.485842] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=14 ttl=243 time=7.19 ms
+[1762048379.486101] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=15 ttl=243 time=5.91 ms
+[1762048380.492189] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=16 ttl=243 time=10.6 ms
+[1762048381.536105] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=17 ttl=243 time=52.4 ms
+[1762048382.500810] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=18 ttl=243 time=15.4 ms
+[1762048383.499856] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=19 ttl=243 time=12.6 ms
+[1762048384.495371] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=20 ttl=243 time=6.11 ms
+[1762048385.496667] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=21 ttl=243 time=6.06 ms
+[1762048386.498203] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=22 ttl=243 time=6.26 ms
+[1762048387.507886] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=23 ttl=243 time=14.4 ms
+[1762048388.501191] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=24 ttl=243 time=5.97 ms
+[1762048389.502564] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=25 ttl=243 time=6.03 ms
+[1762048390.503896] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=26 ttl=243 time=5.99 ms
+[1762048391.507787] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=27 ttl=243 time=8.63 ms
+[1762048392.521784] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=28 ttl=243 time=20.8 ms
+[1762048393.509191] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=29 ttl=243 time=6.12 ms
+[1762048394.513912] 64 bytes from server-108-156-172-92.cmh68.r.cloudfront.net (108.156.172.92): icmp_seq=30 ttl=243 time=9.37 ms
+
+--- solaredge.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 5.834/9.463/52.410/8.694 ms

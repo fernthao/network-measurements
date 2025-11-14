@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 16:18:37 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"cf-ray":["99a5e869e93deb62-ORD"],
+"x-start-stamp":["1762423596377"],
+"cache-control":["max-age=1800, public"],
+"cf-cache-status":["HIT"],
+"age":["22126"],
+"set-cookie":["__cf_bm=7TfKVmATTD081V1fd9ocCyRpTOCoUFbzMoZmCJ8CJTY-1762445917-1.0.1.1-xNNS.ImLA7UI.ISCXMJcLK9c.roX5SsCOFCf_DNLNaJOMQUANuikH3E4tysHeyHeGSq3j0iwqx.FxLHqM63BZyktE0RpvcUG6Uw.nx1qy9o; path=/; expires=Thu, 06-Nov-25 16:48:37 GMT; domain=.nitrotype.com; HttpOnly; Secure; SameSite=None","_cfuvid=kNfkjJUCB5fH5ckppEUJ6l7WhMqxEc6yqGPbRPjXpVU-1762445917781-0.0.1.1-604800000; path=/; domain=.nitrotype.com; HttpOnly; Secure; SameSite=None"],
+"strict-transport-security":["max-age=0; includeSubDomains; preload"],
+"expect-ct":["max-age=86400, enforce"],
+"referrer-policy":["same-origin"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1; mode=block"],
+"server":["cloudflare"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

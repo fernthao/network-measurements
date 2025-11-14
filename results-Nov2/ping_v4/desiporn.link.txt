@@ -1,0 +1,35 @@
+PING desiporn.link (172.67.159.76) 56(84) bytes of data.
+[1762057474.488545] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=1 ttl=52 time=8.41 ms
+[1762057475.476016] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=2 ttl=52 time=8.13 ms
+[1762057476.477725] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=3 ttl=52 time=8.26 ms
+[1762057477.482680] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=4 ttl=52 time=11.5 ms
+[1762057478.481373] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=5 ttl=52 time=8.23 ms
+[1762057479.482856] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=6 ttl=52 time=8.06 ms
+[1762057480.489630] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=7 ttl=52 time=13.4 ms
+[1762057481.486214] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=8 ttl=52 time=8.22 ms
+[1762057482.487838] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=9 ttl=52 time=8.22 ms
+[1762057483.491949] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=10 ttl=52 time=10.6 ms
+[1762057484.491643] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=11 ttl=52 time=8.31 ms
+[1762057485.493204] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=12 ttl=52 time=8.26 ms
+[1762057486.494981] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=13 ttl=52 time=8.36 ms
+[1762057487.510630] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=14 ttl=52 time=22.3 ms
+[1762057488.498431] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=15 ttl=52 time=8.36 ms
+[1762057489.500088] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=16 ttl=52 time=8.21 ms
+[1762057490.501850] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=17 ttl=52 time=8.35 ms
+[1762057491.503584] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=18 ttl=52 time=8.41 ms
+[1762057492.505091] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=19 ttl=52 time=8.10 ms
+[1762057493.506539] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=20 ttl=52 time=8.13 ms
+[1762057494.508288] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=21 ttl=52 time=8.28 ms
+[1762057495.509823] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=22 ttl=52 time=8.09 ms
+[1762057496.511327] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=23 ttl=52 time=8.23 ms
+[1762057497.512817] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=24 ttl=52 time=8.10 ms
+[1762057498.514479] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=25 ttl=52 time=8.24 ms
+[1762057499.516211] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=26 ttl=52 time=8.28 ms
+[1762057500.519974] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=27 ttl=52 time=10.3 ms
+[1762057501.519393] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=28 ttl=52 time=8.16 ms
+[1762057502.520826] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=29 ttl=52 time=8.13 ms
+[1762057503.522717] 64 bytes from 172.67.159.76 (172.67.159.76): icmp_seq=30 ttl=52 time=8.56 ms
+
+--- desiporn.link ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 8.057/9.137/22.257/2.706 ms

@@ -1,0 +1,35 @@
+PING dragonball-multiverse.com (212.129.51.63) 56(84) bytes of data.
+[1762460770.495148] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=1 ttl=46 time=129 ms
+[1762460771.351894] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=2 ttl=46 time=95.5 ms
+[1762460772.352973] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=3 ttl=46 time=94.6 ms
+[1762460773.354902] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=4 ttl=46 time=94.6 ms
+[1762460774.360737] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=5 ttl=46 time=98.6 ms
+[1762460775.360746] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=6 ttl=46 time=96.8 ms
+[1762460776.381770] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=7 ttl=46 time=116 ms
+[1762460777.365771] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=8 ttl=46 time=97.7 ms
+[1762460778.364406] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=9 ttl=46 time=94.2 ms
+[1762460779.401906] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=10 ttl=46 time=130 ms
+[1762460780.400756] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=11 ttl=46 time=128 ms
+[1762460781.369147] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=12 ttl=46 time=94.2 ms
+[1762460782.372900] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=13 ttl=46 time=96.5 ms
+[1762460783.407894] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=14 ttl=46 time=130 ms
+[1762460784.407700] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=15 ttl=46 time=128 ms
+[1762460785.375017] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=16 ttl=46 time=94.2 ms
+[1762460786.413742] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=17 ttl=46 time=131 ms
+[1762460787.378381] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=18 ttl=46 time=94.3 ms
+[1762460788.383973] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=19 ttl=46 time=98.3 ms
+[1762460789.407864] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=20 ttl=46 time=121 ms
+[1762460790.409861] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=21 ttl=46 time=120 ms
+[1762460791.393890] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=22 ttl=46 time=103 ms
+[1762460792.458049] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=23 ttl=46 time=166 ms
+[1762460793.408853] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=24 ttl=46 time=116 ms
+[1762460794.398773] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=25 ttl=46 time=104 ms
+[1762460795.447771] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=26 ttl=46 time=151 ms
+[1762460796.438903] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=27 ttl=46 time=140 ms
+[1762460797.398728] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=28 ttl=46 time=98.6 ms
+[1762460798.396344] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=29 ttl=46 time=94.3 ms
+[1762460799.397786] 64 bytes from hyrule-dbm.salagir.com (212.129.51.63): icmp_seq=30 ttl=46 time=94.1 ms
+
+--- dragonball-multiverse.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 94.111/111.599/165.747/19.417 ms

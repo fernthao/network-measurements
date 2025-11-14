@@ -1,0 +1,34 @@
+PING elcomercio.pe (23.200.156.214) 56(84) bytes of data.
+[1762448195.042504] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=1 ttl=52 time=23.0 ms
+[1762448196.035015] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=2 ttl=52 time=29.2 ms
+[1762448197.022932] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=3 ttl=52 time=15.5 ms
+[1762448198.023932] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=4 ttl=52 time=14.7 ms
+[1762448199.025988] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=5 ttl=52 time=14.8 ms
+[1762448200.082779] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=6 ttl=52 time=69.5 ms
+[1762448201.113884] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=7 ttl=52 time=98.8 ms
+[1762448202.129771] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=8 ttl=52 time=114 ms
+[1762448203.151849] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=9 ttl=52 time=134 ms
+[1762448204.144025] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=10 ttl=52 time=125 ms
+[1762448205.034457] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=11 ttl=52 time=14.2 ms
+[1762448206.074949] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=12 ttl=52 time=53.2 ms
+[1762448207.053046] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=13 ttl=52 time=29.8 ms
+[1762448208.109852] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=14 ttl=52 time=85.5 ms
+[1762448209.114038] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=15 ttl=52 time=88.7 ms
+[1762448210.075867] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=16 ttl=52 time=48.5 ms
+[1762448211.047868] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=17 ttl=52 time=18.8 ms
+[1762448212.072894] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=18 ttl=52 time=41.6 ms
+[1762448213.125979] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=19 ttl=52 time=92.7 ms
+[1762448214.088859] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=20 ttl=52 time=53.7 ms
+[1762448215.052823] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=21 ttl=52 time=15.7 ms
+[1762448216.111873] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=22 ttl=52 time=72.8 ms
+[1762448218.091037] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=24 ttl=52 time=26.9 ms
+[1762448219.087058] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=25 ttl=52 time=21.7 ms
+[1762448220.081209] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=26 ttl=52 time=14.0 ms
+[1762448221.095038] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=27 ttl=52 time=26.5 ms
+[1762448222.094799] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=28 ttl=52 time=24.5 ms
+[1762448223.086259] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=29 ttl=52 time=14.2 ms
+[1762448224.096945] 64 bytes from a23-200-156-214.deploy.static.akamaitechnologies.com (23.200.156.214): icmp_seq=30 ttl=52 time=23.4 ms
+
+--- elcomercio.pe ping statistics ---
+30 packets transmitted, 29 received, 3.33333% packet loss, time 29070ms
+rtt min/avg/max/mdev = 14.008/48.439/133.906/36.725 ms

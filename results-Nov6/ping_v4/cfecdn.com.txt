@@ -1,0 +1,35 @@
+PING cfecdn.com (104.18.89.116) 56(84) bytes of data.
+[1762466812.158373] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=1 ttl=52 time=8.94 ms
+[1762466813.166285] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=2 ttl=52 time=30.6 ms
+[1762466814.146353] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=3 ttl=52 time=8.76 ms
+[1762466815.161629] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=4 ttl=52 time=21.9 ms
+[1762466816.154334] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=5 ttl=52 time=13.5 ms
+[1762466817.151247] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=6 ttl=52 time=8.70 ms
+[1762466818.153183] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=7 ttl=52 time=8.66 ms
+[1762466819.155281] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=8 ttl=52 time=8.77 ms
+[1762466820.169356] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=9 ttl=52 time=20.9 ms
+[1762466821.161405] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=10 ttl=52 time=10.8 ms
+[1762466822.161692] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=11 ttl=52 time=8.95 ms
+[1762466823.163282] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=12 ttl=52 time=9.20 ms
+[1762466824.164487] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=13 ttl=52 time=8.90 ms
+[1762466825.165629] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=14 ttl=52 time=8.83 ms
+[1762466826.167241] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=15 ttl=52 time=9.34 ms
+[1762466827.168454] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=16 ttl=52 time=8.88 ms
+[1762466828.191348] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=17 ttl=52 time=30.6 ms
+[1762466829.174388] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=18 ttl=52 time=11.8 ms
+[1762466830.173725] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=19 ttl=52 time=8.97 ms
+[1762466831.178406] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=20 ttl=52 time=12.4 ms
+[1762466832.176682] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=21 ttl=52 time=8.68 ms
+[1762466833.202677] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=22 ttl=52 time=32.7 ms
+[1762466834.180946] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=23 ttl=52 time=8.97 ms
+[1762466835.185014] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=24 ttl=52 time=11.7 ms
+[1762466836.184103] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=25 ttl=52 time=8.74 ms
+[1762466837.189388] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=26 ttl=52 time=12.2 ms
+[1762466838.187404] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=27 ttl=52 time=8.79 ms
+[1762466839.208449] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=28 ttl=52 time=27.8 ms
+[1762466840.191575] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=29 ttl=52 time=8.85 ms
+[1762466841.194487] 64 bytes from 104.18.89.116 (104.18.89.116): icmp_seq=30 ttl=52 time=10.6 ms
+
+--- cfecdn.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 8.661/13.277/32.690/7.463 ms

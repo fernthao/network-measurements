@@ -1,0 +1,2 @@
+simplecastaudio.com: No address associated with hostname
+Cannot handle "host" cmdline arg `simplecastaudio.com' on position 1 (argc 7)

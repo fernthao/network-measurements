@@ -1,0 +1,35 @@
+PING wetransfer.net (3.160.22.10) 56(84) bytes of data.
+[1762451925.893141] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=1 ttl=243 time=7.29 ms
+[1762451926.905299] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=2 ttl=243 time=19.9 ms
+[1762451927.892444] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=3 ttl=243 time=5.85 ms
+[1762451928.963282] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=4 ttl=243 time=75.5 ms
+[1762451929.956410] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=5 ttl=243 time=66.9 ms
+[1762451930.919459] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=6 ttl=243 time=28.8 ms
+[1762451931.897933] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=7 ttl=243 time=5.76 ms
+[1762451932.915330] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=8 ttl=243 time=21.1 ms
+[1762451933.966201] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=9 ttl=243 time=70.6 ms
+[1762451934.928377] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=10 ttl=243 time=30.9 ms
+[1762451935.918360] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=11 ttl=243 time=19.6 ms
+[1762451936.906723] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=12 ttl=243 time=5.92 ms
+[1762451937.939421] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=13 ttl=243 time=37.3 ms
+[1762451938.955608] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=14 ttl=243 time=51.8 ms
+[1762451939.910720] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=15 ttl=243 time=5.84 ms
+[1762451940.965430] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=16 ttl=243 time=59.3 ms
+[1762451941.914351] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=17 ttl=243 time=6.67 ms
+[1762451942.926518] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=18 ttl=243 time=16.7 ms
+[1762451943.937406] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=19 ttl=243 time=26.5 ms
+[1762451944.949544] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=20 ttl=243 time=36.7 ms
+[1762451945.920686] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=21 ttl=243 time=5.83 ms
+[1762451946.945374] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=22 ttl=243 time=29.4 ms
+[1762451948.008531] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=23 ttl=243 time=91.3 ms
+[1762451949.027404] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=24 ttl=243 time=110 ms
+[1762451949.943502] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=25 ttl=243 time=24.8 ms
+[1762451950.933417] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=26 ttl=243 time=13.6 ms
+[1762451951.952296] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=27 ttl=243 time=30.5 ms
+[1762451952.939269] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=28 ttl=243 time=15.6 ms
+[1762451953.979491] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=29 ttl=243 time=53.8 ms
+[1762451954.947404] 64 bytes from server-3-160-22-10.cmh68.r.cloudfront.net (3.160.22.10): icmp_seq=30 ttl=243 time=20.5 ms
+
+--- wetransfer.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 5.758/33.125/109.572/27.027 ms

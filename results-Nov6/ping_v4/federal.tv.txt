@@ -1,0 +1,35 @@
+PING federal.tv (104.26.12.71) 56(84) bytes of data.
+[1762467927.225608] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=1 ttl=52 time=8.34 ms
+[1762467928.218446] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=2 ttl=52 time=15.3 ms
+[1762467929.212942] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=3 ttl=52 time=8.10 ms
+[1762467930.214671] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=4 ttl=52 time=8.39 ms
+[1762467931.258560] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=5 ttl=52 time=50.3 ms
+[1762467932.218559] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=6 ttl=52 time=8.57 ms
+[1762467933.220151] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=7 ttl=52 time=8.25 ms
+[1762467934.221938] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=8 ttl=52 time=8.39 ms
+[1762467935.225402] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=9 ttl=52 time=10.1 ms
+[1762467936.225431] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=10 ttl=52 time=8.78 ms
+[1762467937.226943] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=11 ttl=52 time=8.27 ms
+[1762467938.229599] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=12 ttl=52 time=9.27 ms
+[1762467939.230271] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=13 ttl=52 time=8.39 ms
+[1762467940.231957] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=14 ttl=52 time=8.24 ms
+[1762467941.241549] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=15 ttl=52 time=16.2 ms
+[1762467942.234867] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=16 ttl=52 time=8.10 ms
+[1762467943.236400] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=17 ttl=52 time=8.15 ms
+[1762467944.238157] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=18 ttl=52 time=8.33 ms
+[1762467945.309427] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=19 ttl=52 time=77.8 ms
+[1762467946.240494] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=20 ttl=52 time=7.99 ms
+[1762467947.252585] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=21 ttl=52 time=18.7 ms
+[1762467948.243481] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=22 ttl=52 time=8.55 ms
+[1762467949.245590] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=23 ttl=52 time=8.66 ms
+[1762467950.247406] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=24 ttl=52 time=8.37 ms
+[1762467951.249105] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=25 ttl=52 time=8.21 ms
+[1762467952.250624] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=26 ttl=52 time=8.11 ms
+[1762467953.253438] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=27 ttl=52 time=9.38 ms
+[1762467954.253868] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=28 ttl=52 time=8.12 ms
+[1762467955.255493] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=29 ttl=52 time=8.26 ms
+[1762467956.257388] 64 bytes from 104.26.12.71 (104.26.12.71): icmp_seq=30 ttl=52 time=8.47 ms
+
+--- federal.tv ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 7.994/13.007/77.840/14.334 ms

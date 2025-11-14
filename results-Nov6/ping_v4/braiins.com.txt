@@ -1,0 +1,35 @@
+PING braiins.com (198.202.211.1) 56(84) bytes of data.
+[1762459737.617614] 64 bytes from 198.202.211.1: icmp_seq=1 ttl=52 time=9.15 ms
+[1762459737.810840] 64 bytes from 198.202.211.1: icmp_seq=2 ttl=52 time=18.7 ms
+[1762459738.826914] 64 bytes from 198.202.211.1: icmp_seq=3 ttl=52 time=32.8 ms
+[1762459739.830693] 64 bytes from 198.202.211.1: icmp_seq=4 ttl=52 time=34.5 ms
+[1762459740.806311] 64 bytes from 198.202.211.1: icmp_seq=5 ttl=52 time=8.79 ms
+[1762459741.808499] 64 bytes from 198.202.211.1: icmp_seq=6 ttl=52 time=8.91 ms
+[1762459742.824898] 64 bytes from 198.202.211.1: icmp_seq=7 ttl=52 time=24.1 ms
+[1762459743.815877] 64 bytes from 198.202.211.1: icmp_seq=8 ttl=52 time=13.7 ms
+[1762459744.831861] 64 bytes from 198.202.211.1: icmp_seq=9 ttl=52 time=27.6 ms
+[1762459745.881844] 64 bytes from 198.202.211.1: icmp_seq=10 ttl=52 time=75.6 ms
+[1762459746.824872] 64 bytes from 198.202.211.1: icmp_seq=11 ttl=52 time=16.8 ms
+[1762459747.836831] 64 bytes from 198.202.211.1: icmp_seq=12 ttl=52 time=26.6 ms
+[1762459748.836777] 64 bytes from 198.202.211.1: icmp_seq=13 ttl=52 time=24.6 ms
+[1762459749.822852] 64 bytes from 198.202.211.1: icmp_seq=14 ttl=52 time=8.78 ms
+[1762459750.859965] 64 bytes from 198.202.211.1: icmp_seq=15 ttl=52 time=43.8 ms
+[1762459751.825935] 64 bytes from 198.202.211.1: icmp_seq=16 ttl=52 time=8.80 ms
+[1762459752.871023] 64 bytes from 198.202.211.1: icmp_seq=17 ttl=52 time=51.8 ms
+[1762459753.829994] 64 bytes from 198.202.211.1: icmp_seq=18 ttl=52 time=8.79 ms
+[1762459754.859950] 64 bytes from 198.202.211.1: icmp_seq=19 ttl=52 time=36.6 ms
+[1762459755.834170] 64 bytes from 198.202.211.1: icmp_seq=20 ttl=52 time=8.95 ms
+[1762459756.836006] 64 bytes from 198.202.211.1: icmp_seq=21 ttl=52 time=9.56 ms
+[1762459757.843757] 64 bytes from 198.202.211.1: icmp_seq=22 ttl=52 time=15.5 ms
+[1762459758.839852] 64 bytes from 198.202.211.1: icmp_seq=23 ttl=52 time=9.81 ms
+[1762459759.839540] 64 bytes from 198.202.211.1: icmp_seq=24 ttl=52 time=8.74 ms
+[1762459760.849756] 64 bytes from 198.202.211.1: icmp_seq=25 ttl=52 time=16.9 ms
+[1762459761.842740] 64 bytes from 198.202.211.1: icmp_seq=26 ttl=52 time=8.75 ms
+[1762459762.867742] 64 bytes from 198.202.211.1: icmp_seq=27 ttl=52 time=32.1 ms
+[1762459763.844857] 64 bytes from 198.202.211.1: icmp_seq=28 ttl=52 time=8.81 ms
+[1762459764.854957] 64 bytes from 198.202.211.1: icmp_seq=29 ttl=52 time=16.9 ms
+[1762459765.848191] 64 bytes from 198.202.211.1: icmp_seq=30 ttl=52 time=8.95 ms
+
+--- braiins.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.741/20.851/75.644/15.555 ms

@@ -1,0 +1,2 @@
+smbc.co.jp: No address associated with hostname
+Cannot handle "host" cmdline arg `smbc.co.jp' on position 1 (argc 7)

@@ -1,0 +1,15 @@
+{"date":["Thu, 06 Nov 2025 18:40:22 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"strict-transport-security":["max-age=2592000; preload"],
+"nel":["{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"],
+"report-to":["{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=QQ%2FZe2PGHcB%2F9TqNlRIuMC%2Bz5LDYdvxi6sZdtmDT5AA%3D\\u0026sid=af571f24-03ee-46d1-9f90-ab9030c2c74c\\u0026ts=1762454422\"}],\"max_age\":3600}"],
+"reporting-endpoints":["heroku-nel=\"https://nel.heroku.com/reports?s=QQ%2FZe2PGHcB%2F9TqNlRIuMC%2Bz5LDYdvxi6sZdtmDT5AA%3D&sid=af571f24-03ee-46d1-9f90-ab9030c2c74c&ts=1762454422\""],
+"server":["cloudflare"],
+"vary":["Accept-Encoding,User-Agent"],
+"via":["2.0 heroku-router"],
+"x-frame-options":["DENY"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["user_location_data=%7B%22user_ip%22%3A%22129.22.23.206%22%2C%22country_code%22%3A%22US%22%2C%22currency%22%3A%22%24%22%7D; Path=/; Max-Age=604800; Expires=Thu, 13 Nov 2025 18:40:22 GMT","user_location_data=%7B%22user_ip%22%3A%22129.22.23.206%22%2C%22country_code%22%3A%22US%22%2C%22currency%22%3A%22%24%22%7D; Path=/; Max-Age=604800; Expires=Thu, 13 Nov 2025 18:40:22 GMT","user_location_data=%7B%22user_ip%22%3A%22129.22.23.206%22%2C%22country_code%22%3A%22US%22%2C%22currency%22%3A%22%24%22%7D; Path=/; Max-Age=604800; Expires=Thu, 13 Nov 2025 18:40:22 GMT"],
+"cf-ray":["99a6b80aafd2e82d-ORD"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

@@ -1,0 +1,10 @@
+{"date":["Thu, 06 Nov 2025 21:36:29 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"vary":["Accept-Encoding","Accept-Encoding"],
+"server":["Pagely-ARES/1.22.7"],
+"x-gateway-request-id":["b524f9119c615b8deeb443d54bb6b46c"],
+"link":["<https://www.clarku.edu/wp-json/>; rel=\"https://api.w.org/\", <https://www.clarku.edu/wp-json/wp/v2/pages/83>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\""],
+"x-gateway-cache-key":["1762464971.259|standard|https|www.clarku.edu|||/"],
+"x-gateway-cache-status":["HIT"],
+"x-gateway-skip-cache":["0"]
+}

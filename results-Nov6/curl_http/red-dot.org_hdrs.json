@@ -1,0 +1,17 @@
+{"date":["Thu, 06 Nov 2025 21:30:34 GMT"],
+"server":["Apache/2.4.52 (Ubuntu)"],
+"content-language":["en-US"],
+"expires":["Thu, 06 Nov 2025 21:40:01 GMT"],
+"cache-control":["max-age=567"],
+"pragma":["public"],
+"strict-transport-security":["max-age=31536000"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["strict-origin"],
+"content-length":["29988"],
+"vary":["Accept-Encoding"],
+"x-ua-compatible":["IE=edge"],
+"set-cookie":["fe_typo_user=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/"],
+"content-type":["text/html; charset=utf-8"]
+}

@@ -1,0 +1,35 @@
+PING redbull.com (104.97.85.34) 56(84) bytes of data.
+[1762046054.291146] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=1 ttl=50 time=19.0 ms
+[1762046055.275616] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=2 ttl=50 time=19.1 ms
+[1762046056.341751] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=3 ttl=50 time=83.7 ms
+[1762046057.279212] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=4 ttl=50 time=19.1 ms
+[1762046058.280712] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=5 ttl=50 time=19.1 ms
+[1762046059.282046] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=6 ttl=50 time=19.0 ms
+[1762046060.308718] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=7 ttl=50 time=44.3 ms
+[1762046061.286717] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=8 ttl=50 time=20.7 ms
+[1762046062.287144] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=9 ttl=50 time=19.0 ms
+[1762046063.288468] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=10 ttl=50 time=18.9 ms
+[1762046064.292784] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=11 ttl=50 time=21.8 ms
+[1762046065.313789] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=12 ttl=50 time=41.6 ms
+[1762046066.293038] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=13 ttl=50 time=18.9 ms
+[1762046067.294309] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=14 ttl=50 time=18.9 ms
+[1762046068.299672] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=15 ttl=50 time=22.9 ms
+[1762046069.297671] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=16 ttl=50 time=19.6 ms
+[1762046070.301757] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=17 ttl=50 time=21.7 ms
+[1762046071.324765] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=18 ttl=50 time=42.7 ms
+[1762046072.303861] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=19 ttl=50 time=19.7 ms
+[1762046073.304328] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=20 ttl=50 time=19.0 ms
+[1762046074.335816] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=21 ttl=50 time=49.0 ms
+[1762046075.309740] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=22 ttl=50 time=21.6 ms
+[1762046076.309811] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=23 ttl=50 time=19.6 ms
+[1762046077.311170] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=24 ttl=50 time=19.0 ms
+[1762046078.358529] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=25 ttl=50 time=65.2 ms
+[1762046079.313733] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=26 ttl=50 time=18.9 ms
+[1762046080.322856] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=27 ttl=50 time=26.8 ms
+[1762046081.346830] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=28 ttl=50 time=50.6 ms
+[1762046082.317845] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=29 ttl=50 time=19.7 ms
+[1762046083.319111] 64 bytes from a104-97-85-34.deploy.static.akamaitechnologies.com (104.97.85.34): icmp_seq=30 ttl=50 time=18.9 ms
+
+--- redbull.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 18.880/27.930/83.657/15.956 ms

@@ -1,0 +1,8 @@
+{"date":["Thu, 06 Nov 2025 20:10:34 GMT"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"content-security-policy":["script-src 'self' 'unsafe-inline' 'unsafe-eval' https://bdtracking.fareye.co https://*.paytmpayments.com https://*.bluedart.com https://csi.gstatic.com https://ajax.googleapis.com https://maps.googleapis.com http://maps.googleapis.com http://www.google-analytics.com https://bluedartomcpoc-bluedarttrial.itom2.management.europe.oraclecloud.com https://cdnjs.cloudflare.com https://*.gstatic.com https://cdn.datatables.net https://securegw-stage.paytm.in https://static-staging.paytm.in https://*.paytm.com https://*.paytm.in https://*.razorpay.com https://fonts.googleapis.com https://www.googletagmanager.com https://cdn.what3words.com https://gateway.zscaler.net;"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["SAMEORIGIN"],
+"set-cookie":["GUEST_LANGUAGE_ID=en_US; path=/; domain=.bluedart.com; secure; HttpOnly; Max-Age=31536000; Expires=Fri, 06-Nov-2026 20:10:34 GMT;HttpOnly;Secure","JSESSIONID=Hd8TO8w--qd_hgJ9IxidVwg1PBeEu8Rb0bk2hPnJ.mykullspc002855; path=/; HttpOnly;HttpOnly;Secure","BIGipServerpl_web-bluedart.dhl.com_443=!j6qB1bHpvC8qDuPhXFQlG7568CeStg9OAQZk8dsEI99AbgTyaerah+qhQd0A6wcW5JiQHNAAsMo9FGc=; path=/; Httponly; Secure","TS0104a5c2=01914b743d952f8d58cf16ff1ed04da5965e2b67b40a3814afcb73f1cf7263c6f3a4dedb28c20b17b4f1dbb3f1f9cce311ca10d5b1cfe2aa237afdde692c579ea2844e56f6cac2814fd6f73bf212ff792eb3e0975a7982108b1a1b6094a4cc2f7bcbc996cd; Path=/; Domain=.bluedart.com; Secure; HttpOnly"],
+"content-type":["text/html;charset=UTF-8"]
+}

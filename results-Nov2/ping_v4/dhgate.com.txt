@@ -1,0 +1,35 @@
+PING dhgate.com (104.124.14.192) 56(84) bytes of data.
+[1762046218.056912] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=1 ttl=52 time=33.3 ms
+[1762046219.051602] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=2 ttl=52 time=52.3 ms
+[1762046220.008435] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=3 ttl=52 time=8.65 ms
+[1762046221.009363] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=4 ttl=52 time=8.57 ms
+[1762046222.011623] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=5 ttl=52 time=8.85 ms
+[1762046223.018718] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=6 ttl=52 time=14.8 ms
+[1762046224.080717] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=7 ttl=52 time=74.7 ms
+[1762046225.016940] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=8 ttl=52 time=8.76 ms
+[1762046226.018032] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=9 ttl=52 time=8.75 ms
+[1762046227.019986] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=10 ttl=52 time=8.60 ms
+[1762046228.022090] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=11 ttl=52 time=8.70 ms
+[1762046229.024499] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=12 ttl=52 time=9.13 ms
+[1762046230.026616] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=13 ttl=52 time=9.84 ms
+[1762046231.026413] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=14 ttl=52 time=8.68 ms
+[1762046232.028562] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=15 ttl=52 time=8.79 ms
+[1762046233.043743] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=16 ttl=52 time=21.7 ms
+[1762046234.031804] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=17 ttl=52 time=8.74 ms
+[1762046235.104001] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=18 ttl=52 time=78.7 ms
+[1762046236.035074] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=19 ttl=52 time=8.71 ms
+[1762046237.036237] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=20 ttl=52 time=8.75 ms
+[1762046238.046793] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=21 ttl=52 time=17.1 ms
+[1762046239.039879] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=22 ttl=52 time=8.66 ms
+[1762046240.041050] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=23 ttl=52 time=8.66 ms
+[1762046241.056701] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=24 ttl=52 time=22.2 ms
+[1762046242.045020] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=25 ttl=52 time=8.86 ms
+[1762046243.046109] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=26 ttl=52 time=8.72 ms
+[1762046244.054740] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=27 ttl=52 time=15.3 ms
+[1762046245.049834] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=28 ttl=52 time=8.72 ms
+[1762046246.051611] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=29 ttl=52 time=8.54 ms
+[1762046247.053860] 64 bytes from a104-124-14-192.deploy.static.akamaitechnologies.com (104.124.14.192): icmp_seq=30 ttl=52 time=8.80 ms
+
+--- dhgate.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 8.541/17.152/78.747/18.372 ms

@@ -1,0 +1,35 @@
+PING standardbank.co.za (104.17.172.38) 56(84) bytes of data.
+[1762059213.771394] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=1 ttl=52 time=8.19 ms
+[1762059214.733037] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=2 ttl=52 time=8.34 ms
+[1762059215.734452] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=3 ttl=52 time=8.05 ms
+[1762059216.735957] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=4 ttl=52 time=8.14 ms
+[1762059217.737463] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=5 ttl=52 time=8.07 ms
+[1762059218.775672] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=6 ttl=52 time=44.7 ms
+[1762059219.750941] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=7 ttl=52 time=18.8 ms
+[1762059220.741758] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=8 ttl=52 time=8.43 ms
+[1762059221.743766] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=9 ttl=52 time=8.66 ms
+[1762059222.745027] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=10 ttl=52 time=7.96 ms
+[1762059223.746762] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=11 ttl=52 time=8.36 ms
+[1762059224.767736] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=12 ttl=52 time=27.7 ms
+[1762059225.750288] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=13 ttl=52 time=8.11 ms
+[1762059226.751953] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=14 ttl=52 time=8.27 ms
+[1762059227.753653] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=15 ttl=52 time=8.24 ms
+[1762059228.755865] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=16 ttl=52 time=8.79 ms
+[1762059229.756605] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=17 ttl=52 time=8.33 ms
+[1762059230.758152] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=18 ttl=52 time=8.17 ms
+[1762059231.759976] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=19 ttl=52 time=8.30 ms
+[1762059232.770960] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=20 ttl=52 time=17.7 ms
+[1762059233.762289] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=21 ttl=52 time=8.04 ms
+[1762059234.763525] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=22 ttl=52 time=8.01 ms
+[1762059235.765815] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=23 ttl=52 time=8.89 ms
+[1762059236.766436] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=24 ttl=52 time=8.23 ms
+[1762059237.768134] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=25 ttl=52 time=8.24 ms
+[1762059238.769620] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=26 ttl=52 time=8.06 ms
+[1762059239.770974] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=27 ttl=52 time=8.14 ms
+[1762059240.772550] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=28 ttl=52 time=8.12 ms
+[1762059241.774207] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=29 ttl=52 time=8.24 ms
+[1762059242.775716] 64 bytes from 104.17.172.38 (104.17.172.38): icmp_seq=30 ttl=52 time=8.10 ms
+
+--- standardbank.co.za ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 7.960/10.779/44.737/7.568 ms

@@ -1,0 +1,9 @@
+{"server":["nginx/1.14.1"],
+"date":["Thu, 06 Nov 2025 22:13:42 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"x-powered-by":["PHP/5.2.17"],
+"set-cookie":["SESS14dba71fdc0d5594f6807c5886937b4b=cgp68gr3gtmn4e8dganvg3ht13; expires=Sun, 30-Nov-2025 01:47:02 GMT; path=/; domain=.sfu-kras.ru"],
+"expires":["Sun, 19 Nov 1978 05:00:00 GMT"],
+"last-modified":["Thu, 09 Jan 2025 9:23:24 KRAT"],
+"cache-control":["store, no-cache, must-revalidate","post-check=0, pre-check=0"]
+}

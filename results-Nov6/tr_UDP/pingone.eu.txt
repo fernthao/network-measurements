@@ -1,0 +1,2 @@
+pingone.eu: No address associated with hostname
+Cannot handle "host" cmdline arg `pingone.eu' on position 1 (argc 7)

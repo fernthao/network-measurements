@@ -1,0 +1,1 @@
+traceroute6: infinitehorizonline.com: No address associated with hostname

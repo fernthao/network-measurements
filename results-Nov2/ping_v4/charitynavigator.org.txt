@@ -1,0 +1,35 @@
+PING charitynavigator.org (151.101.193.91) 56(84) bytes of data.
+[1762052294.195696] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=1 ttl=53 time=10.4 ms
+[1762052295.191091] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=2 ttl=53 time=8.04 ms
+[1762052296.192465] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=3 ttl=53 time=8.03 ms
+[1762052297.194121] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=4 ttl=53 time=8.26 ms
+[1762052298.195834] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=5 ttl=53 time=8.37 ms
+[1762052299.197367] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=6 ttl=53 time=8.17 ms
+[1762052300.204119] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=7 ttl=53 time=13.4 ms
+[1762052301.200407] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=8 ttl=53 time=7.97 ms
+[1762052302.201667] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=9 ttl=53 time=7.93 ms
+[1762052303.203276] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=10 ttl=53 time=8.30 ms
+[1762052304.204860] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=11 ttl=53 time=8.26 ms
+[1762052305.206467] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=12 ttl=53 time=8.20 ms
+[1762052306.208148] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=13 ttl=53 time=8.30 ms
+[1762052307.222920] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=14 ttl=53 time=21.5 ms
+[1762052308.211264] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=15 ttl=53 time=8.06 ms
+[1762052309.213160] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=16 ttl=53 time=8.57 ms
+[1762052310.214484] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=17 ttl=53 time=8.09 ms
+[1762052311.215951] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=18 ttl=53 time=8.12 ms
+[1762052312.217270] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=19 ttl=53 time=8.03 ms
+[1762052313.218701] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=20 ttl=53 time=8.07 ms
+[1762052314.220014] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=21 ttl=53 time=8.01 ms
+[1762052315.221279] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=22 ttl=53 time=7.97 ms
+[1762052316.224099] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=23 ttl=53 time=9.49 ms
+[1762052317.224448] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=24 ttl=53 time=8.10 ms
+[1762052318.225902] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=25 ttl=53 time=8.13 ms
+[1762052319.227098] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=26 ttl=53 time=7.96 ms
+[1762052320.230015] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=27 ttl=53 time=9.65 ms
+[1762052321.241966] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=28 ttl=53 time=19.6 ms
+[1762052322.232218] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=29 ttl=53 time=7.96 ms
+[1762052323.233521] 64 bytes from 151.101.193.91 (151.101.193.91): icmp_seq=30 ttl=53 time=8.00 ms
+
+--- charitynavigator.org ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 7.932/9.297/21.483/3.197 ms

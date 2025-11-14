@@ -1,0 +1,5 @@
+PING spnet.net (212.50.0.26) 56(84) bytes of data.
+
+--- spnet.net ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29692ms
+

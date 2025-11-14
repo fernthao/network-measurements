@@ -1,0 +1,16 @@
+{"date":["Thu, 06 Nov 2025 21:43:36 GMT"],
+"content-type":["text/html"],
+"content-length":["616140"],
+"set-cookie":["DPX=v1:SFzdGFTpNr:RQTzPzui:690d249d:gb; Path=/; Expires=Thu, 06-Nov-25 22:43:36 GMT; HttpOnly; Secure; SameSite=Lax"],
+"server":["Apache"],
+"content-location":["impressum.html"],
+"vary":["negotiate,Accept-Encoding"],
+"tcn":["choice"],
+"strict-transport-security":["max-age=31536000"],
+"last-modified":["Thu, 06 Nov 2025 09:52:26 GMT"],
+"etag":["\"966cc-642ea05b82a80;642ea34f158e0"],
+"content-security-policy":["frame-ancestors 'self'"],
+"cache-control":["public, max-age=600 must-revalidate"],
+"x-cache-status":["EXPIRED"],
+"accept-ranges":["bytes"]
+}

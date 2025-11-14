@@ -1,0 +1,35 @@
+PING avency.de (195.60.120.70) 56(84) bytes of data.
+[1762467878.000633] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=1 ttl=46 time=109 ms
+[1762467878.780489] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=2 ttl=46 time=130 ms
+[1762467879.772674] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=3 ttl=46 time=121 ms
+[1762467880.761764] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=4 ttl=46 time=109 ms
+[1762467881.762910] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=5 ttl=46 time=109 ms
+[1762467882.772651] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=6 ttl=46 time=117 ms
+[1762467883.765833] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=7 ttl=46 time=109 ms
+[1762467884.766767] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=8 ttl=46 time=109 ms
+[1762467885.776506] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=9 ttl=46 time=116 ms
+[1762467886.794585] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=10 ttl=46 time=133 ms
+[1762467887.772678] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=11 ttl=46 time=109 ms
+[1762467888.786548] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=12 ttl=46 time=122 ms
+[1762467889.811555] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=13 ttl=46 time=145 ms
+[1762467890.777580] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=14 ttl=46 time=109 ms
+[1762467891.778633] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=15 ttl=46 time=109 ms
+[1762467892.783602] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=16 ttl=46 time=113 ms
+[1762467893.781640] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=17 ttl=46 time=109 ms
+[1762467894.784618] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=18 ttl=46 time=110 ms
+[1762467895.785748] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=19 ttl=46 time=109 ms
+[1762467896.788662] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=20 ttl=46 time=111 ms
+[1762467897.788521] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=21 ttl=46 time=109 ms
+[1762467898.801401] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=22 ttl=46 time=120 ms
+[1762467899.792609] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=23 ttl=46 time=109 ms
+[1762467900.793717] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=24 ttl=46 time=109 ms
+[1762467901.823678] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=25 ttl=46 time=138 ms
+[1762467902.829556] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=26 ttl=46 time=141 ms
+[1762467903.798515] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=27 ttl=46 time=109 ms
+[1762467904.804618] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=28 ttl=46 time=113 ms
+[1762467905.801601] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=29 ttl=46 time=109 ms
+[1762467906.812593] 64 bytes from www.avency.de (195.60.120.70): icmp_seq=30 ttl=46 time=118 ms
+
+--- avency.de ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 108.572/115.877/144.689/10.582 ms

@@ -1,0 +1,1 @@
+traceroute6: viafoura.co: No address associated with hostname

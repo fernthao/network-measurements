@@ -1,0 +1,35 @@
+PING dpdgroup.co.uk (23.48.37.71) 56(84) bytes of data.
+[1762457636.135787] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=1 ttl=46 time=49.8 ms
+[1762457637.094049] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=2 ttl=46 time=27.9 ms
+[1762457638.076157] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=3 ttl=46 time=8.68 ms
+[1762457639.077515] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=4 ttl=46 time=8.64 ms
+[1762457640.084938] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=5 ttl=46 time=14.0 ms
+[1762457641.119971] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=6 ttl=46 time=47.6 ms
+[1762457642.109898] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=7 ttl=46 time=35.6 ms
+[1762457643.122127] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=8 ttl=46 time=45.8 ms
+[1762457644.103980] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=9 ttl=46 time=26.5 ms
+[1762457645.095023] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=10 ttl=46 time=15.6 ms
+[1762457646.090139] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=11 ttl=46 time=8.69 ms
+[1762457647.097131] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=12 ttl=46 time=13.5 ms
+[1762457648.094122] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=13 ttl=46 time=8.66 ms
+[1762457649.203238] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=14 ttl=46 time=116 ms
+[1762457650.124052] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=15 ttl=46 time=34.6 ms
+[1762457651.151242] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=16 ttl=46 time=59.8 ms
+[1762457652.126041] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=17 ttl=46 time=33.5 ms
+[1762457653.113046] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=18 ttl=46 time=18.6 ms
+[1762457654.115962] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=19 ttl=46 time=19.6 ms
+[1762457655.106915] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=20 ttl=46 time=8.62 ms
+[1762457656.108964] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=21 ttl=46 time=8.58 ms
+[1762457657.121051] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=22 ttl=46 time=18.5 ms
+[1762457658.116157] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=23 ttl=46 time=11.6 ms
+[1762457659.130129] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=24 ttl=46 time=23.6 ms
+[1762457660.140012] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=25 ttl=46 time=31.6 ms
+[1762457661.130040] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=26 ttl=46 time=19.6 ms
+[1762457662.153911] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=27 ttl=46 time=41.5 ms
+[1762457663.143166] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=28 ttl=46 time=28.8 ms
+[1762457664.209895] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=29 ttl=46 time=94.4 ms
+[1762457665.128847] 64 bytes from a23-48-37-71.deploy.static.akamaitechnologies.com (23.48.37.71): icmp_seq=30 ttl=46 time=11.7 ms
+
+--- dpdgroup.co.uk ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29053ms
+rtt min/avg/max/mdev = 8.576/29.711/115.675/24.637 ms

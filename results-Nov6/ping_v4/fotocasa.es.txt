@@ -1,0 +1,35 @@
+PING fotocasa.es (108.156.184.119) 56(84) bytes of data.
+[1762448326.881659] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=1 ttl=244 time=6.57 ms
+[1762448327.881731] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=2 ttl=244 time=6.78 ms
+[1762448328.882969] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=3 ttl=244 time=5.90 ms
+[1762448329.897161] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=4 ttl=244 time=18.8 ms
+[1762448330.888926] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=5 ttl=244 time=8.51 ms
+[1762448331.947829] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=6 ttl=244 time=66.4 ms
+[1762448332.889025] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=7 ttl=244 time=5.90 ms
+[1762448333.929985] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=8 ttl=244 time=45.7 ms
+[1762448334.901920] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=9 ttl=244 time=15.6 ms
+[1762448335.910347] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=10 ttl=244 time=22.2 ms
+[1762448336.899319] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=11 ttl=244 time=9.70 ms
+[1762448337.904885] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=12 ttl=244 time=13.2 ms
+[1762448338.899227] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=13 ttl=244 time=6.03 ms
+[1762448339.946024] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=14 ttl=244 time=51.4 ms
+[1762448340.902105] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=15 ttl=244 time=5.83 ms
+[1762448341.911961] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=16 ttl=244 time=13.6 ms
+[1762448342.905828] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=17 ttl=244 time=5.62 ms
+[1762448343.969047] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=18 ttl=244 time=66.9 ms
+[1762448345.005010] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=19 ttl=244 time=102 ms
+[1762448345.912802] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=20 ttl=244 time=8.58 ms
+[1762448346.962908] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=21 ttl=244 time=56.8 ms
+[1762448347.913875] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=22 ttl=244 time=5.85 ms
+[1762448348.967079] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=23 ttl=244 time=56.9 ms
+[1762448349.917293] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=24 ttl=244 time=5.94 ms
+[1762448350.918514] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=25 ttl=244 time=5.90 ms
+[1762448351.919615] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=26 ttl=244 time=5.75 ms
+[1762448352.921992] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=27 ttl=244 time=6.04 ms
+[1762448353.946003] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=28 ttl=244 time=28.7 ms
+[1762448354.925424] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=29 ttl=244 time=6.12 ms
+[1762448355.926607] 64 bytes from server-108-156-184-119.cmh68.r.cloudfront.net (108.156.184.119): icmp_seq=30 ttl=244 time=5.86 ms
+
+--- fotocasa.es ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 5.624/22.295/101.766/24.859 ms

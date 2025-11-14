@@ -1,0 +1,35 @@
+PING cb-24.ru (45.82.227.2) 56(84) bytes of data.
+[1762052844.160627] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=1 ttl=43 time=190 ms
+[1762052844.744812] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=2 ttl=43 time=189 ms
+[1762052845.746291] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=3 ttl=43 time=189 ms
+[1762052846.747721] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=4 ttl=43 time=189 ms
+[1762052847.749100] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=5 ttl=43 time=189 ms
+[1762052848.750651] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=6 ttl=43 time=189 ms
+[1762052849.751879] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=7 ttl=43 time=189 ms
+[1762052850.753592] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=8 ttl=43 time=189 ms
+[1762052851.754891] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=9 ttl=43 time=189 ms
+[1762052852.756183] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=10 ttl=43 time=189 ms
+[1762052853.757625] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=11 ttl=43 time=189 ms
+[1762052854.759183] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=12 ttl=43 time=189 ms
+[1762052855.760667] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=13 ttl=43 time=189 ms
+[1762052856.771029] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=14 ttl=43 time=198 ms
+[1762052857.763367] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=15 ttl=43 time=189 ms
+[1762052858.767347] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=16 ttl=43 time=192 ms
+[1762052859.765763] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=17 ttl=43 time=189 ms
+[1762052860.767254] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=18 ttl=43 time=189 ms
+[1762052861.773223] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=19 ttl=43 time=194 ms
+[1762052862.769617] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=20 ttl=43 time=189 ms
+[1762052863.770948] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=21 ttl=43 time=189 ms
+[1762052864.772194] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=22 ttl=43 time=189 ms
+[1762052865.773657] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=23 ttl=43 time=189 ms
+[1762052866.775669] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=24 ttl=43 time=190 ms
+[1762052867.776168] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=25 ttl=43 time=189 ms
+[1762052868.777455] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=26 ttl=43 time=189 ms
+[1762052869.785062] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=27 ttl=43 time=195 ms
+[1762052870.780336] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=28 ttl=43 time=189 ms
+[1762052871.781815] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=29 ttl=43 time=189 ms
+[1762052872.783226] 64 bytes from 45.82.227.2 (45.82.227.2): icmp_seq=30 ttl=43 time=189 ms
+
+--- cb-24.ru ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29038ms
+rtt min/avg/max/mdev = 189.000/189.951/198.106/2.072 ms
