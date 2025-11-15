@@ -1,0 +1,35 @@
+PING betplay.com.co (104.18.24.38) 56(84) bytes of data.
+[1763104006.769838] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=1 ttl=52 time=17.0 ms
+[1763104007.750323] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=2 ttl=52 time=9.04 ms
+[1763104008.751553] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=3 ttl=52 time=8.92 ms
+[1763104009.752706] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=4 ttl=52 time=8.89 ms
+[1763104010.754034] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=5 ttl=52 time=8.86 ms
+[1763104011.755201] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=6 ttl=52 time=8.79 ms
+[1763104012.756286] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=7 ttl=52 time=8.77 ms
+[1763104013.758444] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=8 ttl=52 time=8.73 ms
+[1763104014.759617] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=9 ttl=52 time=8.81 ms
+[1763104015.760916] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=10 ttl=52 time=8.94 ms
+[1763104016.762012] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=11 ttl=52 time=8.86 ms
+[1763104017.763339] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=12 ttl=52 time=8.88 ms
+[1763104018.764589] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=13 ttl=52 time=8.90 ms
+[1763104019.765969] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=14 ttl=52 time=8.90 ms
+[1763104020.767780] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=15 ttl=52 time=9.45 ms
+[1763104021.769073] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=16 ttl=52 time=8.85 ms
+[1763104022.770478] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=17 ttl=52 time=8.91 ms
+[1763104023.771808] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=18 ttl=52 time=8.92 ms
+[1763104024.773259] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=19 ttl=52 time=8.99 ms
+[1763104025.807707] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=20 ttl=52 time=42.1 ms
+[1763104026.775944] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=21 ttl=52 time=8.89 ms
+[1763104027.814518] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=22 ttl=52 time=46.1 ms
+[1763104028.778601] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=23 ttl=52 time=8.70 ms
+[1763104029.779670] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=24 ttl=52 time=8.77 ms
+[1763104030.782162] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=25 ttl=52 time=9.08 ms
+[1763104031.783522] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=26 ttl=52 time=8.96 ms
+[1763104032.784707] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=27 ttl=52 time=8.87 ms
+[1763104033.818473] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=28 ttl=52 time=41.5 ms
+[1763104034.787577] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=29 ttl=52 time=8.79 ms
+[1763104035.788785] 64 bytes from 104.18.24.38 (104.18.24.38): icmp_seq=30 ttl=52 time=8.87 ms
+
+--- betplay.com.co ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 8.695/12.599/46.098/10.330 ms

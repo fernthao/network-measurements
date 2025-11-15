@@ -1,0 +1,35 @@
+PING doujin-freee.cc (104.26.13.41) 56(84) bytes of data.
+[1763105038.029503] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=1 ttl=52 time=8.89 ms
+[1763105039.017542] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=2 ttl=52 time=8.70 ms
+[1763105040.019729] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=3 ttl=52 time=8.85 ms
+[1763105041.020991] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=4 ttl=52 time=8.76 ms
+[1763105042.022259] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=5 ttl=52 time=8.89 ms
+[1763105043.023383] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=6 ttl=52 time=8.68 ms
+[1763105044.024938] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=7 ttl=52 time=8.80 ms
+[1763105045.027724] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=8 ttl=52 time=9.38 ms
+[1763105046.028873] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=9 ttl=52 time=8.81 ms
+[1763105047.031224] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=10 ttl=52 time=8.96 ms
+[1763105048.032186] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=11 ttl=52 time=8.74 ms
+[1763105049.034458] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=12 ttl=52 time=8.95 ms
+[1763105050.035616] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=13 ttl=52 time=8.77 ms
+[1763105051.049863] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=14 ttl=52 time=20.8 ms
+[1763105052.038814] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=15 ttl=52 time=8.63 ms
+[1763105053.040939] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=16 ttl=52 time=8.79 ms
+[1763105054.046699] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=17 ttl=52 time=12.4 ms
+[1763105055.044751] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=18 ttl=52 time=8.71 ms
+[1763105056.046025] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=19 ttl=52 time=8.80 ms
+[1763105057.047292] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=20 ttl=52 time=8.83 ms
+[1763105058.048515] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=21 ttl=52 time=8.82 ms
+[1763105059.049765] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=22 ttl=52 time=8.83 ms
+[1763105060.051078] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=23 ttl=52 time=8.93 ms
+[1763105061.052300] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=24 ttl=52 time=8.97 ms
+[1763105062.053687] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=25 ttl=52 time=8.97 ms
+[1763105063.054755] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=26 ttl=52 time=8.83 ms
+[1763105064.056002] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=27 ttl=52 time=8.91 ms
+[1763105065.057149] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=28 ttl=52 time=8.88 ms
+[1763105066.058627] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=29 ttl=52 time=8.97 ms
+[1763105067.059784] 64 bytes from 104.26.13.41 (104.26.13.41): icmp_seq=30 ttl=52 time=8.78 ms
+
+--- doujin-freee.cc ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.632/9.366/20.792/2.217 ms

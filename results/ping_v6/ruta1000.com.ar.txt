@@ -1,0 +1,1 @@
+ping6: ruta1000.com.ar: No address associated with hostname

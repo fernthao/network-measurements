@@ -1,0 +1,35 @@
+PING theepochtimes.com (104.17.157.22) 56(84) bytes of data.
+[1763101314.314106] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=1 ttl=52 time=32.3 ms
+[1763101315.277539] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=2 ttl=52 time=8.13 ms
+[1763101316.278876] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=3 ttl=52 time=7.90 ms
+[1763101317.280396] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=4 ttl=52 time=8.03 ms
+[1763101318.281896] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=5 ttl=52 time=8.03 ms
+[1763101319.283801] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=6 ttl=52 time=8.39 ms
+[1763101320.331690] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=7 ttl=52 time=54.5 ms
+[1763101321.287078] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=8 ttl=52 time=8.01 ms
+[1763101322.294659] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=9 ttl=52 time=14.2 ms
+[1763101323.298828] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=10 ttl=52 time=16.8 ms
+[1763101324.291168] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=11 ttl=52 time=7.94 ms
+[1763101325.292786] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=12 ttl=52 time=8.13 ms
+[1763101326.312905] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=13 ttl=52 time=26.6 ms
+[1763101327.296270] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=14 ttl=52 time=7.91 ms
+[1763101328.323696] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=15 ttl=52 time=34.0 ms
+[1763101329.299093] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=16 ttl=52 time=8.00 ms
+[1763101330.300829] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=17 ttl=52 time=8.34 ms
+[1763101331.302722] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=18 ttl=52 time=8.54 ms
+[1763101332.379793] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=19 ttl=52 time=83.7 ms
+[1763101333.328935] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=20 ttl=52 time=31.7 ms
+[1763101334.306358] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=21 ttl=52 time=8.00 ms
+[1763101335.307771] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=22 ttl=52 time=8.06 ms
+[1763101336.325724] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=23 ttl=52 time=24.5 ms
+[1763101337.317731] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=24 ttl=52 time=14.7 ms
+[1763101338.338802] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=25 ttl=52 time=33.6 ms
+[1763101339.315341] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=26 ttl=52 time=8.11 ms
+[1763101340.335649] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=27 ttl=52 time=26.9 ms
+[1763101341.318045] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=28 ttl=52 time=8.21 ms
+[1763101342.319427] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=29 ttl=52 time=8.05 ms
+[1763101343.338876] 64 bytes from 104.17.157.22 (104.17.157.22): icmp_seq=30 ttl=52 time=26.0 ms
+
+--- theepochtimes.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 7.903/18.581/83.679/16.818 ms

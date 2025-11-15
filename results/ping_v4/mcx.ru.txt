@@ -1,0 +1,5 @@
+PING mcx.ru (82.202.189.18) 56(84) bytes of data.
+
+--- mcx.ru ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29690ms
+

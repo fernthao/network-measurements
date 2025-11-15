@@ -1,0 +1,1 @@
+traceroute6: auckland.ac.nz: No address associated with hostname

@@ -1,0 +1,35 @@
+PING contentful.com (76.76.21.21) 56(84) bytes of data.
+[1763102252.502244] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=1 ttl=242 time=8.43 ms
+[1763102253.503109] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=2 ttl=242 time=21.6 ms
+[1763102254.491738] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=3 ttl=242 time=8.44 ms
+[1763102255.493384] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=4 ttl=242 time=8.45 ms
+[1763102256.495073] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=5 ttl=242 time=8.47 ms
+[1763102257.496670] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=6 ttl=242 time=8.37 ms
+[1763102258.621899] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=7 ttl=242 time=132 ms
+[1763102259.499431] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=8 ttl=242 time=8.44 ms
+[1763102260.501031] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=9 ttl=242 time=8.37 ms
+[1763102261.502580] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=10 ttl=242 time=8.33 ms
+[1763102262.504337] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=11 ttl=242 time=8.58 ms
+[1763102263.545989] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=12 ttl=242 time=48.4 ms
+[1763102264.531963] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=13 ttl=242 time=32.7 ms
+[1763102265.509547] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=14 ttl=242 time=8.36 ms
+[1763102266.511571] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=15 ttl=242 time=8.77 ms
+[1763102267.513603] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=16 ttl=242 time=8.65 ms
+[1763102268.557021] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=17 ttl=242 time=50.1 ms
+[1763102269.552886] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=18 ttl=242 time=44.6 ms
+[1763102270.518919] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=19 ttl=242 time=8.61 ms
+[1763102271.520297] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=20 ttl=242 time=8.63 ms
+[1763102272.527040] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=21 ttl=242 time=14.4 ms
+[1763102273.523194] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=22 ttl=242 time=8.71 ms
+[1763102274.525395] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=23 ttl=242 time=8.69 ms
+[1763102275.527654] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=24 ttl=242 time=8.94 ms
+[1763102276.589957] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=25 ttl=242 time=69.9 ms
+[1763102277.530046] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=26 ttl=242 time=8.62 ms
+[1763102278.545161] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=27 ttl=242 time=21.8 ms
+[1763102279.533093] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=28 ttl=242 time=8.72 ms
+[1763102280.535111] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=29 ttl=242 time=8.65 ms
+[1763102281.537119] 64 bytes from 76.76.21.21 (76.76.21.21): icmp_seq=30 ttl=242 time=8.56 ms
+
+--- contentful.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 8.327/20.513/131.979/26.009 ms

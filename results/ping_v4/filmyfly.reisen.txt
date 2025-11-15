@@ -1,0 +1,35 @@
+PING filmyfly.reisen (172.67.183.35) 56(84) bytes of data.
+[1763099178.763016] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=1 ttl=52 time=12.1 ms
+[1763099179.757810] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=2 ttl=52 time=20.4 ms
+[1763099180.749005] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=3 ttl=52 time=9.79 ms
+[1763099181.749287] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=4 ttl=52 time=8.79 ms
+[1763099182.770692] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=5 ttl=52 time=28.9 ms
+[1763099183.751626] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=6 ttl=52 time=8.67 ms
+[1763099184.753944] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=7 ttl=52 time=8.90 ms
+[1763099185.756669] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=8 ttl=52 time=10.4 ms
+[1763099186.757221] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=9 ttl=52 time=9.05 ms
+[1763099187.758896] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=10 ttl=52 time=9.21 ms
+[1763099188.759934] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=11 ttl=52 time=8.69 ms
+[1763099189.762270] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=12 ttl=52 time=8.76 ms
+[1763099190.764826] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=13 ttl=52 time=9.11 ms
+[1763099191.766187] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=14 ttl=52 time=8.93 ms
+[1763099192.767796] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=15 ttl=52 time=9.37 ms
+[1763099193.769057] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=16 ttl=52 time=8.87 ms
+[1763099194.770261] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=17 ttl=52 time=8.95 ms
+[1763099195.771371] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=18 ttl=52 time=8.75 ms
+[1763099196.774820] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=19 ttl=52 time=11.0 ms
+[1763099197.774024] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=20 ttl=52 time=8.75 ms
+[1763099198.775345] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=21 ttl=52 time=8.97 ms
+[1763099199.776318] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=22 ttl=52 time=8.68 ms
+[1763099200.778545] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=23 ttl=52 time=8.83 ms
+[1763099201.779875] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=24 ttl=52 time=8.90 ms
+[1763099202.786826] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=25 ttl=52 time=14.5 ms
+[1763099203.783015] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=26 ttl=52 time=8.71 ms
+[1763099204.784796] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=27 ttl=52 time=9.43 ms
+[1763099205.786127] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=28 ttl=52 time=8.97 ms
+[1763099206.787291] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=29 ttl=52 time=8.90 ms
+[1763099207.790675] 64 bytes from 172.67.183.35 (172.67.183.35): icmp_seq=30 ttl=52 time=11.0 ms
+
+--- filmyfly.reisen ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.666/10.475/28.890/4.128 ms

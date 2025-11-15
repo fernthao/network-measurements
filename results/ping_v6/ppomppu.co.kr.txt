@@ -1,0 +1,1 @@
+ping6: ppomppu.co.kr: No address associated with hostname

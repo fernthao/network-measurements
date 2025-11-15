@@ -1,0 +1,35 @@
+PING filmstarts.de (104.18.33.150) 56(84) bytes of data.
+[1763103365.665939] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=1 ttl=52 time=8.33 ms
+[1763103366.653868] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=2 ttl=52 time=8.44 ms
+[1763103367.655368] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=3 ttl=52 time=8.14 ms
+[1763103368.656754] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=4 ttl=52 time=8.12 ms
+[1763103369.658286] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=5 ttl=52 time=8.18 ms
+[1763103370.659709] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=6 ttl=52 time=8.08 ms
+[1763103371.661356] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=7 ttl=52 time=8.29 ms
+[1763103372.664147] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=8 ttl=52 time=9.44 ms
+[1763103373.688376] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=9 ttl=52 time=31.8 ms
+[1763103374.665824] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=10 ttl=52 time=8.21 ms
+[1763103375.667322] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=11 ttl=52 time=8.25 ms
+[1763103376.668876] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=12 ttl=52 time=8.26 ms
+[1763103377.670721] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=13 ttl=52 time=8.39 ms
+[1763103378.672280] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=14 ttl=52 time=8.19 ms
+[1763103379.674224] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=15 ttl=52 time=8.60 ms
+[1763103380.675774] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=16 ttl=52 time=8.18 ms
+[1763103381.677443] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=17 ttl=52 time=8.31 ms
+[1763103382.679019] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=18 ttl=52 time=8.26 ms
+[1763103383.684469] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=19 ttl=52 time=11.8 ms
+[1763103384.682127] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=20 ttl=52 time=8.22 ms
+[1763103385.683651] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=21 ttl=52 time=8.24 ms
+[1763103386.685091] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=22 ttl=52 time=8.13 ms
+[1763103387.686535] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=23 ttl=52 time=8.06 ms
+[1763103388.688133] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=24 ttl=52 time=8.27 ms
+[1763103389.690383] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=25 ttl=52 time=8.86 ms
+[1763103390.691021] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=26 ttl=52 time=8.21 ms
+[1763103391.703306] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=27 ttl=52 time=19.0 ms
+[1763103392.698199] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=28 ttl=52 time=12.7 ms
+[1763103393.695733] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=29 ttl=52 time=8.12 ms
+[1763103394.696327] 64 bytes from 104.18.33.150 (104.18.33.150): icmp_seq=30 ttl=52 time=8.03 ms
+
+--- filmstarts.de ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.028/9.701/31.757/4.617 ms

@@ -1,0 +1,14 @@
+{"date":["Fri, 14 Nov 2025 05:43:00 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"set-cookie":["AWSALB=u7n2j0zJ+wvUqyAdrYFbmvqp5VmXP9jlr/BDxuIJiWa/Kc6I68HuXl7b/AW7Gfr1/4oE5S2m0T5G3E4fglOCgNeNPsqmNPK8PpjCAakpT8qT+tD3dpJycvL9yrPY; Expires=Fri, 21 Nov 2025 05:43:00 GMT; Path=/","AWSALBCORS=u7n2j0zJ+wvUqyAdrYFbmvqp5VmXP9jlr/BDxuIJiWa/Kc6I68HuXl7b/AW7Gfr1/4oE5S2m0T5G3E4fglOCgNeNPsqmNPK8PpjCAakpT8qT+tD3dpJycvL9yrPY; Expires=Fri, 21 Nov 2025 05:43:00 GMT; Path=/; SameSite=None; Secure","csrf_pb=0005a432500c81da93ee62579c3ab41c; expires=Fri, 14 Nov 2025 07:43:00 GMT; Max-Age=7200; path=/; secure","BUNSESSION2=bgWbgE52tIQvvOpjmTe13V1XISPxeKS5CAp7jw3-E6%2CjgG0w; path=/; secure; HttpOnly; SameSite=Lax","BUNSOURCE=cb782ffac5873bfe4195fc93c5e884822c0a2c68cfd9714d0b4860576a52fea5; expires=Sat, 14 Nov 2026 05:43:00 GMT; Max-Age=31536000; path=/; secure; HttpOnly","cartId=8eb375f3ff67ea99b01af078683119da23210df95d1dc4b1e04c926496b25406; expires=Thu, 12 Feb 2026 05:43:00 GMT; Max-Age=7776000; path=/; secure; HttpOnly"],
+"server":["openresty"],
+"expires":["Thu, 19 Nov 1981 08:52:00 GMT"],
+"cache-control":["no-store, no-cache, must-revalidate"],
+"pragma":["no-cache"],
+"strict-transport-security":["max-age=63072000; includeSubDomains; preload"],
+"x-frame-options":["sameorigin"],
+"x-content-type-options":["nosniff"],
+"x-xss-protection":["1; mode=block"],
+"referrer-policy":["origin"],
+"content-language":["en-US, en"]
+}

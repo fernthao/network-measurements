@@ -1,0 +1,5 @@
+PING motor1.com (100.29.150.99) 56(84) bytes of data.
+
+--- motor1.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29698ms
+

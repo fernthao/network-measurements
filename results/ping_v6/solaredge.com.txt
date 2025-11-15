@@ -1,0 +1,1 @@
+ping6: solaredge.com: No address associated with hostname

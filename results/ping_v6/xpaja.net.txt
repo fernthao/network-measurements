@@ -1,0 +1,1 @@
+ping6: xpaja.net: No address associated with hostname

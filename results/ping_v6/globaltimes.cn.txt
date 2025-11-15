@@ -1,0 +1,1 @@
+ping6: globaltimes.cn: Name or service not known

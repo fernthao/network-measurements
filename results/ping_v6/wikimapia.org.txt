@@ -1,0 +1,1 @@
+ping6: wikimapia.org: No address associated with hostname

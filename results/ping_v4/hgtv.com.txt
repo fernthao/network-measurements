@@ -1,0 +1,35 @@
+PING hgtv.com (3.170.131.66) 56(84) bytes of data.
+[1763101356.466244] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=1 ttl=244 time=5.99 ms
+[1763101357.452601] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=2 ttl=244 time=5.91 ms
+[1763101358.453815] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=3 ttl=244 time=5.82 ms
+[1763101359.459653] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=4 ttl=244 time=11.5 ms
+[1763101360.455989] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=5 ttl=244 time=6.02 ms
+[1763101361.522782] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=6 ttl=244 time=71.5 ms
+[1763101362.458996] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=7 ttl=244 time=5.95 ms
+[1763101363.460239] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=8 ttl=244 time=5.93 ms
+[1763101364.461407] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=9 ttl=244 time=5.83 ms
+[1763101365.463619] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=10 ttl=244 time=5.93 ms
+[1763101366.464717] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=11 ttl=244 time=5.81 ms
+[1763101367.472814] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=12 ttl=244 time=11.8 ms
+[1763101368.470761] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=13 ttl=244 time=7.58 ms
+[1763101369.471104] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=14 ttl=244 time=6.06 ms
+[1763101370.472091] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=15 ttl=244 time=5.82 ms
+[1763101371.474182] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=16 ttl=244 time=5.80 ms
+[1763101372.512743] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=17 ttl=244 time=42.2 ms
+[1763101373.478054] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=18 ttl=244 time=6.09 ms
+[1763101374.562800] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=19 ttl=244 time=89.5 ms
+[1763101375.480869] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=20 ttl=244 time=5.87 ms
+[1763101376.482070] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=21 ttl=244 time=5.87 ms
+[1763101377.483320] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=22 ttl=244 time=5.90 ms
+[1763101378.484381] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=23 ttl=244 time=5.79 ms
+[1763101379.486709] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=24 ttl=244 time=6.04 ms
+[1763101380.487896] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=25 ttl=244 time=5.90 ms
+[1763101381.488943] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=26 ttl=244 time=5.69 ms
+[1763101382.493686] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=27 ttl=244 time=8.36 ms
+[1763101383.492876] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=28 ttl=244 time=5.81 ms
+[1763101384.495112] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=29 ttl=244 time=5.93 ms
+[1763101385.496204] 64 bytes from server-3-170-131-66.cmh68.r.cloudfront.net (3.170.131.66): icmp_seq=30 ttl=244 time=5.90 ms
+
+--- hgtv.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 5.685/12.603/89.494/19.439 ms

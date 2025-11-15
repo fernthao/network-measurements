@@ -1,0 +1,1 @@
+ping6: vaticannews.va: No address associated with hostname

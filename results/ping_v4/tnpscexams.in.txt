@@ -1,0 +1,35 @@
+PING tnpscexams.in (54.192.55.30) 56(84) bytes of data.
+[1763104991.724986] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=1 ttl=244 time=7.77 ms
+[1763104992.700994] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=2 ttl=244 time=7.73 ms
+[1763104993.702971] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=3 ttl=244 time=7.69 ms
+[1763104994.704793] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=4 ttl=244 time=7.56 ms
+[1763104995.706680] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=5 ttl=244 time=7.56 ms
+[1763104996.708545] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=6 ttl=244 time=7.57 ms
+[1763104997.710468] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=7 ttl=244 time=7.62 ms
+[1763104998.712321] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=8 ttl=244 time=7.56 ms
+[1763104999.714112] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=9 ttl=244 time=7.57 ms
+[1763105000.715969] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=10 ttl=244 time=7.55 ms
+[1763105001.717897] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=11 ttl=244 time=7.60 ms
+[1763105002.720042] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=12 ttl=244 time=7.82 ms
+[1763105003.722066] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=13 ttl=244 time=7.75 ms
+[1763105004.723961] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=14 ttl=244 time=7.62 ms
+[1763105005.725800] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=15 ttl=244 time=7.51 ms
+[1763105006.727748] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=16 ttl=244 time=7.61 ms
+[1763105007.729774] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=17 ttl=244 time=7.69 ms
+[1763105008.731723] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=18 ttl=244 time=7.63 ms
+[1763105009.733683] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=19 ttl=244 time=7.68 ms
+[1763105010.735834] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=20 ttl=244 time=7.75 ms
+[1763105011.737791] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=21 ttl=244 time=7.59 ms
+[1763105012.739837] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=22 ttl=244 time=7.73 ms
+[1763105013.741748] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=23 ttl=244 time=7.67 ms
+[1763105014.743857] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=24 ttl=244 time=7.77 ms
+[1763105015.746068] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=25 ttl=244 time=7.84 ms
+[1763105016.746882] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=26 ttl=244 time=7.50 ms
+[1763105017.748930] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=27 ttl=244 time=7.72 ms
+[1763105018.750829] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=28 ttl=244 time=7.58 ms
+[1763105019.752676] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=29 ttl=244 time=7.54 ms
+[1763105020.754563] 64 bytes from server-54-192-55-30.ord56.r.cloudfront.net (54.192.55.30): icmp_seq=30 ttl=244 time=7.57 ms
+
+--- tnpscexams.in ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29056ms
+rtt min/avg/max/mdev = 7.499/7.644/7.844/0.092 ms

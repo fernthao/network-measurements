@@ -1,0 +1,35 @@
+PING ncore.pro (94.127.2.34) 56(84) bytes of data.
+[1763104326.659206] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=1 ttl=47 time=120 ms
+[1763104327.244976] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=2 ttl=47 time=119 ms
+[1763104328.246651] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=3 ttl=47 time=119 ms
+[1763104329.256645] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=4 ttl=47 time=128 ms
+[1763104330.250663] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=5 ttl=47 time=120 ms
+[1763104331.250907] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=6 ttl=47 time=119 ms
+[1763104332.252237] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=7 ttl=47 time=119 ms
+[1763104333.253503] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=8 ttl=47 time=119 ms
+[1763104334.254883] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=9 ttl=47 time=119 ms
+[1763104335.256314] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=10 ttl=47 time=119 ms
+[1763104336.257473] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=11 ttl=47 time=119 ms
+[1763104337.264552] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=12 ttl=47 time=125 ms
+[1763104338.259736] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=13 ttl=47 time=119 ms
+[1763104339.261106] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=14 ttl=47 time=119 ms
+[1763104340.262498] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=15 ttl=47 time=119 ms
+[1763104341.264040] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=16 ttl=47 time=119 ms
+[1763104342.265584] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=17 ttl=47 time=119 ms
+[1763104343.267081] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=18 ttl=47 time=119 ms
+[1763104344.268645] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=19 ttl=47 time=119 ms
+[1763104345.270024] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=20 ttl=47 time=119 ms
+[1763104346.271410] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=21 ttl=47 time=119 ms
+[1763104347.272910] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=22 ttl=47 time=119 ms
+[1763104348.274803] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=23 ttl=47 time=120 ms
+[1763104349.276189] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=24 ttl=47 time=119 ms
+[1763104350.277428] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=25 ttl=47 time=119 ms
+[1763104351.278695] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=26 ttl=47 time=119 ms
+[1763104352.280505] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=27 ttl=47 time=120 ms
+[1763104353.281755] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=28 ttl=47 time=119 ms
+[1763104354.296471] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=29 ttl=47 time=132 ms
+[1763104355.284745] 64 bytes from vs6130.cloudhosting.rs (94.127.2.34): icmp_seq=30 ttl=47 time=119 ms
+
+--- ncore.pro ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 118.828/120.042/132.403/2.936 ms

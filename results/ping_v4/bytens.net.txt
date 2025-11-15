@@ -1,0 +1,35 @@
+PING bytens.net (5.255.125.81) 56(84) bytes of data.
+[1763100214.845261] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=1 ttl=49 time=91.6 ms
+[1763100215.733524] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=2 ttl=49 time=96.1 ms
+[1763100216.730433] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=3 ttl=49 time=91.6 ms
+[1763100217.732185] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=4 ttl=49 time=91.6 ms
+[1763100218.735467] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=5 ttl=49 time=93.1 ms
+[1763100219.735192] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=6 ttl=49 time=91.5 ms
+[1763100220.736927] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=7 ttl=49 time=91.5 ms
+[1763100221.741389] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=8 ttl=49 time=94.2 ms
+[1763100222.746460] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=9 ttl=49 time=97.9 ms
+[1763100223.741220] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=10 ttl=49 time=91.5 ms
+[1763100224.742959] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=11 ttl=49 time=91.5 ms
+[1763100225.744664] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=12 ttl=49 time=91.5 ms
+[1763100226.746365] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=13 ttl=49 time=91.4 ms
+[1763100227.754572] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=14 ttl=49 time=98.0 ms
+[1763100228.749230] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=15 ttl=49 time=91.5 ms
+[1763100229.750882] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=16 ttl=49 time=91.4 ms
+[1763100230.752791] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=17 ttl=49 time=91.7 ms
+[1763100231.754642] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=18 ttl=49 time=91.6 ms
+[1763100232.756486] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=19 ttl=49 time=91.6 ms
+[1763100233.758309] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=20 ttl=49 time=91.7 ms
+[1763100234.760111] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=21 ttl=49 time=91.6 ms
+[1763100235.761858] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=22 ttl=49 time=91.5 ms
+[1763100236.763473] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=23 ttl=49 time=91.4 ms
+[1763100237.765501] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=24 ttl=49 time=91.8 ms
+[1763100238.770478] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=25 ttl=49 time=94.7 ms
+[1763100239.769513] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=26 ttl=49 time=91.9 ms
+[1763100240.770218] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=27 ttl=49 time=91.5 ms
+[1763100241.771792] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=28 ttl=49 time=91.4 ms
+[1763100242.773715] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=29 ttl=49 time=91.7 ms
+[1763100243.776190] 64 bytes from 5.255.125.81 (5.255.125.81): icmp_seq=30 ttl=49 time=92.1 ms
+
+--- bytens.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 91.354/92.395/97.973/1.837 ms

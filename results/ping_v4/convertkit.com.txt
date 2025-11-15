@@ -1,0 +1,5 @@
+PING convertkit.com (3.130.16.247) 56(84) bytes of data.
+
+--- convertkit.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29690ms
+

@@ -1,0 +1,1 @@
+ping6: tk0x1.com: No address associated with hostname

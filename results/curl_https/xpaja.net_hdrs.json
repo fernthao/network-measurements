@@ -1,0 +1,14 @@
+{"server":["nginx"],
+"date":["Fri, 14 Nov 2025 05:36:54 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"vary":["Accept-Encoding"],
+"x-powered-by":["PHP/8.2.29"],
+"set-cookie":["PHPSESSID=b5mqj69fgmf1lhdtt1vfrse806; expires=Fri, 21 Nov 2025 05:36:54 GMT; Max-Age=604800; path=/"],
+"expires":["Thu, 19 Nov 1981 08:52:00 GMT"],
+"cache-control":["no-store, no-cache, must-revalidate"],
+"pragma":["no-cache"],
+"x-frame-options":["ALLOW-FROM https://www.traporn.com","ALLOW-FROM https://traporn.com"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"referrer-policy":["no-referrer-when-downgrade"]
+}

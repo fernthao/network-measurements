@@ -1,0 +1,18 @@
+{"content-type":["text/html; charset=utf-8"],
+"content-length":["12591"],
+"server":["CloudFront"],
+"date":["Fri, 14 Nov 2025 06:28:00 GMT"],
+"vary":["Accept-Encoding"],
+"cache-control":["no-cache, no-store, must-revalidate"],
+"expires":["0"],
+"pragma":["no-cache"],
+"x-cache":["Miss from cloudfront"],
+"via":["1.1 ae830955a4e25d8301abbde4cfd80dec.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P4"],
+"x-amz-cf-id":["6Vq75pq-xKAgEqt9z4tY18jF01Q6IdH6vnOazQv5H59NVCsonqzs6A=="],
+"x-xss-protection":["1; mode=block"],
+"x-frame-options":["SAMEORIGIN"],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"x-content-type-options":["nosniff"],
+"strict-transport-security":["max-age=31536000"]
+}

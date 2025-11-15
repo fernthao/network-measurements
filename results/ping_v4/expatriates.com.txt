@@ -1,0 +1,35 @@
+PING expatriates.com (104.18.83.12) 56(84) bytes of data.
+[1763106364.540616] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=1 ttl=52 time=8.73 ms
+[1763106365.528189] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=2 ttl=52 time=9.27 ms
+[1763106366.528543] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=3 ttl=52 time=8.82 ms
+[1763106367.530691] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=4 ttl=52 time=8.85 ms
+[1763106368.531523] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=5 ttl=52 time=8.65 ms
+[1763106369.534778] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=6 ttl=52 time=9.95 ms
+[1763106370.534773] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=7 ttl=52 time=8.78 ms
+[1763106371.536753] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=8 ttl=52 time=8.67 ms
+[1763106372.539042] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=9 ttl=52 time=8.98 ms
+[1763106373.539954] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=10 ttl=52 time=8.61 ms
+[1763106374.542140] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=11 ttl=52 time=8.90 ms
+[1763106375.543207] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=12 ttl=52 time=8.79 ms
+[1763106376.545383] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=13 ttl=52 time=8.86 ms
+[1763106377.546438] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=14 ttl=52 time=8.72 ms
+[1763106378.548544] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=15 ttl=52 time=8.82 ms
+[1763106379.550543] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=16 ttl=52 time=8.71 ms
+[1763106380.552589] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=17 ttl=52 time=8.84 ms
+[1763106381.554762] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=18 ttl=52 time=8.92 ms
+[1763106382.555901] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=19 ttl=52 time=8.87 ms
+[1763106383.557148] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=20 ttl=52 time=8.91 ms
+[1763106384.558390] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=21 ttl=52 time=8.95 ms
+[1763106385.559394] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=22 ttl=52 time=8.69 ms
+[1763106386.561324] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=23 ttl=52 time=8.69 ms
+[1763106387.563392] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=24 ttl=52 time=8.72 ms
+[1763106388.565613] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=25 ttl=52 time=8.90 ms
+[1763106389.566567] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=26 ttl=52 time=8.75 ms
+[1763106390.568494] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=27 ttl=52 time=8.75 ms
+[1763106391.570381] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=28 ttl=52 time=8.70 ms
+[1763106392.572242] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=29 ttl=52 time=8.63 ms
+[1763106393.574436] 64 bytes from 104.18.83.12 (104.18.83.12): icmp_seq=30 ttl=52 time=8.89 ms
+
+--- expatriates.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 8.614/8.843/9.947/0.243 ms

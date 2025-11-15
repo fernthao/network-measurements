@@ -1,0 +1,35 @@
+PING cairn.info (185.34.32.93) 56(84) bytes of data.
+[1763106406.560619] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=1 ttl=50 time=89.5 ms
+[1763106407.345171] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=2 ttl=50 time=89.6 ms
+[1763106408.347096] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=3 ttl=50 time=89.8 ms
+[1763106409.348855] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=4 ttl=50 time=89.6 ms
+[1763106410.350721] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=5 ttl=50 time=89.4 ms
+[1763106411.352699] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=6 ttl=50 time=89.6 ms
+[1763106412.357120] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=7 ttl=50 time=92.8 ms
+[1763106413.354927] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=8 ttl=50 time=89.6 ms
+[1763106414.356220] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=9 ttl=50 time=89.7 ms
+[1763106415.358290] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=10 ttl=50 time=89.8 ms
+[1763106416.359144] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=11 ttl=50 time=89.6 ms
+[1763106417.362782] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=12 ttl=50 time=91.4 ms
+[1763106418.361757] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=13 ttl=50 time=89.6 ms
+[1763106419.363444] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=14 ttl=50 time=89.5 ms
+[1763106420.365391] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=15 ttl=50 time=89.7 ms
+[1763106421.367454] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=16 ttl=50 time=89.8 ms
+[1763106422.368360] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=17 ttl=50 time=89.6 ms
+[1763106423.369702] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=18 ttl=50 time=89.5 ms
+[1763106424.372216] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=19 ttl=50 time=90.1 ms
+[1763106425.372977] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=20 ttl=50 time=89.5 ms
+[1763106426.374928] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=21 ttl=50 time=89.6 ms
+[1763106427.377880] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=22 ttl=50 time=90.8 ms
+[1763106428.378557] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=23 ttl=50 time=89.5 ms
+[1763106429.380342] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=24 ttl=50 time=89.6 ms
+[1763106430.382472] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=25 ttl=50 time=89.8 ms
+[1763106431.388039] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=26 ttl=50 time=94.2 ms
+[1763106432.384880] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=27 ttl=50 time=89.6 ms
+[1763106433.386953] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=28 ttl=50 time=89.7 ms
+[1763106434.387956] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=29 ttl=50 time=89.7 ms
+[1763106435.390135] 64 bytes from cairnwebfo.octopuce.fr (185.34.32.93): icmp_seq=30 ttl=50 time=89.8 ms
+
+--- cairn.info ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29046ms
+rtt min/avg/max/mdev = 89.445/89.993/94.182/1.028 ms

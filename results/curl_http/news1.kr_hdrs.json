@@ -1,0 +1,8 @@
+{"content-type":["text/html; charset=utf-8"],
+"x-nextjs-cache":["MISS"],
+"cache-control":["s-maxage=60, stale-while-revalidate"],
+"etag":["\"dr0j2do2jjfj1f\""],
+"date":["Fri, 14 Nov 2025 07:33:15 GMT"],
+"x-cache":["TCP_MISS from a23-56-1-144.deploy.akamaitechnologies.com (AkamaiGHost/22.3.2-3132366524ab32492078dda91c109cd6) (-)"],
+"alt-svc":["h3=\":443\"; ma=93600"]
+}

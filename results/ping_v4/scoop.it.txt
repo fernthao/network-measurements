@@ -1,0 +1,35 @@
+PING scoop.it (185.94.140.20) 56(84) bytes of data.
+[1763102083.705580] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=1 ttl=50 time=25.6 ms
+[1763102084.483399] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=2 ttl=50 time=25.5 ms
+[1763102085.484944] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=3 ttl=50 time=25.6 ms
+[1763102086.488161] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=4 ttl=50 time=26.8 ms
+[1763102087.508920] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=5 ttl=50 time=46.4 ms
+[1763102088.507954] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=6 ttl=50 time=43.7 ms
+[1763102089.507000] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=7 ttl=50 time=40.8 ms
+[1763102090.492843] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=8 ttl=50 time=25.6 ms
+[1763102091.512930] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=9 ttl=50 time=43.8 ms
+[1763102092.526943] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=10 ttl=50 time=55.8 ms
+[1763102093.498841] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=11 ttl=50 time=25.6 ms
+[1763102094.500892] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=12 ttl=50 time=25.8 ms
+[1763102095.503205] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=13 ttl=50 time=26.0 ms
+[1763102096.543016] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=14 ttl=50 time=64.6 ms
+[1763102097.506302] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=15 ttl=50 time=26.0 ms
+[1763102098.507965] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=16 ttl=50 time=26.4 ms
+[1763102099.509060] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=17 ttl=50 time=25.8 ms
+[1763102100.515996] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=18 ttl=50 time=30.6 ms
+[1763102101.529959] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=19 ttl=50 time=42.7 ms
+[1763102102.514865] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=20 ttl=50 time=25.6 ms
+[1763102103.517077] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=21 ttl=50 time=25.9 ms
+[1763102104.518035] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=22 ttl=50 time=25.7 ms
+[1763102105.520181] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=23 ttl=50 time=25.8 ms
+[1763102106.522158] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=24 ttl=50 time=25.7 ms
+[1763102107.566979] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=25 ttl=50 time=68.5 ms
+[1763102108.526228] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=26 ttl=50 time=26.0 ms
+[1763102109.533002] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=27 ttl=50 time=31.4 ms
+[1763102110.529015] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=28 ttl=50 time=25.7 ms
+[1763102111.531497] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=29 ttl=50 time=26.2 ms
+[1763102112.532326] 64 bytes from 185-94-140-20.acorus.net (185.94.140.20): icmp_seq=30 ttl=50 time=25.6 ms
+
+--- scoop.it ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 25.540/32.837/68.492/12.075 ms

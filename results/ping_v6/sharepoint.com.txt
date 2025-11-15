@@ -1,0 +1,1 @@
+ping6: sharepoint.com: No address associated with hostname

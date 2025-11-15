@@ -1,0 +1,5 @@
+PING mydlink.com (52.53.142.15) 56(84) bytes of data.
+
+--- mydlink.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29678ms
+

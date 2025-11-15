@@ -1,0 +1,12 @@
+{"date":["Fri, 14 Nov 2025 07:07:28 GMT"],
+"content-type":["text/html"],
+"cf-ray":["99e4ac0b89ef1b04-ORD"],
+"last-modified":["Thu, 06 Nov 2025 14:50:47 GMT"],
+"content-security-policy":["frame-ancestors 'self' https://apicms.betplay.com.co","frame-ancestors 'self' https://apicms.betplay.com.co https://betplay.com.co"],
+"x-frame-options":["DENY","SAMEORIGIN"],
+"strict-transport-security":["max-age=31536000; includeSubDomains"],
+"accept-ranges":["bytes"],
+"cf-cache-status":["DYNAMIC"],
+"set-cookie":["__cf_bm=jM6fSKG8sHvynZ8Sc_XR6RsbXNt7ba6sGKIroNu8AAc-1763104048-1.0.1.1-bAC1iD2WVHPK.qy2b5IjwFuMN7OioJG190gcYOxO2E.uM5VrCSXGmrHtkace.XkNGg3bbxod0nAaX0fCiuRHO4c615Ul6ZLGZqN5QzCoULw; path=/; expires=Fri, 14-Nov-25 07:37:28 GMT; domain=.betplay.com.co; HttpOnly; Secure; SameSite=None","__cflb=02DiuJUE9AXu3yz1L2ZnJbMaxqQNVjUXxKYGycgejVe7N; SameSite=None; Secure; path=/; expires=Sat, 15-Nov-25 06:07:28 GMT; HttpOnly","_cfuvid=uhn4dG1bf3mWWkNn7oqkV046AFvvo.Gp5r9s64rbM88-1763104048278-0.0.1.1-604800000; path=/; domain=.betplay.com.co; HttpOnly; Secure; SameSite=None"],
+"server":["cloudflare"]
+}

@@ -1,0 +1,35 @@
+PING 9860ie21.ovslegodl.sched.ovscdns.com (43.159.77.253) 56(84) bytes of data.
+[1763102735.575304] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=1 ttl=42 time=59.7 ms
+[1763102736.552332] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=2 ttl=42 time=59.8 ms
+[1763102737.554225] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=3 ttl=42 time=59.5 ms
+[1763102738.556192] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=4 ttl=42 time=59.7 ms
+[1763102739.556925] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=5 ttl=42 time=59.5 ms
+[1763102740.558889] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=6 ttl=42 time=59.6 ms
+[1763102741.560456] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=7 ttl=42 time=59.4 ms
+[1763102742.562390] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=8 ttl=42 time=59.6 ms
+[1763102743.564260] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=9 ttl=42 time=59.6 ms
+[1763102744.566262] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=10 ttl=42 time=59.7 ms
+[1763102745.568216] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=11 ttl=42 time=59.6 ms
+[1763102746.570009] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=12 ttl=42 time=59.5 ms
+[1763102747.571684] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=13 ttl=42 time=59.5 ms
+[1763102748.573590] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=14 ttl=42 time=59.6 ms
+[1763102749.575742] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=15 ttl=42 time=59.8 ms
+[1763102750.576761] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=16 ttl=42 time=59.6 ms
+[1763102751.578649] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=17 ttl=42 time=59.6 ms
+[1763102752.580603] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=18 ttl=42 time=59.6 ms
+[1763102753.582440] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=19 ttl=42 time=59.6 ms
+[1763102754.584409] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=20 ttl=42 time=59.7 ms
+[1763102755.586197] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=21 ttl=42 time=59.4 ms
+[1763102756.587954] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=22 ttl=42 time=59.6 ms
+[1763102757.605995] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=23 ttl=42 time=75.8 ms
+[1763102758.592192] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=24 ttl=42 time=60.8 ms
+[1763102759.604997] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=25 ttl=42 time=72.4 ms
+[1763102760.593893] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=26 ttl=42 time=59.5 ms
+[1763102761.595508] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=27 ttl=42 time=59.4 ms
+[1763102762.597339] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=28 ttl=42 time=59.6 ms
+[1763102763.598974] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=29 ttl=42 time=59.4 ms
+[1763102764.603212] 64 bytes from 43.159.77.253 (43.159.77.253): icmp_seq=30 ttl=42 time=61.8 ms
+
+--- 9860ie21.ovslegodl.sched.ovscdns.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 59.370/60.667/75.826/3.654 ms

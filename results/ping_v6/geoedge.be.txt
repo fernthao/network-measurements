@@ -1,0 +1,1 @@
+ping6: geoedge.be: No address associated with hostname

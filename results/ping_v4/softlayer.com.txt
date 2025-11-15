@@ -1,0 +1,35 @@
+PING softlayer.com (66.228.119.72) 56(84) bytes of data.
+[1763106450.458018] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=1 ttl=236 time=31.7 ms
+[1763106451.423160] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=2 ttl=236 time=31.7 ms
+[1763106452.424211] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=3 ttl=236 time=31.6 ms
+[1763106453.426062] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=4 ttl=236 time=31.5 ms
+[1763106454.428109] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=5 ttl=236 time=31.7 ms
+[1763106455.430235] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=6 ttl=236 time=31.8 ms
+[1763106456.432132] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=7 ttl=236 time=31.5 ms
+[1763106457.434782] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=8 ttl=236 time=32.4 ms
+[1763106458.435674] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=9 ttl=236 time=31.5 ms
+[1763106459.437599] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=10 ttl=236 time=31.7 ms
+[1763106460.439594] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=11 ttl=236 time=31.6 ms
+[1763106461.442499] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=12 ttl=236 time=32.4 ms
+[1763106462.443613] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=13 ttl=236 time=31.7 ms
+[1763106463.445391] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=14 ttl=236 time=31.5 ms
+[1763106464.447551] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=15 ttl=236 time=31.7 ms
+[1763106465.448329] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=16 ttl=236 time=31.5 ms
+[1763106466.449951] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=17 ttl=236 time=31.4 ms
+[1763106467.451861] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=18 ttl=236 time=31.6 ms
+[1763106468.454007] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=19 ttl=236 time=31.7 ms
+[1763106469.456202] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=20 ttl=236 time=31.8 ms
+[1763106470.457025] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=21 ttl=236 time=31.6 ms
+[1763106471.464052] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=22 ttl=236 time=36.6 ms
+[1763106472.461137] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=23 ttl=236 time=31.7 ms
+[1763106473.463999] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=24 ttl=236 time=32.4 ms
+[1763106474.464828] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=25 ttl=236 time=31.5 ms
+[1763106475.466905] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=26 ttl=236 time=31.6 ms
+[1763106476.468557] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=27 ttl=236 time=31.5 ms
+[1763106477.470634] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=28 ttl=236 time=31.7 ms
+[1763106478.472525] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=29 ttl=236 time=31.5 ms
+[1763106479.474480] 64 bytes from softlayer.com (66.228.119.72): icmp_seq=30 ttl=236 time=31.5 ms
+
+--- softlayer.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29053ms
+rtt min/avg/max/mdev = 31.423/31.861/36.583/0.913 ms

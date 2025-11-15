@@ -1,0 +1,16 @@
+{"content-type":["text/html; charset=utf-8"],
+"x-app-version":["1.39.0"],
+"x-middleware-rewrite":["/it"],
+"last-modified":["Fri, 14 Nov 2025 07:40:16 GMT"],
+"etag":["\"1685dhk5woe92rq\""],
+"referrer-policy":["strict-origin-when-cross-origin"],
+"cache-control":["private, max-age=78"],
+"expires":["Fri, 14 Nov 2025 07:43:17 GMT"],
+"date":["Fri, 14 Nov 2025 07:41:59 GMT"],
+"alt-svc":["h3=\":443\"; ma=93600"],
+"user-country":["US"],
+"x-frame-options":["SAMEORIGIN"],
+"permissions-policy":["geolocation=(), camera=(), microphone=()"],
+"x-content-type-options":["nosniff"],
+"content-security-policy":["default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval'; style-src https: 'unsafe-inline'; img-src https: data:; connect-src https: wss:; font-src https: data:; media-src https: blob: data:; worker-src https: blob:; object-src 'none';"]
+}

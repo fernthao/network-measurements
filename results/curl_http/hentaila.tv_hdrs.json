@@ -1,0 +1,12 @@
+{"date":["Fri, 14 Nov 2025 07:15:01 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"vary":["Accept-Encoding"],
+"link":["<https://hentaila.tv/wp-json/>; rel=\"https://api.w.org/\"","<https://hentaila.tv/wp-json/wp/v2/pages/19>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\"","<https://hentaila.tv/>; rel=shortlink"],
+"x-fastcgi-cache":["HIT"],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BP5V6ci7dW7HQRXDy33Z%2FehmciO%2FVaYlKDslKnjcrppNjfoI7%2FtbSiXTv5R%2BevsPkbt%2FqCV5hV4%2B%2Ft%2B9NSJ2is27GMenFtAh1k2V\"}]}"],
+"cf-cache-status":["DYNAMIC"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"cf-ray":["99e4b71cad9dab9c-YYZ"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

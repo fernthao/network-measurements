@@ -1,0 +1,14 @@
+{"date":["Fri, 14 Nov 2025 06:56:45 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"cf-ray":["99e49c5999dfeade-ORD"],
+"cache-control":["max-age=1200, public, stale-if-error=172800"],
+"link":["<https://assets.filmstarts.de/skin/font/icon/font-icon.62c01a56.woff2>; rel=\"preload\"; as=\"font\"; type=\"font/woff2\",<https://assets.filmstarts.de/skin/img/filmstarts/logo-main-grey.5f297bc8.svg>; rel=\"preload\"; as=\"image\"; type=\"image/svg+xml\",<https://assets.filmstarts.de/js/website/website-common.2aa4f1f33d8cda9ff74d.js>; rel=\"preload\"; as=\"script\",<https://assets.filmstarts.de/js/website/home.280ab70b7b2af3067854.js>; rel=\"preload\"; as=\"script\",<https://de.web.img3.acsta.net/img/54/4b/544b703bcda63239b13c256bec694fb6.jpg>; rel=\"preload\"; as=\"image\""],
+"vary":["Accept-Encoding,Origin"],
+"via":["1.1 google"],
+"alt-svc":["h3=\":443\"; ma=86400"],
+"last-modified":["Fri, 14 Nov 2025 06:33:27 GMT"],
+"cf-cache-status":["HIT"],
+"age":["638"],
+"set-cookie":["__cf_bm=VDvViKw2UPHhDJ6zSbKiaEDR9jocJpBlZ2EUXAoRKK8-1763103405-1.0.1.1-vothew50gtl198SKs08RtFqMN7OqwqppyE7tX6DLDlJfHxB0I7sheNp.APrZgpys41UdfFAJiCbv_wA_0wQdus6t_FRyvjvWXSYPQW8MA50; path=/; expires=Fri, 14-Nov-25 07:26:45 GMT; domain=.filmstarts.de; HttpOnly; Secure; SameSite=None"],
+"server":["cloudflare"]
+}

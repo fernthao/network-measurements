@@ -1,0 +1,15 @@
+{"content-type":["text/html; charset=UTF-8"],
+"x-frame-options":["DENY"],
+"x-content-type-options":["nosniff"],
+"strict-transport-security":["max-age=31536000 ; includeSubDomains"],
+"permissions-policy":["microphone=(),camera=()"],
+"referrer-policy":["same-origin"],
+"content-security-policy":["frame-ancestors 'self' https://dhlinsights.dhlsupplychain.dhl.com https://dpdhlcsiace.my.site.com; default-src 'self' data: https: blob: wss://cctr-chat.dhl.com:443 wss://cctr-xchat.dhl.com:443 wss://streaming.mypurecloud.de wss://collection.decibelinsight.net; script-src 'unsafe-inline' 'unsafe-eval' 'self' https: blob:; style-src 'unsafe-inline' 'self' https: blob:; media-src 'unsafe-inline' 'self' https: blob:"],
+"x-akamai-transformed":["0 276275 0 -"],
+"expires":["Fri, 14 Nov 2025 05:32:41 GMT"],
+"cache-control":["max-age=0, no-cache"],
+"pragma":["no-cache"],
+"date":["Fri, 14 Nov 2025 05:32:41 GMT"],
+"x-akamai-cache":["Hit from child"],
+"set-cookie":["_abck=6ED9459292D4229C7ADDE1E69E25C00F~-1~YAAQihwhF0taKXuaAQAAmv3ZgA6/Rl8vyZjdYRz0Jwv1VbqMRZPv7dq0wHmaHrPEudA+mxZMkgfZ7YLFlVhU7tcz8HEVZ0lvmK+k0H4xkx9uWehLEVVLMF7r3kpRHZdXVwlV4rRJ4ihJkX8yemO7wUVcqA++mmiFVSWle7itIhmCHIH4CZm73MmNEo4nWGGqkGSY8HMkuRvUIUHDfDlZTxyODKjCRBENTA50LBzsKL4Wpui2ymlGTD5Rz65Va458dG0msOoNTbNVwbJieaLJZaYm6k5HL7Nryakf1EluFyM1vlNZQ61CMeblZfU3mBiHs5H1mT8gRYahnbWf3PSB5LaPpB9qRx2kdK4jsCAfFJLVE6m+yM3IpItu34+y0NDb/lKDAH5C46HrP5vxVH1XF25dLyh1oV3jKBkIUzQCofgPdHNsF6ZQTg1t4Csg9IkxpSeP~-1~-1~-1~-1~-1; Domain=.dhl.com; Path=/; Expires=Sat, 14 Nov 2026 05:32:41 GMT; Max-Age=31536000; SameSite=None; Secure","bm_sz=815C73EA17E84ADD3AB891BDDC5D91A8~YAAQihwhF0xaKXuaAQAAmv3ZgB2xvWmPRq/aOeYKD4TF7HLp37QebnKP+tiUCtH2Q75M0wVS5BJ5cWmG5pSA4YClxzRKD4Oyq2Pg03720AZXFUdu4jjLu2cLN4gr5X9r6/e9YmlwLWffzOyAQwCWKoQ8JAu1lI4DHEBAFMRIR/H5FNgROOGA2NLJ24KcN+PiNg2M8UFzPOxgsGEdGejPpIyJMxpM99nbqGvFYW/Mi+pPEw2PqHlaAe56+zyfUNmkM/6FefnD7GEIyhATVQgvBrSngnWoZ5n/p5ZwcUbfyRYpWeGEWtIMhOOCFU3ULfg9vfC3EuvdqG9CAz9ooeQVplp7wQEMkIa9i+QEFK3JGUirQSk6arerX2T/zYsUQx4Wj+Gh~4474164~3485751; Domain=.dhl.com; Path=/; Expires=Fri, 14 Nov 2025 09:32:40 GMT; Max-Age=14399; SameSite=None; Secure"]
+}

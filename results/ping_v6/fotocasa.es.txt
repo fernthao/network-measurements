@@ -1,0 +1,1 @@
+ping6: fotocasa.es: No address associated with hostname

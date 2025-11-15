@@ -1,0 +1,35 @@
+PING crickexnow.com (104.18.13.206) 56(84) bytes of data.
+[1763104590.851565] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=1 ttl=52 time=9.42 ms
+[1763104591.839239] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=2 ttl=52 time=8.31 ms
+[1763104592.840923] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=3 ttl=52 time=8.35 ms
+[1763104593.843482] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=4 ttl=52 time=9.30 ms
+[1763104594.861846] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=5 ttl=52 time=26.1 ms
+[1763104595.845414] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=6 ttl=52 time=8.25 ms
+[1763104596.846756] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=7 ttl=52 time=8.16 ms
+[1763104597.848031] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=8 ttl=52 time=8.04 ms
+[1763104598.851472] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=9 ttl=52 time=10.2 ms
+[1763104599.856947] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=10 ttl=52 time=14.1 ms
+[1763104600.852540] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=11 ttl=52 time=8.27 ms
+[1763104601.854085] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=12 ttl=52 time=8.23 ms
+[1763104602.855644] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=13 ttl=52 time=8.28 ms
+[1763104603.857417] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=14 ttl=52 time=8.45 ms
+[1763104604.859712] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=15 ttl=52 time=8.87 ms
+[1763104605.860436] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=16 ttl=52 time=8.40 ms
+[1763104606.861898] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=17 ttl=52 time=8.13 ms
+[1763104607.869654] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=18 ttl=52 time=14.4 ms
+[1763104608.865325] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=19 ttl=52 time=8.35 ms
+[1763104609.866989] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=20 ttl=52 time=8.36 ms
+[1763104610.868676] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=21 ttl=52 time=8.35 ms
+[1763104611.870355] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=22 ttl=52 time=8.38 ms
+[1763104612.871946] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=23 ttl=52 time=8.19 ms
+[1763104613.874593] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=24 ttl=52 time=9.31 ms
+[1763104614.875142] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=25 ttl=52 time=8.25 ms
+[1763104615.876711] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=26 ttl=52 time=8.22 ms
+[1763104616.878145] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=27 ttl=52 time=8.13 ms
+[1763104617.879586] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=28 ttl=52 time=8.13 ms
+[1763104618.880805] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=29 ttl=52 time=8.02 ms
+[1763104619.882051] 64 bytes from 104.18.13.206 (104.18.13.206): icmp_seq=30 ttl=52 time=8.03 ms
+
+--- crickexnow.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 8.020/9.430/26.051/3.442 ms

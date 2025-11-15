@@ -14,11 +14,6 @@ while IFS=',' read -r rank host; do
         > "$OUT/ping_v4/${host}.txt" 2>&1
     sleep 1
 
-    # ping IPv6
-    ping6 -c 30 -i 1 -D "$host" \
-        > "$OUT/ping_v6/${host}.txt" 2>&1
-    sleep 1
-
     # traceroute IPv4
     traceroute -n -w 2 -q 1 "$host" \
         > "$OUT/tr_v4/${host}.txt" 2>&1

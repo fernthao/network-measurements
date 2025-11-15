@@ -1,0 +1,35 @@
+PING immobilienscout24.de (3.170.131.23) 56(84) bytes of data.
+[1763101267.192124] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=1 ttl=243 time=5.86 ms
+[1763101268.191203] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=2 ttl=243 time=5.75 ms
+[1763101269.193703] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=3 ttl=243 time=6.05 ms
+[1763101270.195334] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=4 ttl=243 time=6.20 ms
+[1763101271.196455] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=5 ttl=243 time=5.73 ms
+[1763101272.199055] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=6 ttl=243 time=6.11 ms
+[1763101273.200442] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=7 ttl=243 time=6.05 ms
+[1763101274.201790] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=8 ttl=243 time=6.07 ms
+[1763101275.202980] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=9 ttl=243 time=5.85 ms
+[1763101276.207846] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=10 ttl=243 time=9.61 ms
+[1763101277.206200] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=11 ttl=243 time=5.90 ms
+[1763101278.212910] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=12 ttl=243 time=11.3 ms
+[1763101279.209054] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=13 ttl=243 time=5.80 ms
+[1763101280.210562] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=14 ttl=243 time=6.07 ms
+[1763101281.211976] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=15 ttl=243 time=5.98 ms
+[1763101282.213226] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=16 ttl=243 time=5.84 ms
+[1763101283.214251] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=17 ttl=243 time=5.92 ms
+[1763101284.221820] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=18 ttl=243 time=12.2 ms
+[1763101285.216842] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=19 ttl=243 time=5.73 ms
+[1763101286.218173] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=20 ttl=243 time=5.94 ms
+[1763101287.219327] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=21 ttl=243 time=5.81 ms
+[1763101288.220371] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=22 ttl=243 time=5.81 ms
+[1763101289.222248] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=23 ttl=243 time=6.06 ms
+[1763101290.223361] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=24 ttl=243 time=5.92 ms
+[1763101291.255815] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=25 ttl=243 time=37.1 ms
+[1763101292.225863] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=26 ttl=243 time=5.80 ms
+[1763101293.241783] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=27 ttl=243 time=19.5 ms
+[1763101294.230062] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=28 ttl=243 time=5.89 ms
+[1763101295.231121] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=29 ttl=243 time=5.71 ms
+[1763101296.232426] 64 bytes from server-3-170-131-23.cmh68.r.cloudfront.net (3.170.131.23): icmp_seq=30 ttl=243 time=5.97 ms
+
+--- immobilienscout24.de ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 5.707/7.917/37.075/6.106 ms

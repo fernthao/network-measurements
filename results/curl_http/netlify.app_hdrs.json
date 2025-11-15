@@ -1,0 +1,14 @@
+{"accept-ranges":["bytes"],
+"age":["8097"],
+"cache-control":["public,max-age=0,must-revalidate"],
+"cache-status":["\"Netlify Edge\"; hit"],
+"content-type":["text/html; charset=UTF-8"],
+"date":["Fri, 14 Nov 2025 05:40:24 GMT"],
+"etag":["\"6c3fa32dbd895b8abf4d5aabd55890f3-ssl\""],
+"permissions-policy":["browsing-topics=()"],
+"server":["Netlify"],
+"server-timing":["cr;desc=\"hit-fresh\", ds;dur=1, dc;desc=\"aws-cmh\", cg;desc=\"global-production\", cl;dur=223649, dist;dur=501, tls;desc=\"new\";dur=21"],
+"strict-transport-security":["max-age=31536000; includeSubDomains; preload"],
+"x-nf-request-id":["01KA0E23ZCG5BCK91B4BX8PQDR"],
+"content-length":["223649"]
+}

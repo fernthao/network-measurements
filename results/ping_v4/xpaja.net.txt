@@ -1,0 +1,35 @@
+PING xpaja.net (148.113.211.73) 56(84) bytes of data.
+[1763098573.244804] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=1 ttl=46 time=55.6 ms
+[1763098574.212844] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=2 ttl=46 time=56.7 ms
+[1763098575.189273] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=3 ttl=46 time=31.1 ms
+[1763098576.203887] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=4 ttl=46 time=44.1 ms
+[1763098577.215540] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=5 ttl=46 time=54.2 ms
+[1763098578.241586] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=6 ttl=46 time=78.7 ms
+[1763098579.195849] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=7 ttl=46 time=31.0 ms
+[1763098580.217793] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=8 ttl=46 time=51.4 ms
+[1763098581.199187] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=9 ttl=46 time=31.0 ms
+[1763098582.200714] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=10 ttl=46 time=31.1 ms
+[1763098583.206763] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=11 ttl=46 time=35.8 ms
+[1763098584.230712] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=12 ttl=46 time=57.5 ms
+[1763098585.206811] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=13 ttl=46 time=31.7 ms
+[1763098586.216714] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=14 ttl=46 time=39.5 ms
+[1763098587.243726] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=15 ttl=46 time=64.6 ms
+[1763098588.212111] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=16 ttl=46 time=31.1 ms
+[1763098589.239962] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=17 ttl=46 time=57.4 ms
+[1763098590.215403] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=18 ttl=46 time=31.0 ms
+[1763098591.216826] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=19 ttl=46 time=30.9 ms
+[1763098592.218219] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=20 ttl=46 time=31.1 ms
+[1763098593.219738] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=21 ttl=46 time=31.1 ms
+[1763098594.220906] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=22 ttl=46 time=30.9 ms
+[1763098595.240684] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=23 ttl=46 time=49.4 ms
+[1763098596.246746] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=24 ttl=46 time=53.7 ms
+[1763098597.226191] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=25 ttl=46 time=31.0 ms
+[1763098598.236521] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=26 ttl=46 time=40.0 ms
+[1763098599.229739] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=27 ttl=46 time=31.9 ms
+[1763098600.230363] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=28 ttl=46 time=31.2 ms
+[1763098601.233423] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=29 ttl=46 time=32.8 ms
+[1763098602.277736] 64 bytes from mail.xpaja.net (148.113.211.73): icmp_seq=30 ttl=46 time=75.0 ms
+
+--- xpaja.net ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 30.866/42.747/78.721/14.168 ms

@@ -1,0 +1,35 @@
+PING gazzetta.it (34.34.105.97) 56(84) bytes of data.
+[1763098263.542652] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=1 ttl=102 time=112 ms
+[1763098264.511956] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=2 ttl=102 time=108 ms
+[1763098265.530664] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=3 ttl=102 time=126 ms
+[1763098266.513345] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=4 ttl=102 time=106 ms
+[1763098267.514347] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=5 ttl=102 time=106 ms
+[1763098268.516123] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=6 ttl=102 time=107 ms
+[1763098269.517732] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=7 ttl=102 time=106 ms
+[1763098270.522692] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=8 ttl=102 time=110 ms
+[1763098271.530868] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=9 ttl=102 time=116 ms
+[1763098272.526833] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=10 ttl=102 time=111 ms
+[1763098273.524489] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=11 ttl=102 time=106 ms
+[1763098274.525838] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=12 ttl=102 time=106 ms
+[1763098275.573592] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=13 ttl=102 time=152 ms
+[1763098276.529341] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=14 ttl=102 time=106 ms
+[1763098277.531063] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=15 ttl=102 time=106 ms
+[1763098278.532549] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=16 ttl=102 time=106 ms
+[1763098279.533993] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=17 ttl=102 time=106 ms
+[1763098280.535746] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=18 ttl=102 time=107 ms
+[1763098281.537461] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=19 ttl=102 time=106 ms
+[1763098282.541813] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=20 ttl=102 time=109 ms
+[1763098283.540578] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=21 ttl=102 time=106 ms
+[1763098284.551776] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=22 ttl=102 time=116 ms
+[1763098285.571819] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=23 ttl=102 time=135 ms
+[1763098286.544713] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=24 ttl=102 time=107 ms
+[1763098287.546897] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=25 ttl=102 time=107 ms
+[1763098288.547480] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=26 ttl=102 time=106 ms
+[1763098289.548893] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=27 ttl=102 time=106 ms
+[1763098290.572647] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=28 ttl=102 time=129 ms
+[1763098291.552245] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=29 ttl=102 time=106 ms
+[1763098292.561585] 64 bytes from 97.105.34.34.bc.googleusercontent.com (34.34.105.97): icmp_seq=30 ttl=102 time=114 ms
+
+--- gazzetta.it ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 106.132/111.725/152.496/10.411 ms

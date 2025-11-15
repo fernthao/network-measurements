@@ -1,0 +1,11 @@
+{"date":["Fri, 14 Nov 2025 07:17:11 GMT"],
+"content-type":["text/html"],
+"set-cookie":["__cf_bm=_fL3jmAV3rU43NiHrYWtqFCv01CRxq7gmicpR0QWxIA-1763104631-1.0.1.1-gQlP62ZAv9fIwPYj1NCKPO1_iDoAy6ALI5YswrKXB8m.SifbZHTWyLvz5g8Kl42jvKJayhw5YaAXyFEzYgfANQinWJtLc6q_ZPn7DBzvsHA; path=/; expires=Fri, 14-Nov-25 07:47:11 GMT; domain=.crickexnow.com; HttpOnly; Secure; SameSite=None"],
+"expect-ct":["max-age=86400, enforce"],
+"referrer-policy":["same-origin"],
+"x-content-type-options":["nosniff"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1; mode=block"],
+"server":["cloudflare"],
+"cf-ray":["99e4ba4a89eaf153-ORD"]
+}

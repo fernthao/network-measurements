@@ -1,0 +1,13 @@
+{"content-type":["text/html; charset=utf-8"],
+"x-frame-options":["SAMEORIGIN"],
+"content-security-policy":["frame-ancestors *.mi.com;"],
+"x-akamai-transformed":["9 28213 0 pmb=mRUM,1"],
+"cache-control":["max-age=282"],
+"date":["Fri, 14 Nov 2025 05:18:23 GMT"],
+"server-timing":["cdn-cache; desc=HIT","edge; dur=1036","origin; dur=0","ak_p; desc=\"1763097502825_389295020_178357704_103654_6490_8_0_15\";dur=1"],
+"akamai-request-bc":["[a=23.52.43.172,b=178357704,c=g,n=US_IL_CHICAGO,o=20940],[c=c,n=US_IL_CHICAGO,o=20940],[c=w,n=SG__SINGAPORE,o=20940]"],
+"xm-cache-status":["miss"],
+"xm-remote-address":["23.64.112.172"],
+"xm-cdn-prov":["9"],
+"set-cookie":["xm_geo=US;path=/; domain=.mi.com","xm_user_bucket=4;expires=Mon, 14 Dec 2026 05:18:22 GMT;path=/; domain=.mi.com"]
+}

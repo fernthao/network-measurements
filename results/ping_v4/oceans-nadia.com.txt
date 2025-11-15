@@ -1,0 +1,35 @@
+PING oceans-nadia.com (3.160.22.91) 56(84) bytes of data.
+[1763104503.899431] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=1 ttl=244 time=38.5 ms
+[1763104504.852916] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=2 ttl=244 time=6.07 ms
+[1763104505.861396] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=3 ttl=244 time=13.1 ms
+[1763104506.856097] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=4 ttl=244 time=5.85 ms
+[1763104507.857464] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=5 ttl=244 time=5.97 ms
+[1763104508.858694] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=6 ttl=244 time=5.99 ms
+[1763104509.881765] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=7 ttl=244 time=27.6 ms
+[1763104510.872635] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=8 ttl=244 time=16.4 ms
+[1763104511.867709] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=9 ttl=244 time=9.90 ms
+[1763104512.865070] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=10 ttl=244 time=5.97 ms
+[1763104513.866190] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=11 ttl=244 time=5.74 ms
+[1763104514.867589] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=12 ttl=244 time=6.06 ms
+[1763104515.869098] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=13 ttl=244 time=6.14 ms
+[1763104516.871523] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=14 ttl=244 time=7.14 ms
+[1763104517.877617] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=15 ttl=244 time=11.7 ms
+[1763104518.874022] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=16 ttl=244 time=5.96 ms
+[1763104519.875354] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=17 ttl=244 time=6.01 ms
+[1763104520.881742] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=18 ttl=244 time=11.0 ms
+[1763104521.878258] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=19 ttl=244 time=5.97 ms
+[1763104522.880100] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=20 ttl=244 time=6.01 ms
+[1763104523.881576] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=21 ttl=244 time=5.99 ms
+[1763104524.882883] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=22 ttl=244 time=5.91 ms
+[1763104525.884095] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=23 ttl=244 time=5.91 ms
+[1763104526.884615] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=24 ttl=244 time=6.10 ms
+[1763104527.885897] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=25 ttl=244 time=5.91 ms
+[1763104528.886865] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=26 ttl=244 time=5.76 ms
+[1763104529.889066] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=27 ttl=244 time=5.90 ms
+[1763104530.889991] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=28 ttl=244 time=5.73 ms
+[1763104531.891984] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=29 ttl=244 time=5.72 ms
+[1763104532.894286] 64 bytes from server-3-160-22-91.cmh68.r.cloudfront.net (3.160.22.91): icmp_seq=30 ttl=244 time=5.97 ms
+
+--- oceans-nadia.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29043ms
+rtt min/avg/max/mdev = 5.721/8.867/38.530/7.095 ms

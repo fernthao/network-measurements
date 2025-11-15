@@ -1,0 +1,35 @@
+PING academia.edu (108.156.184.35) 56(84) bytes of data.
+[1763098091.128666] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=1 ttl=244 time=5.96 ms
+[1763098092.127841] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=2 ttl=244 time=5.88 ms
+[1763098093.129228] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=3 ttl=244 time=6.02 ms
+[1763098094.130546] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=4 ttl=244 time=5.98 ms
+[1763098095.131471] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=5 ttl=244 time=5.73 ms
+[1763098096.133507] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=6 ttl=244 time=5.78 ms
+[1763098097.164686] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=7 ttl=244 time=34.8 ms
+[1763098098.139749] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=8 ttl=244 time=7.80 ms
+[1763098099.139959] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=9 ttl=244 time=5.89 ms
+[1763098100.193695] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=10 ttl=244 time=58.4 ms
+[1763098101.180640] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=11 ttl=244 time=43.7 ms
+[1763098102.160697] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=12 ttl=244 time=21.8 ms
+[1763098103.157746] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=13 ttl=244 time=16.7 ms
+[1763098104.179718] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=14 ttl=244 time=36.7 ms
+[1763098105.154538] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=15 ttl=244 time=9.69 ms
+[1763098106.166609] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=16 ttl=244 time=19.8 ms
+[1763098107.154800] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=17 ttl=244 time=5.90 ms
+[1763098108.156135] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=18 ttl=244 time=5.99 ms
+[1763098109.157088] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=19 ttl=244 time=5.76 ms
+[1763098110.159393] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=20 ttl=244 time=5.98 ms
+[1763098111.160721] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=21 ttl=244 time=5.95 ms
+[1763098112.162087] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=22 ttl=244 time=6.04 ms
+[1763098113.163783] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=23 ttl=244 time=6.38 ms
+[1763098114.164880] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=24 ttl=244 time=5.90 ms
+[1763098115.166100] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=25 ttl=244 time=6.05 ms
+[1763098116.184640] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=26 ttl=244 time=23.3 ms
+[1763098117.168799] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=27 ttl=244 time=5.90 ms
+[1763098118.192596] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=28 ttl=244 time=28.5 ms
+[1763098119.171783] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=29 ttl=244 time=5.91 ms
+[1763098120.172970] 64 bytes from server-108-156-184-35.cmh68.r.cloudfront.net (108.156.184.35): icmp_seq=30 ttl=244 time=5.91 ms
+
+--- academia.edu ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 5.732/13.802/58.405/13.527 ms

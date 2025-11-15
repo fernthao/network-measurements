@@ -1,0 +1,35 @@
+PING komoot.com (108.156.172.48) 56(84) bytes of data.
+[1763103206.811103] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=1 ttl=243 time=5.95 ms
+[1763103207.810424] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=2 ttl=243 time=5.91 ms
+[1763103208.811897] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=3 ttl=243 time=5.97 ms
+[1763103209.813360] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=4 ttl=243 time=6.00 ms
+[1763103210.814721] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=5 ttl=243 time=5.92 ms
+[1763103211.815811] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=6 ttl=243 time=5.85 ms
+[1763103212.818063] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=7 ttl=243 time=5.89 ms
+[1763103213.819415] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=8 ttl=243 time=5.89 ms
+[1763103214.820753] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=9 ttl=243 time=6.11 ms
+[1763103215.822193] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=10 ttl=243 time=6.04 ms
+[1763103216.933525] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=11 ttl=243 time=116 ms
+[1763103217.824483] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=12 ttl=243 time=5.86 ms
+[1763103218.826486] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=13 ttl=243 time=5.75 ms
+[1763103219.838300] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=14 ttl=243 time=15.6 ms
+[1763103220.830509] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=15 ttl=243 time=5.95 ms
+[1763103221.831873] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=16 ttl=243 time=5.96 ms
+[1763103222.832986] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=17 ttl=243 time=5.76 ms
+[1763103223.835198] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=18 ttl=243 time=5.86 ms
+[1763103224.836469] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=19 ttl=243 time=6.03 ms
+[1763103225.837661] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=20 ttl=243 time=5.89 ms
+[1763103226.838815] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=21 ttl=243 time=5.83 ms
+[1763103227.841133] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=22 ttl=243 time=5.87 ms
+[1763103228.842238] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=23 ttl=243 time=5.86 ms
+[1763103229.844337] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=24 ttl=243 time=5.88 ms
+[1763103230.845378] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=25 ttl=243 time=5.75 ms
+[1763103231.862116] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=26 ttl=243 time=20.4 ms
+[1763103232.850064] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=27 ttl=243 time=6.61 ms
+[1763103233.851139] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=28 ttl=243 time=5.78 ms
+[1763103234.855255] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=29 ttl=243 time=7.72 ms
+[1763103235.855532] 64 bytes from server-108-156-172-48.cmh68.r.cloudfront.net (108.156.172.48): icmp_seq=30 ttl=243 time=5.83 ms
+
+--- komoot.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 5.748/10.449/115.826/19.807 ms

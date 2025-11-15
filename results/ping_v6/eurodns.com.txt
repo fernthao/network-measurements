@@ -1,0 +1,1 @@
+ping6: eurodns.com: No address associated with hostname

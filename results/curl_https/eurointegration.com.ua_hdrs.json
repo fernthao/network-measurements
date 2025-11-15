@@ -1,0 +1,14 @@
+{"server":["nginx"],
+"content-length":["71209"],
+"strict-transport-security":["max-age=31536000"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1; mode=block"],
+"x-content-type-options":["nosniff"],
+"via":["1.1 google"],
+"date":["Fri, 14 Nov 2025 07:34:53 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"vary":["Accept-Encoding,Accept-Encoding"],
+"age":["1"],
+"cache-control":["public,max-age=60"],
+"alt-svc":["h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"]
+}

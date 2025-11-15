@@ -1,0 +1,1 @@
+ping6: infojobs.net: No address associated with hostname

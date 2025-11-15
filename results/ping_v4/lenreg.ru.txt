@@ -1,0 +1,1 @@
+ping: lenreg.ru: No address associated with hostname

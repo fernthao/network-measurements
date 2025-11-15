@@ -1,0 +1,14 @@
+{"content-type":["text/html;charset=UTF-8"],
+"date":["Fri, 14 Nov 2025 05:20:14 GMT"],
+"set-cookie":["country=us; path=/;","connectionspeed=full; path=/; Expires=Fri, 21 Nov 2025 05:20:14 GMT;","edition-view=espn-en-us; path=/; Expires=Fri, 21 Nov 2025 05:20:14 GMT;","edition=espn-en-us; path=/; Expires=Fri, 21 Nov 2025 05:20:14 GMT;","region=ccpa; path=/; Expires=Fri, 21 Nov 2025 05:20:14 GMT;","_dcf=1; path=/; Expires=Fri, 21 Nov 2025 05:20:14 GMT;","SWID=6AFD0145-8A7B-40EE-C0C7-E133E31F31EA; path=/; Expires=Tue, 14 Nov 2045 05:20:14 GMT; domain=espn.com;","userab_1=93be1bdde68c4e62ce7c89c5fe3ab420~ad_espn-403%2Atest-a-1674%2Ceapp_hf_bet-434%2Aenable_betcar-1811%2Ceapp_sc4u-414%2Ap-a-1739%2Ceapp_vertfy-459%2Ap-a-1891%2Cegc_web-448%2Agc-a-1862%2Cespn_app_homefeed_31_app-455%2Ahfa-a-1876%2Cespn_mweb_pl-454%2Ap-a-1874%2Cespn_watch_for_you-409%2Awatch-fy-a-1711%2Cespn_watch_rfy_latest-410%2Awatch-fy-d-1714%2Cespn_web_pl-441%2Ap-a-1823%2Ceweb_nav-437%2Anav_a-1815%2Cexm_test-379%2Avariant_a3_new-1572%2Cplayer_next_live-462%2Awatch-fy-a-1904%2Cweb_index1_hlstack-117%2Agolf_stackb-414; Expires=Fri, 14 Nov 2025 09:20:14 GMT; Domain=www.espn.com; Path=/"],
+"cache-control":["max-age=0, must-revalidate"],
+"access-control-allow-origin":["*"],
+"content-security-policy":["frame-ancestors  'self' asia.espn.com:* asia.espnqa.com:* *.espn.com:* *.espnqa.com:* *.espnsb.com:* *.espnsb.com *.espn.co.uk *.espndeportes.espn.com *.espn.com.br *.espn.com.mx *.espn.com.ve *.espn.com.ar *.espn.com.co *.espnfc.com.au *.espn.com.au *.espn.in *.espn.com.sg *.espn.cl *.espn.ph *.espn.ph:* *.espn.com.pe *.espn.com.gt *.espn.com.do *.espn.com.ec *.espn.com.uy *.espn.com.pa *.espn.co.cr qa.abcnews.go.com preview.abcnews.go.com abc7ny.com abc7.com *.abcotvssb.com preview.goodmorningamerica.com http://*.espnqa.com:* http://*.espn.com:* *.abcotvssb.com *.abcnews.go.com *.abcnews.go.com:* http://*.abcnews.go.com:* abc30.com abc7news.com abc13.com abc7chicago.com 6abc.com abc11.com *.goodmorningamerica.com qa.abc7.com qa.abc30.com qa.abc7news.com qa.abc13.com qa.abc7chicago.com qa.6abc.com qa.abc7ny.com qa.abc11.com *.abcnews.go.com:* abcnews.go.com qa.secsports.com *.secsports.com https://*.espn.nl:* https://*.espn.com:* https://*.espnqa.nl:* *.espnqa.com:*"],
+"etag":["W/\"e530b787a2010685a26ffc9d97bbb3ee3316f7f9\""],
+"via":["1.1 varnish (Varnish/6.0), 1.1 141cc765667839ffa8c4ad646af354cc.cloudfront.net (CloudFront)"],
+"vary":["Accept-Encoding"],
+"accept-ranges":["bytes"],
+"x-cache":["Miss from cloudfront"],
+"x-amz-cf-pop":["CMH68-P4"],
+"x-amz-cf-id":["bmI5tL4lT1dP3FrLCIp2UetBuGgWqh2pjs3NToAJ3bwKRQw8r4eNLg=="]
+}

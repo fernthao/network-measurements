@@ -1,0 +1,35 @@
+PING avdbs.com (3.39.127.97) 56(84) bytes of data.
+[1763104632.762527] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=1 ttl=236 time=188 ms
+[1763104633.708890] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=2 ttl=236 time=188 ms
+[1763104634.710122] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=3 ttl=236 time=188 ms
+[1763104635.711489] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=4 ttl=236 time=188 ms
+[1763104636.731676] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=5 ttl=236 time=207 ms
+[1763104637.714007] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=6 ttl=236 time=188 ms
+[1763104638.743510] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=7 ttl=236 time=216 ms
+[1763104639.716748] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=8 ttl=236 time=188 ms
+[1763104640.722553] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=9 ttl=236 time=193 ms
+[1763104641.720395] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=10 ttl=236 time=189 ms
+[1763104642.721597] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=11 ttl=236 time=188 ms
+[1763104643.722692] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=12 ttl=236 time=188 ms
+[1763104644.724580] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=13 ttl=236 time=189 ms
+[1763104645.726000] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=14 ttl=236 time=188 ms
+[1763104646.733716] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=15 ttl=236 time=195 ms
+[1763104647.729040] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=16 ttl=236 time=188 ms
+[1763104648.730318] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=17 ttl=236 time=188 ms
+[1763104649.731752] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=18 ttl=236 time=188 ms
+[1763104650.733516] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=19 ttl=236 time=189 ms
+[1763104651.735157] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=20 ttl=236 time=188 ms
+[1763104652.737328] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=21 ttl=236 time=189 ms
+[1763104653.737589] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=22 ttl=236 time=188 ms
+[1763104654.738931] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=23 ttl=236 time=188 ms
+[1763104655.740285] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=24 ttl=236 time=188 ms
+[1763104656.741768] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=25 ttl=236 time=188 ms
+[1763104657.742779] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=26 ttl=236 time=188 ms
+[1763104658.744144] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=27 ttl=236 time=188 ms
+[1763104659.745381] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=28 ttl=236 time=188 ms
+[1763104660.756578] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=29 ttl=236 time=198 ms
+[1763104661.748105] 64 bytes from ec2-3-39-127-97.ap-northeast-2.compute.amazonaws.com (3.39.127.97): icmp_seq=30 ttl=236 time=188 ms
+
+--- avdbs.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29041ms
+rtt min/avg/max/mdev = 187.972/190.562/216.393/6.173 ms

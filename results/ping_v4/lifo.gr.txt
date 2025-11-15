@@ -1,0 +1,35 @@
+PING lifo.gr (168.119.45.52) 56(84) bytes of data.
+[1763106123.265375] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=1 ttl=49 time=100 ms
+[1763106124.139886] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=2 ttl=49 time=100 ms
+[1763106125.168748] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=3 ttl=49 time=127 ms
+[1763106126.143329] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=4 ttl=49 time=100 ms
+[1763106127.144774] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=5 ttl=49 time=100 ms
+[1763106128.146428] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=6 ttl=49 time=100 ms
+[1763106129.148057] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=7 ttl=49 time=100 ms
+[1763106130.149662] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=8 ttl=49 time=100 ms
+[1763106131.151555] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=9 ttl=49 time=101 ms
+[1763106132.153293] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=10 ttl=49 time=100 ms
+[1763106133.155013] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=11 ttl=49 time=100 ms
+[1763106134.156719] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=12 ttl=49 time=100 ms
+[1763106135.158633] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=13 ttl=49 time=100 ms
+[1763106136.160210] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=14 ttl=49 time=100 ms
+[1763106137.174749] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=15 ttl=49 time=113 ms
+[1763106138.163471] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=16 ttl=49 time=100 ms
+[1763106139.192794] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=17 ttl=49 time=128 ms
+[1763106140.166297] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=18 ttl=49 time=100 ms
+[1763106141.167896] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=19 ttl=49 time=100 ms
+[1763106142.169501] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=20 ttl=49 time=100 ms
+[1763106143.238104] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=21 ttl=49 time=167 ms
+[1763106144.172882] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=22 ttl=49 time=101 ms
+[1763106145.197614] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=23 ttl=49 time=123 ms
+[1763106146.176390] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=24 ttl=49 time=100 ms
+[1763106147.195838] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=25 ttl=49 time=118 ms
+[1763106148.179541] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=26 ttl=49 time=100 ms
+[1763106149.181431] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=27 ttl=49 time=101 ms
+[1763106150.183311] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=28 ttl=49 time=100 ms
+[1763106151.184982] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=29 ttl=49 time=100 ms
+[1763106152.186678] 64 bytes from static.52.45.119.168.clients.your-server.de (168.119.45.52): icmp_seq=30 ttl=49 time=100 ms
+
+--- lifo.gr ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 100.167/106.208/167.269/14.095 ms

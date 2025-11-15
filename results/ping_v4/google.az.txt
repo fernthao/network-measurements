@@ -1,0 +1,35 @@
+PING google.az (142.250.191.196) 56(84) bytes of data.
+[1763100869.903688] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=1 ttl=114 time=14.2 ms
+[1763100870.903332] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=2 ttl=114 time=14.3 ms
+[1763100871.936880] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=3 ttl=114 time=46.2 ms
+[1763100872.906527] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=4 ttl=114 time=14.2 ms
+[1763100873.908070] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=5 ttl=114 time=14.1 ms
+[1763100874.909662] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=6 ttl=114 time=14.2 ms
+[1763100875.911549] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=7 ttl=114 time=14.6 ms
+[1763100876.913148] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=8 ttl=114 time=14.2 ms
+[1763100877.914918] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=9 ttl=114 time=14.4 ms
+[1763100878.916808] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=10 ttl=114 time=14.5 ms
+[1763100879.922775] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=11 ttl=114 time=18.6 ms
+[1763100880.920427] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=12 ttl=114 time=14.2 ms
+[1763100881.939653] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=13 ttl=114 time=31.9 ms
+[1763100882.923188] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=14 ttl=114 time=14.2 ms
+[1763100883.924770] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=15 ttl=114 time=14.3 ms
+[1763100884.925966] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=16 ttl=114 time=13.9 ms
+[1763100885.957774] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=17 ttl=114 time=44.4 ms
+[1763100886.929297] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=18 ttl=114 time=14.1 ms
+[1763100887.930778] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=19 ttl=114 time=14.1 ms
+[1763100888.932159] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=20 ttl=114 time=14.1 ms
+[1763100889.933730] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=21 ttl=114 time=14.2 ms
+[1763100890.939663] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=22 ttl=114 time=18.6 ms
+[1763100891.938477] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=23 ttl=114 time=15.5 ms
+[1763100892.938998] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=24 ttl=114 time=14.1 ms
+[1763100893.940819] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=25 ttl=114 time=14.4 ms
+[1763100894.945732] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=26 ttl=114 time=17.5 ms
+[1763100895.944549] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=27 ttl=114 time=14.5 ms
+[1763100896.946194] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=28 ttl=114 time=14.2 ms
+[1763100897.947817] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=29 ttl=114 time=14.2 ms
+[1763100898.973796] 64 bytes from ord38s31-in-f4.1e100.net (142.250.191.196): icmp_seq=30 ttl=114 time=38.5 ms
+
+--- google.az ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 13.948/18.151/46.211/8.993 ms

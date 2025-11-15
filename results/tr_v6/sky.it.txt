@@ -1,0 +1,1 @@
+traceroute6: sky.it: No address associated with hostname

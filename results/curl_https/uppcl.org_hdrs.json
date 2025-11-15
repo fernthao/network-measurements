@@ -1,0 +1,18 @@
+{"date":["Fri, 14 Nov 2025 07:23:10 GMT"],
+"content-type":["text/html"],
+"content-length":["74"],
+"connection":["keep-alive"],
+"cache-control":["no-cache, no-store"],
+"pragma":["no-cache"],
+"expires":["-1"],
+"last-modified":["Thu, 17 Aug 2023 15:13:47 GMT"],
+"accept-ranges":["bytes"],
+"etag":["\"1f46af6b1dd1d91:0\""],
+"strict-transport-security":["max-age=31536000","max-age=300; includesSubDomains; preload"],
+"x-content-type-options":["nosniff","nosniff"],
+"x-powered-by":["NA"],
+"server":["NA"],
+"x-frame-options":["SAMEORIGIN"],
+"x-xss-protection":["1; mode=block"],
+"access-control-allow-methods":["GET, POST, HEAD"]
+}

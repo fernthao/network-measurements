@@ -1,0 +1,12 @@
+{"server":["nginx/1.26.1"],
+"date":["Fri, 14 Nov 2025 06:19:18 GMT"],
+"content-type":["text/html;charset=utf-8"],
+"access-control-allow-origin":["*"],
+"access-control-allow-methods":["GET"],
+"access-control-allow-headers":["Content-Type"],
+"access-control-allow-credentials":["true"],
+"x-robots-tag":["index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"],
+"x-powered-by":["Nuxt"],
+"via":["1.1 google"],
+"alt-svc":["h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"]
+}

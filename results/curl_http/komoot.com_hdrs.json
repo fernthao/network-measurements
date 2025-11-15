@@ -1,0 +1,17 @@
+{"content-type":["text/html; charset=utf-8"],
+"date":["Fri, 14 Nov 2025 06:54:11 GMT"],
+"content-language":["en"],
+"vary":["Accept-Encoding"],
+"x-powered-by":["Express"],
+"x-kmt-client":["com.komoot"],
+"set-cookie":["cookie_id=d28c74e3-8f31-4f51-bb65-bb97516225d4; Max-Age=2592000; Domain=.komoot.com; Path=/; Expires=Sun, 14 Dec 2025 06:54:10 GMT","kmt_sess=eyJsYW5nIjoiZW4iLCJtZXRyaWMiOnRydWV9; path=/; domain=.www.komoot.com; samesite=lax; secure; httponly","kmt_sess.sig=-Hx37oUo29M3jtx5yaA1PkKsqzw; path=/; domain=.www.komoot.com; samesite=lax; secure; httponly"],
+"cache-control":["no-cache, no-store, must-revalidate"],
+"pragma":["no-cache"],
+"expires":["0"],
+"x-frame-options":["sameorigin"],
+"x-cache":["Miss from cloudfront"],
+"via":["1.1 ca7023693f9f5da764209cba0aad1bb2.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P1"],
+"alt-svc":["h3=\":443\"; ma=86400"],
+"x-amz-cf-id":["CGajh8f6aKZeZRVT9VYAN9gQ_gWYiLi6u86O-9zIYJc9Br2-tfN2WA=="]
+}

@@ -1,0 +1,35 @@
+PING sendsay.ru (95.181.177.33) 56(84) bytes of data.
+[1763100668.350629] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=1 ttl=46 time=150 ms
+[1763100669.347654] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=2 ttl=46 time=161 ms
+[1763100670.355694] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=3 ttl=46 time=168 ms
+[1763100671.340976] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=4 ttl=46 time=152 ms
+[1763100672.346727] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=5 ttl=46 time=157 ms
+[1763100673.370637] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=6 ttl=46 time=179 ms
+[1763100674.343191] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=7 ttl=46 time=149 ms
+[1763100675.344839] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=8 ttl=46 time=150 ms
+[1763100676.362881] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=9 ttl=46 time=166 ms
+[1763100677.356633] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=10 ttl=46 time=159 ms
+[1763100678.349297] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=11 ttl=46 time=149 ms
+[1763100679.350912] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=12 ttl=46 time=150 ms
+[1763100680.367732] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=13 ttl=46 time=165 ms
+[1763100681.356609] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=14 ttl=46 time=152 ms
+[1763100682.356046] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=15 ttl=46 time=149 ms
+[1763100683.357553] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=16 ttl=46 time=149 ms
+[1763100684.360528] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=17 ttl=46 time=151 ms
+[1763100685.367879] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=18 ttl=46 time=156 ms
+[1763100686.366753] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=19 ttl=46 time=154 ms
+[1763100687.364273] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=20 ttl=46 time=149 ms
+[1763100688.366028] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=21 ttl=46 time=150 ms
+[1763100689.367371] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=22 ttl=46 time=149 ms
+[1763100690.369178] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=23 ttl=46 time=150 ms
+[1763100691.378249] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=24 ttl=46 time=157 ms
+[1763100692.374976] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=25 ttl=46 time=153 ms
+[1763100693.373529] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=26 ttl=46 time=149 ms
+[1763100694.374899] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=27 ttl=46 time=149 ms
+[1763100695.376508] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=28 ttl=46 time=150 ms
+[1763100696.380823] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=29 ttl=46 time=152 ms
+[1763100697.379228] 64 bytes from 95.181.177.33 (95.181.177.33): icmp_seq=30 ttl=46 time=149 ms
+
+--- sendsay.ru ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 149.180/154.024/178.791/7.045 ms

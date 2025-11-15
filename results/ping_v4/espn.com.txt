@@ -1,0 +1,35 @@
+PING espn.com (3.170.131.43) 56(84) bytes of data.
+[1763097569.247475] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=1 ttl=244 time=5.98 ms
+[1763097570.251538] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=2 ttl=244 time=10.9 ms
+[1763097571.247622] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=3 ttl=244 time=5.76 ms
+[1763097572.249692] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=4 ttl=244 time=5.81 ms
+[1763097573.251748] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=5 ttl=244 time=5.87 ms
+[1763097574.254089] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=6 ttl=244 time=5.98 ms
+[1763097575.270728] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=7 ttl=244 time=21.3 ms
+[1763097576.257101] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=8 ttl=244 time=6.10 ms
+[1763097577.262660] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=9 ttl=244 time=10.2 ms
+[1763097578.260046] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=10 ttl=244 time=5.97 ms
+[1763097579.264781] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=11 ttl=244 time=9.39 ms
+[1763097580.265690] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=12 ttl=244 time=8.51 ms
+[1763097581.264863] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=13 ttl=244 time=5.89 ms
+[1763097582.292812] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=14 ttl=244 time=32.6 ms
+[1763097583.272510] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=15 ttl=244 time=10.4 ms
+[1763097584.290655] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=16 ttl=244 time=26.9 ms
+[1763097585.269987] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=17 ttl=244 time=5.92 ms
+[1763097586.271884] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=18 ttl=244 time=6.60 ms
+[1763097587.273206] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=19 ttl=244 time=6.00 ms
+[1763097588.274223] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=20 ttl=244 time=5.78 ms
+[1763097589.313741] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=21 ttl=244 time=43.2 ms
+[1763097590.277971] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=22 ttl=244 time=5.93 ms
+[1763097591.279534] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=23 ttl=244 time=6.35 ms
+[1763097592.322733] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=24 ttl=244 time=47.9 ms
+[1763097593.286669] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=25 ttl=244 time=10.6 ms
+[1763097594.283722] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=26 ttl=244 time=5.82 ms
+[1763097595.285722] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=27 ttl=244 time=5.73 ms
+[1763097596.287780] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=28 ttl=244 time=5.77 ms
+[1763097597.325756] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=29 ttl=244 time=41.7 ms
+[1763097598.306725] 64 bytes from server-3-170-131-43.cmh68.r.cloudfront.net (3.170.131.43): icmp_seq=30 ttl=244 time=20.8 ms
+
+--- espn.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29047ms
+rtt min/avg/max/mdev = 5.727/13.188/47.869/12.329 ms

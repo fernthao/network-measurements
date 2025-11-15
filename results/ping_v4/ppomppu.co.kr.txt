@@ -1,0 +1,5 @@
+PING ppomppu.co.kr (110.45.151.211) 56(84) bytes of data.
+
+--- ppomppu.co.kr ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29672ms
+

@@ -1,0 +1,12 @@
+{"date":["Fri, 14 Nov 2025 05:43:42 GMT"],
+"content-type":["text/html"],
+"cf-ray":["99e43159acede253-ORD"],
+"last-modified":["Mon, 17 Mar 2025 16:31:57 GMT"],
+"access-control-allow-origin":["*"],
+"access-control-allow-methods":["POST, GET, OPTIONS, PUT, DELETE"],
+"access-control-allow-headers":["Accept, Content-Type, Content-Length, Accept-Encoding, favicon"],
+"vary":["accept-encoding"],
+"cf-cache-status":["DYNAMIC"],
+"server":["cloudflare"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

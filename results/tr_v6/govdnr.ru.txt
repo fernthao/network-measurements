@@ -1,0 +1,1 @@
+traceroute6: govdnr.ru: Temporary failure in name resolution

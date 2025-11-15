@@ -1,0 +1,1 @@
+ping6: news1.kr: No address associated with hostname

@@ -1,0 +1,1 @@
+ping6: sendsay.ru: No address associated with hostname

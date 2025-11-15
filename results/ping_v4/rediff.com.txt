@@ -1,0 +1,35 @@
+PING rediff.com (23.213.186.211) 56(84) bytes of data.
+[1763100724.765421] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=1 ttl=51 time=15.3 ms
+[1763100725.743056] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=2 ttl=51 time=14.6 ms
+[1763100726.744069] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=3 ttl=51 time=14.6 ms
+[1763100727.760766] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=4 ttl=51 time=29.2 ms
+[1763100728.747951] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=5 ttl=51 time=14.7 ms
+[1763100729.749061] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=6 ttl=51 time=14.7 ms
+[1763100730.751120] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=7 ttl=51 time=14.7 ms
+[1763100731.753150] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=8 ttl=51 time=14.7 ms
+[1763100732.770904] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=9 ttl=51 time=30.4 ms
+[1763100733.757095] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=10 ttl=51 time=14.7 ms
+[1763100734.758386] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=11 ttl=51 time=14.9 ms
+[1763100735.759652] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=12 ttl=51 time=14.8 ms
+[1763100736.760853] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=13 ttl=51 time=14.7 ms
+[1763100737.764679] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=14 ttl=51 time=17.2 ms
+[1763100738.763691] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=15 ttl=51 time=14.6 ms
+[1763100739.767839] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=16 ttl=51 time=16.6 ms
+[1763100740.797974] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=17 ttl=51 time=45.7 ms
+[1763100741.774034] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=18 ttl=51 time=19.6 ms
+[1763100742.771170] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=19 ttl=51 time=14.8 ms
+[1763100743.773406] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=20 ttl=51 time=14.8 ms
+[1763100744.774431] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=21 ttl=51 time=14.6 ms
+[1763100745.776417] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=22 ttl=51 time=14.7 ms
+[1763100746.778578] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=23 ttl=51 time=14.7 ms
+[1763100747.780290] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=24 ttl=51 time=14.4 ms
+[1763100748.782356] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=25 ttl=51 time=14.6 ms
+[1763100749.784516] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=26 ttl=51 time=14.8 ms
+[1763100750.785710] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=27 ttl=51 time=14.8 ms
+[1763100751.786840] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=28 ttl=51 time=14.7 ms
+[1763100752.788989] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=29 ttl=51 time=14.8 ms
+[1763100753.789842] 64 bytes from a23-213-186-211.deploy.static.akamaitechnologies.com (23.213.186.211): icmp_seq=30 ttl=51 time=14.5 ms
+
+--- rediff.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29049ms
+rtt min/avg/max/mdev = 14.406/17.074/45.749/6.547 ms

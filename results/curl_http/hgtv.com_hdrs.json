@@ -1,0 +1,12 @@
+{"server":["AkamaiGHost"],
+"mime-version":["1.0"],
+"content-type":["text/html"],
+"content-length":["364"],
+"cache-control":["max-age=0"],
+"expires":["Fri, 14 Nov 2025 06:23:19 GMT"],
+"date":["Fri, 14 Nov 2025 06:23:19 GMT"],
+"set-cookie":["betaTest=off; expires=Sun, 14-Dec-2025 06:23:19 GMT; path=/","layout=DESKTOP; path=/","__ds_loc_country=US; path=/; domain=.hgtv.com","__ds_loc_state=OH; path=/; domain=.hgtv.com"],
+"server-timing":["cdn-cache; desc=HIT","edge; dur=1","ak_p; desc=\"1763101399839_398500870_704978771_23_8152_11_23_15\";dur=1"],
+"x-akam-sw-version":["0.5.0"],
+"vary":["User-Agent"]
+}

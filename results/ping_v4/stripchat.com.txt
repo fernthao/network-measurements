@@ -1,0 +1,35 @@
+PING stripchat.com (104.17.118.12) 56(84) bytes of data.
+[1763098827.118993] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=1 ttl=52 time=8.99 ms
+[1763098828.104021] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=2 ttl=52 time=8.74 ms
+[1763098829.106142] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=3 ttl=52 time=8.80 ms
+[1763098830.112664] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=4 ttl=52 time=13.3 ms
+[1763098831.109521] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=5 ttl=52 time=8.63 ms
+[1763098832.111966] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=6 ttl=52 time=9.10 ms
+[1763098833.113096] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=7 ttl=52 time=8.76 ms
+[1763098834.117644] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=8 ttl=52 time=11.2 ms
+[1763098835.116716] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=9 ttl=52 time=8.77 ms
+[1763098836.118988] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=10 ttl=52 time=8.92 ms
+[1763098837.119991] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=11 ttl=52 time=8.77 ms
+[1763098838.122116] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=12 ttl=52 time=8.79 ms
+[1763098839.124359] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=13 ttl=52 time=8.92 ms
+[1763098840.125904] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=14 ttl=52 time=8.70 ms
+[1763098841.128074] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=15 ttl=52 time=8.87 ms
+[1763098842.137849] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=16 ttl=52 time=17.5 ms
+[1763098843.130895] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=17 ttl=52 time=8.78 ms
+[1763098844.133207] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=18 ttl=52 time=8.73 ms
+[1763098845.135432] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=19 ttl=52 time=8.92 ms
+[1763098846.136609] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=20 ttl=52 time=8.88 ms
+[1763098847.137612] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=21 ttl=52 time=8.73 ms
+[1763098848.139763] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=22 ttl=52 time=8.86 ms
+[1763098849.140899] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=23 ttl=52 time=8.85 ms
+[1763098850.141747] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=24 ttl=52 time=8.63 ms
+[1763098851.157782] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=25 ttl=52 time=22.7 ms
+[1763098852.145680] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=26 ttl=52 time=8.59 ms
+[1763098853.147818] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=27 ttl=52 time=8.83 ms
+[1763098854.149847] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=28 ttl=52 time=8.74 ms
+[1763098855.152155] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=29 ttl=52 time=8.99 ms
+[1763098856.153460] 64 bytes from 104.17.118.12 (104.17.118.12): icmp_seq=30 ttl=52 time=8.95 ms
+
+--- stripchat.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 8.592/9.796/22.717/2.973 ms

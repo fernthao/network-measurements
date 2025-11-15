@@ -1,0 +1,13 @@
+{"server":["QRATOR"],
+"date":["Fri, 14 Nov 2025 06:55:47 GMT"],
+"content-type":["text/html; charset=utf-8"],
+"content-length":["1514789"],
+"vary":["Accept-Encoding","Accept-Encoding,Accept-Encoding"],
+"x-powered-by":["Express"],
+"access-control-allow-origin":["*"],
+"set-cookie":["AB-test-cookie=1be58b47-9f91-4a89-afbb-f6ea52c9eb8d%3D1; Domain=.skyeng.ru; Path=/; Expires=Sat, 14 Nov 2026 06:55:46 GMT","skyeng_mData=vaarg62iujpakfra9pi1F2MQM0Z1lFgA; Domain=.skyeng.ru; Path=/; Expires=Sat, 14 Nov 2026 06:55:46 GMT"],
+"etag":["W/\"171d25-9+wg7LRoEz9Umqtfe+VjNVKw0SE\""],
+"cache-control":["no-cache"],
+"x-envoy-upstream-service-time":["464"],
+"strict-transport-security":["max-age=31536000; includeSubDomains; preload"]
+}

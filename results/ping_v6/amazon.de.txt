@@ -1,0 +1,1 @@
+ping6: amazon.de: No address associated with hostname

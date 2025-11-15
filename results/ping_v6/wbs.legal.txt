@@ -1,0 +1,1 @@
+ping6: wbs.legal: No address associated with hostname

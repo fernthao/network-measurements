@@ -1,0 +1,35 @@
+PING facebook-hardware.com (57.144.204.141) 56(84) bytes of data.
+[1763101547.420820] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=1 ttl=50 time=13.0 ms
+[1763101548.417488] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=2 ttl=50 time=11.2 ms
+[1763101549.419126] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=3 ttl=50 time=11.2 ms
+[1763101550.420637] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=4 ttl=50 time=11.1 ms
+[1763101551.421955] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=5 ttl=50 time=11.0 ms
+[1763101552.423587] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=6 ttl=50 time=11.3 ms
+[1763101553.427119] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=7 ttl=50 time=13.1 ms
+[1763101554.431997] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=8 ttl=50 time=16.4 ms
+[1763101555.428343] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=9 ttl=50 time=11.0 ms
+[1763101556.429859] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=10 ttl=50 time=11.2 ms
+[1763101557.431543] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=11 ttl=50 time=11.2 ms
+[1763101558.432961] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=12 ttl=50 time=11.0 ms
+[1763101559.434459] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=13 ttl=50 time=11.1 ms
+[1763101560.436012] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=14 ttl=50 time=11.1 ms
+[1763101561.438995] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=15 ttl=50 time=12.6 ms
+[1763101562.439958] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=16 ttl=50 time=11.5 ms
+[1763101563.453783] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=17 ttl=50 time=23.4 ms
+[1763101564.443319] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=18 ttl=50 time=11.1 ms
+[1763101565.444965] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=19 ttl=50 time=11.2 ms
+[1763101566.455289] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=20 ttl=50 time=20.0 ms
+[1763101567.447732] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=21 ttl=50 time=11.1 ms
+[1763101568.449127] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=22 ttl=50 time=11.0 ms
+[1763101569.469657] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=23 ttl=50 time=30.2 ms
+[1763101570.451991] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=24 ttl=50 time=11.0 ms
+[1763101571.454724] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=25 ttl=50 time=12.4 ms
+[1763101572.455367] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=26 ttl=50 time=11.2 ms
+[1763101573.456748] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=27 ttl=50 time=11.1 ms
+[1763101574.458267] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=28 ttl=50 time=11.1 ms
+[1763101575.462970] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=29 ttl=50 time=14.3 ms
+[1763101576.461292] 64 bytes from edge-star-shv-01-ord5.facebook.com (57.144.204.141): icmp_seq=30 ttl=50 time=10.9 ms
+
+--- facebook-hardware.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 10.916/12.962/30.156/4.246 ms

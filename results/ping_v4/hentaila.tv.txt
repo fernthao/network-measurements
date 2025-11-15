@@ -1,0 +1,35 @@
+PING hentaila.tv (104.21.76.63) 56(84) bytes of data.
+[1763104461.537647] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=1 ttl=52 time=9.14 ms
+[1763104462.524580] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=2 ttl=52 time=8.69 ms
+[1763104463.527035] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=3 ttl=52 time=9.07 ms
+[1763104464.528343] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=4 ttl=52 time=8.95 ms
+[1763104465.529573] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=5 ttl=52 time=8.94 ms
+[1763104466.531069] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=6 ttl=52 time=8.89 ms
+[1763104467.531951] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=7 ttl=52 time=8.72 ms
+[1763104468.533758] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=8 ttl=52 time=8.57 ms
+[1763104469.535972] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=9 ttl=52 time=8.85 ms
+[1763104470.536955] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=10 ttl=52 time=8.71 ms
+[1763104471.538963] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=11 ttl=52 time=8.73 ms
+[1763104472.541029] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=12 ttl=52 time=8.81 ms
+[1763104473.543253] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=13 ttl=52 time=8.95 ms
+[1763104474.544474] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=14 ttl=52 time=8.94 ms
+[1763104475.545726] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=15 ttl=52 time=8.96 ms
+[1763104476.546738] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=16 ttl=52 time=8.71 ms
+[1763104477.548743] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=17 ttl=52 time=8.78 ms
+[1763104478.550786] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=18 ttl=52 time=8.76 ms
+[1763104479.553003] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=19 ttl=52 time=8.92 ms
+[1763104480.553930] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=20 ttl=52 time=8.76 ms
+[1763104481.556108] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=21 ttl=52 time=8.90 ms
+[1763104482.557376] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=22 ttl=52 time=8.99 ms
+[1763104483.558531] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=23 ttl=52 time=8.83 ms
+[1763104484.560613] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=24 ttl=52 time=8.83 ms
+[1763104485.563652] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=25 ttl=52 time=9.73 ms
+[1763104486.564760] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=26 ttl=52 time=8.94 ms
+[1763104487.566028] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=27 ttl=52 time=8.98 ms
+[1763104488.567058] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=28 ttl=52 time=8.74 ms
+[1763104489.584820] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=29 ttl=52 time=24.5 ms
+[1763104490.571013] 64 bytes from 104.21.76.63 (104.21.76.63): icmp_seq=30 ttl=52 time=8.92 ms
+
+--- hentaila.tv ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 8.574/9.405/24.470/2.804 ms

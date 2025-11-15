@@ -1,0 +1,31 @@
+- type: MESSAGE
+  message:
+    type: RECURSIVE_RESPONSE
+    query_time: !!timestamp 2025-11-14T06:25:03.632Z
+    response_time: !!timestamp 2025-11-14T06:25:03.636Z
+    message_size: 81b
+    socket_family: INET
+    socket_protocol: UDP
+    response_address: "127.0.0.53"
+    response_port: 53
+    query_address: "0.0.0.0"
+    query_port: 0
+    response_message_data:
+      opcode: QUERY
+      status: NOERROR
+      id: 4137
+      flags: qr rd ra
+      QUESTION: 1
+      ANSWER: 2
+      AUTHORITY: 0
+      ADDITIONAL: 1
+      OPT_PSEUDOSECTION:
+        EDNS:
+          version: 0
+          flags:
+          udp: 65494
+      QUESTION_SECTION:
+        - 'webstaurantstore.com. IN A'
+      ANSWER_SECTION:
+        - 'webstaurantstore.com. 261 IN A 104.17.74.50'
+        - 'webstaurantstore.com. 261 IN A 104.17.73.50'

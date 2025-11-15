@@ -1,0 +1,35 @@
+PING ucalgary.ca (136.159.96.125) 56(84) bytes of data.
+[1763102513.806577] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=1 ttl=231 time=74.0 ms
+[1763102514.767531] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=2 ttl=231 time=73.6 ms
+[1763102515.769881] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=3 ttl=231 time=73.9 ms
+[1763102516.770980] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=4 ttl=231 time=73.7 ms
+[1763102517.773135] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=5 ttl=231 time=73.8 ms
+[1763102518.774172] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=6 ttl=231 time=73.7 ms
+[1763102519.776495] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=7 ttl=231 time=74.0 ms
+[1763102520.777370] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=8 ttl=231 time=73.6 ms
+[1763102521.779347] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=9 ttl=231 time=73.6 ms
+[1763102522.782453] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=10 ttl=231 time=74.8 ms
+[1763102523.782598] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=11 ttl=231 time=73.8 ms
+[1763102524.784121] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=12 ttl=231 time=74.1 ms
+[1763102525.785268] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=13 ttl=231 time=73.8 ms
+[1763102526.786220] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=14 ttl=231 time=73.8 ms
+[1763102527.787388] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=15 ttl=231 time=73.8 ms
+[1763102528.788692] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=16 ttl=231 time=73.9 ms
+[1763102529.790060] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=17 ttl=231 time=74.1 ms
+[1763102530.791335] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=18 ttl=231 time=73.8 ms
+[1763102531.792450] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=19 ttl=231 time=73.8 ms
+[1763102532.793688] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=20 ttl=231 time=73.9 ms
+[1763102533.794960] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=21 ttl=231 time=73.8 ms
+[1763102534.795837] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=22 ttl=231 time=73.6 ms
+[1763102535.797868] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=23 ttl=231 time=73.6 ms
+[1763102536.799801] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=24 ttl=231 time=74.0 ms
+[1763102537.801062] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=25 ttl=231 time=73.9 ms
+[1763102538.802034] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=26 ttl=231 time=73.7 ms
+[1763102539.804392] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=27 ttl=231 time=73.9 ms
+[1763102540.805609] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=28 ttl=231 time=73.9 ms
+[1763102541.806853] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=29 ttl=231 time=73.9 ms
+[1763102542.807713] 64 bytes from www.ucalgary.ca (136.159.96.125): icmp_seq=30 ttl=231 time=73.6 ms
+
+--- ucalgary.ca ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 73.585/73.849/74.802/0.225 ms

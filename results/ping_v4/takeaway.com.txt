@@ -1,0 +1,35 @@
+PING takeaway.com (104.18.37.103) 56(84) bytes of data.
+[1763100347.082212] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=1 ttl=52 time=8.94 ms
+[1763100348.076617] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=2 ttl=52 time=16.1 ms
+[1763100349.070685] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=3 ttl=52 time=8.77 ms
+[1763100350.072837] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=4 ttl=52 time=8.82 ms
+[1763100351.079466] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=5 ttl=52 time=13.2 ms
+[1763100352.076807] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=6 ttl=52 time=9.12 ms
+[1763100353.081575] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=7 ttl=52 time=12.5 ms
+[1763100354.084420] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=8 ttl=52 time=13.6 ms
+[1763100355.081382] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=9 ttl=52 time=8.70 ms
+[1763100356.083397] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=10 ttl=52 time=8.70 ms
+[1763100357.085338] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=11 ttl=52 time=8.72 ms
+[1763100358.087442] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=12 ttl=52 time=8.87 ms
+[1763100359.089557] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=13 ttl=52 time=8.80 ms
+[1763100360.091885] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=14 ttl=52 time=8.99 ms
+[1763100361.092850] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=15 ttl=52 time=8.74 ms
+[1763100362.095098] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=16 ttl=52 time=8.94 ms
+[1763100363.096437] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=17 ttl=52 time=8.98 ms
+[1763100364.097456] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=18 ttl=52 time=8.72 ms
+[1763100365.099619] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=19 ttl=52 time=8.84 ms
+[1763100366.102453] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=20 ttl=52 time=9.49 ms
+[1763100367.103452] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=21 ttl=52 time=8.69 ms
+[1763100368.105559] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=22 ttl=52 time=8.80 ms
+[1763100369.107615] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=23 ttl=52 time=8.86 ms
+[1763100370.109912] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=24 ttl=52 time=8.99 ms
+[1763100371.110900] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=25 ttl=52 time=8.67 ms
+[1763100372.119420] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=26 ttl=52 time=15.2 ms
+[1763100373.176542] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=27 ttl=52 time=70.8 ms
+[1763100374.116341] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=28 ttl=52 time=8.64 ms
+[1763100375.118491] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=29 ttl=52 time=8.82 ms
+[1763100376.119636] 64 bytes from 104.18.37.103 (104.18.37.103): icmp_seq=30 ttl=52 time=8.84 ms
+
+--- takeaway.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29051ms
+rtt min/avg/max/mdev = 8.635/11.797/70.797/11.144 ms

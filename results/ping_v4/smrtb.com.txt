@@ -1,0 +1,35 @@
+PING smrtb.com (104.26.3.146) 56(84) bytes of data.
+[1763105323.310567] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=1 ttl=52 time=8.91 ms
+[1763105324.299717] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=2 ttl=52 time=8.79 ms
+[1763105325.300919] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=3 ttl=52 time=8.71 ms
+[1763105326.302997] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=4 ttl=52 time=8.85 ms
+[1763105327.304924] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=5 ttl=52 time=8.75 ms
+[1763105328.306900] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=6 ttl=52 time=8.76 ms
+[1763105329.309335] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=7 ttl=52 time=8.99 ms
+[1763105330.310620] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=8 ttl=52 time=8.85 ms
+[1763105331.312695] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=9 ttl=52 time=9.67 ms
+[1763105332.313941] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=10 ttl=52 time=8.95 ms
+[1763105333.315113] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=11 ttl=52 time=8.88 ms
+[1763105334.316313] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=12 ttl=52 time=8.75 ms
+[1763105335.318698] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=13 ttl=52 time=10.1 ms
+[1763105336.319156] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=14 ttl=52 time=9.11 ms
+[1763105337.320503] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=15 ttl=52 time=8.92 ms
+[1763105338.321754] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=16 ttl=52 time=8.82 ms
+[1763105339.323238] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=17 ttl=52 time=9.15 ms
+[1763105340.324358] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=18 ttl=52 time=8.81 ms
+[1763105341.325462] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=19 ttl=52 time=8.70 ms
+[1763105342.327571] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=20 ttl=52 time=8.77 ms
+[1763105343.331675] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=21 ttl=52 time=10.9 ms
+[1763105344.334812] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=22 ttl=52 time=12.7 ms
+[1763105345.332004] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=23 ttl=52 time=8.85 ms
+[1763105346.333135] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=24 ttl=52 time=8.77 ms
+[1763105347.335449] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=25 ttl=52 time=8.93 ms
+[1763105348.336610] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=26 ttl=52 time=8.86 ms
+[1763105349.337808] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=27 ttl=52 time=8.92 ms
+[1763105350.339123] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=28 ttl=52 time=8.86 ms
+[1763105351.340507] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=29 ttl=52 time=9.00 ms
+[1763105352.341787] 64 bytes from 104.26.3.146 (104.26.3.146): icmp_seq=30 ttl=52 time=8.89 ms
+
+--- smrtb.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 8.698/9.129/12.743/0.805 ms

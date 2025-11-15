@@ -1,0 +1,16 @@
+{"content-type":["text/html; charset=utf-8"],
+"server":["openresty"],
+"etag":["W/\"6ed95-KT4J5orK1IrWdEwlIjsJ5KIgyP8\""],
+"x-arc-pb-mx-id":["00000000"],
+"x-arc-pb-request-id":["001b0bc2-03db-47ae-8314-dae4ac6ffd7b"],
+"last-modified":["Fri, 14 Nov 2025 06:25:34 GMT"],
+"x-akamai-transformed":["9 - 0 pmb=mRUM,2"],
+"cache-control":["private, max-age=60"],
+"expires":["Fri, 14 Nov 2025 06:26:46 GMT"],
+"date":["Fri, 14 Nov 2025 06:25:46 GMT"],
+"server-timing":["cdn-cache; desc=HIT","edge; dur=6","ak_p; desc=\"1763101546284_388044044_636428374_639_11718_7_13_15\";dur=1"],
+"set-cookie":["akaas_AS_elcomercio_elcomercio_prod=2147483647~rv=96~id=99f5c33f32229ee83c190584af33baa5; path=/; Expires=Tue, 19 Jan 2038 03:14:07 GMT; Secure; SameSite=None"],
+"content-security-policy":["upgrade-insecure-requests"],
+"x-arc-ttl":["130"],
+"x-arc-request-id":["0.c152117.1763101546.25ef2056"]
+}

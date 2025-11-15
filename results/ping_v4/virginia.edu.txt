@@ -1,0 +1,5 @@
+PING virginia.edu (128.143.33.146) 56(84) bytes of data.
+
+--- virginia.edu ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29689ms
+

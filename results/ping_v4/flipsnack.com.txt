@@ -1,0 +1,35 @@
+PING flipsnack.com (108.156.184.48) 56(84) bytes of data.
+[1763100914.045118] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=1 ttl=243 time=5.99 ms
+[1763100915.031364] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=2 ttl=243 time=5.85 ms
+[1763100916.064656] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=3 ttl=243 time=38.1 ms
+[1763100917.033952] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=4 ttl=243 time=5.93 ms
+[1763100918.035202] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=5 ttl=243 time=5.87 ms
+[1763100919.036336] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=6 ttl=243 time=5.85 ms
+[1763100920.038715] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=7 ttl=243 time=6.01 ms
+[1763100921.040260] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=8 ttl=243 time=6.07 ms
+[1763100922.041584] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=9 ttl=243 time=5.99 ms
+[1763100923.053767] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=10 ttl=243 time=16.7 ms
+[1763100924.044176] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=11 ttl=243 time=5.96 ms
+[1763100925.045251] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=12 ttl=243 time=5.80 ms
+[1763100926.047687] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=13 ttl=243 time=5.98 ms
+[1763100927.048894] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=14 ttl=243 time=5.92 ms
+[1763100928.050111] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=15 ttl=243 time=5.94 ms
+[1763100929.074797] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=16 ttl=243 time=29.3 ms
+[1763100930.053756] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=17 ttl=243 time=6.67 ms
+[1763100931.091774] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=18 ttl=243 time=42.6 ms
+[1763100932.056982] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=19 ttl=243 time=5.77 ms
+[1763100933.058383] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=20 ttl=243 time=5.90 ms
+[1763100934.087668] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=21 ttl=243 time=33.9 ms
+[1763100935.060942] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=22 ttl=243 time=5.99 ms
+[1763100936.062150] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=23 ttl=243 time=5.83 ms
+[1763100937.063658] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=24 ttl=243 time=6.06 ms
+[1763100938.064922] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=25 ttl=243 time=5.83 ms
+[1763100939.066488] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=26 ttl=243 time=6.11 ms
+[1763100940.067846] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=27 ttl=243 time=5.98 ms
+[1763100941.069187] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=28 ttl=243 time=5.94 ms
+[1763100942.070699] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=29 ttl=243 time=6.04 ms
+[1763100943.071947] 64 bytes from server-108-156-184-48.cmh68.r.cloudfront.net (108.156.184.48): icmp_seq=30 ttl=243 time=5.78 ms
+
+--- flipsnack.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29042ms
+rtt min/avg/max/mdev = 5.768/10.319/42.569/10.394 ms

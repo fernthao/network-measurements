@@ -1,0 +1,35 @@
+PING tu-dresden.de (141.76.14.10) 56(84) bytes of data.
+[1763104808.695747] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=1 ttl=234 time=113 ms
+[1763104809.569274] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=2 ttl=234 time=113 ms
+[1763104810.570442] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=3 ttl=234 time=113 ms
+[1763104811.572119] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=4 ttl=234 time=113 ms
+[1763104812.573207] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=5 ttl=234 time=113 ms
+[1763104813.574615] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=6 ttl=234 time=113 ms
+[1763104814.576008] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=7 ttl=234 time=113 ms
+[1763104815.577057] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=8 ttl=234 time=113 ms
+[1763104816.580293] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=9 ttl=234 time=114 ms
+[1763104817.580268] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=10 ttl=234 time=113 ms
+[1763104818.582485] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=11 ttl=234 time=113 ms
+[1763104819.583798] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=12 ttl=234 time=113 ms
+[1763104820.585350] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=13 ttl=234 time=113 ms
+[1763104821.587010] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=14 ttl=234 time=113 ms
+[1763104822.588433] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=15 ttl=234 time=113 ms
+[1763104823.589918] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=16 ttl=234 time=113 ms
+[1763104824.591313] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=17 ttl=234 time=113 ms
+[1763104825.592512] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=18 ttl=234 time=113 ms
+[1763104826.594028] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=19 ttl=234 time=113 ms
+[1763104827.595604] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=20 ttl=234 time=113 ms
+[1763104828.596857] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=21 ttl=234 time=113 ms
+[1763104829.598341] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=22 ttl=234 time=113 ms
+[1763104830.599658] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=23 ttl=234 time=113 ms
+[1763104831.600847] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=24 ttl=234 time=113 ms
+[1763104832.602094] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=25 ttl=234 time=113 ms
+[1763104833.603314] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=26 ttl=234 time=113 ms
+[1763104834.604555] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=27 ttl=234 time=113 ms
+[1763104835.606016] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=28 ttl=234 time=113 ms
+[1763104836.607345] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=29 ttl=234 time=113 ms
+[1763104837.608712] 64 bytes from cname.webcms.tu-dresden.de (141.76.14.10): icmp_seq=30 ttl=234 time=113 ms
+
+--- tu-dresden.de ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29040ms
+rtt min/avg/max/mdev = 112.827/113.151/114.266/0.242 ms

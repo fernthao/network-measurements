@@ -1,0 +1,12 @@
+{"date":["Fri, 14 Nov 2025 07:20:07 GMT"],
+"content-type":["text/html; charset=UTF-8"],
+"server":["cloudflare"],
+"nel":["{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"],
+"vary":["Accept-Encoding"],
+"link":["<https://watchanimeworld.in/wp-json/>; rel=\"https://api.w.org/\""],
+"report-to":["{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0P2mJbzO8v7xGSIQFPoa6a8MFkbI%2BO86kBo5WEyw7BcDmckweM21pF9XcNBBuLe203XrDhZ2uRdfwsHo9%2FGcmHMfwQVXwhjjKdL619Us66jxKA%3D%3D\"}]}"],
+"x-cache":["HIT"],
+"cf-cache-status":["DYNAMIC"],
+"cf-ray":["99e4be93c98eac70-YYZ"],
+"alt-svc":["h3=\":443\"; ma=86400"]
+}

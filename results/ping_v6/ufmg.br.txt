@@ -1,0 +1,1 @@
+ping6: ufmg.br: No address associated with hostname

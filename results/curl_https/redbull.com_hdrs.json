@@ -1,0 +1,14 @@
+{"content-type":["text/html; charset=utf-8"],
+"x-frame-options":["sameorigin"],
+"x-content-type-options":["nosniff"],
+"x-xss-protection":["1;mode=block"],
+"x-akamai-user-cache-control":["public, max-age=600"],
+"application-name":["consumer-app"],
+"etag":["W/\"e0412-ne/LvXfXv3IJcdkmm9s3hhL0Hh4\""],
+"date":["Fri, 14 Nov 2025 06:02:03 GMT"],
+"set-cookie":["rb_geolocation=us; path=/"],
+"alt-svc":["h3=\":443\"; ma=93600"],
+"x-redirect-chain":["VMGR04"],
+"cache-control":["public, max-age=600"],
+"x-extended-stale-cache-match":["true"]
+}

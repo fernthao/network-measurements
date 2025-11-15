@@ -1,0 +1,11 @@
+{"content-type":["text/html; charset=utf-8"],
+"date":["Fri, 14 Nov 2025 06:21:52 GMT"],
+"link":["</_next/static/media/2b22fba72d8bfb7c-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/a214baf19309bb7b-s.p.woff>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff\", </_next/static/media/c344fafbb1310ab5-s.p.woff>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff\", </_next/static/media/c782cd194dd2343f-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\""],
+"cache-control":["stale-if-error=3600"],
+"x-current-pathname":["/"],
+"vary":["Accept-Encoding"],
+"x-cache":["Miss from cloudfront"],
+"via":["1.1 14405483c2e3182a4780ba139c62b70a.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P5"],
+"x-amz-cf-id":["0XsP-9i8eb4IYVQvexJvxccJtoRjkBb2dj2OrMa5H9faLSoVFFW2WA=="]
+}

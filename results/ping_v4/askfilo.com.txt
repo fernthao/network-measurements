@@ -1,0 +1,35 @@
+PING askfilo.com (18.165.25.35) 56(84) bytes of data.
+[1763102459.372150] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=1 ttl=241 time=33.6 ms
+[1763102460.344680] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=2 ttl=241 time=30.1 ms
+[1763102461.345991] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=3 ttl=241 time=30.0 ms
+[1763102462.347439] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=4 ttl=241 time=30.0 ms
+[1763102463.349125] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=5 ttl=241 time=30.2 ms
+[1763102464.350508] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=6 ttl=241 time=30.0 ms
+[1763102465.352046] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=7 ttl=241 time=30.1 ms
+[1763102466.353584] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=8 ttl=241 time=30.2 ms
+[1763102467.355128] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=9 ttl=241 time=30.1 ms
+[1763102468.361137] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=10 ttl=241 time=34.7 ms
+[1763102469.358622] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=11 ttl=241 time=30.1 ms
+[1763102470.360078] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=12 ttl=241 time=30.0 ms
+[1763102471.368151] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=13 ttl=241 time=36.6 ms
+[1763102472.363553] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=14 ttl=241 time=30.1 ms
+[1763102473.365206] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=15 ttl=241 time=30.2 ms
+[1763102474.376042] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=16 ttl=241 time=39.5 ms
+[1763102475.368607] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=17 ttl=241 time=30.2 ms
+[1763102476.370116] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=18 ttl=241 time=30.1 ms
+[1763102477.372260] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=19 ttl=241 time=30.7 ms
+[1763102478.372745] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=20 ttl=241 time=30.1 ms
+[1763102479.374211] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=21 ttl=241 time=30.1 ms
+[1763102480.375716] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=22 ttl=241 time=30.1 ms
+[1763102481.377135] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=23 ttl=241 time=30.0 ms
+[1763102482.382291] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=24 ttl=241 time=33.7 ms
+[1763102483.380768] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=25 ttl=241 time=30.1 ms
+[1763102484.382107] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=26 ttl=241 time=30.0 ms
+[1763102485.383408] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=27 ttl=241 time=30.0 ms
+[1763102486.384809] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=28 ttl=241 time=29.9 ms
+[1763102487.386294] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=29 ttl=241 time=30.0 ms
+[1763102488.387862] 64 bytes from server-18-165-25-35.pit50.r.cloudfront.net (18.165.25.35): icmp_seq=30 ttl=241 time=30.0 ms
+
+--- askfilo.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 29.940/31.014/39.460/2.243 ms

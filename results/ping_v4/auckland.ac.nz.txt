@@ -1,0 +1,35 @@
+PING auckland.ac.nz (151.101.3.10) 56(84) bytes of data.
+[1763105453.304076] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=1 ttl=53 time=8.22 ms
+[1763105454.290734] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=2 ttl=53 time=8.16 ms
+[1763105455.292281] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=3 ttl=53 time=8.06 ms
+[1763105456.293849] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=4 ttl=53 time=8.14 ms
+[1763105457.295314] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=5 ttl=53 time=8.03 ms
+[1763105458.296677] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=6 ttl=53 time=7.96 ms
+[1763105459.298094] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=7 ttl=53 time=8.10 ms
+[1763105460.299721] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=8 ttl=53 time=8.22 ms
+[1763105461.301299] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=9 ttl=53 time=8.12 ms
+[1763105462.302782] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=10 ttl=53 time=8.12 ms
+[1763105463.304386] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=11 ttl=53 time=8.16 ms
+[1763105464.305932] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=12 ttl=53 time=8.14 ms
+[1763105465.307355] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=13 ttl=53 time=7.99 ms
+[1763105466.309082] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=14 ttl=53 time=8.31 ms
+[1763105467.310573] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=15 ttl=53 time=8.11 ms
+[1763105468.312115] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=16 ttl=53 time=8.13 ms
+[1763105469.313464] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=17 ttl=53 time=8.02 ms
+[1763105470.314871] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=18 ttl=53 time=8.05 ms
+[1763105471.316910] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=19 ttl=53 time=8.58 ms
+[1763105472.318416] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=20 ttl=53 time=8.13 ms
+[1763105473.329642] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=21 ttl=53 time=17.9 ms
+[1763105474.321052] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=22 ttl=53 time=8.07 ms
+[1763105475.322413] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=23 ttl=53 time=8.03 ms
+[1763105476.323990] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=24 ttl=53 time=8.19 ms
+[1763105477.325404] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=25 ttl=53 time=8.01 ms
+[1763105478.326589] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=26 ttl=53 time=7.93 ms
+[1763105479.327848] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=27 ttl=53 time=8.03 ms
+[1763105480.329593] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=28 ttl=53 time=8.31 ms
+[1763105481.331347] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=29 ttl=53 time=8.21 ms
+[1763105482.332933] 64 bytes from 151.101.3.10 (151.101.3.10): icmp_seq=30 ttl=53 time=8.18 ms
+
+--- auckland.ac.nz ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29044ms
+rtt min/avg/max/mdev = 7.929/8.452/17.881/1.755 ms

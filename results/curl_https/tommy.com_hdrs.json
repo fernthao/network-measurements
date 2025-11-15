@@ -1,0 +1,11 @@
+{"server":["AkamaiGHost"],
+"mime-version":["1.0"],
+"content-length":["1675"],
+"cache-control":["no-cache, no-store, must-revalidate","max-age=0, no-cache, no-store"],
+"pragma":["no-cache","no-cache"],
+"expires":["0","Fri, 14 Nov 2025 07:30:52 GMT"],
+"content-type":["text/html"],
+"date":["Fri, 14 Nov 2025 07:30:52 GMT"],
+"alt-svc":["h3=\":443\"; ma=93600"],
+"strict-transport-security":["max-age=31536000 ; includeSubDomains ; preload"]
+}

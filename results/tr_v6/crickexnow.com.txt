@@ -1,0 +1,1 @@
+traceroute6: crickexnow.com: No address associated with hostname

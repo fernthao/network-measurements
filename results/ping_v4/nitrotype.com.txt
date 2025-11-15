@@ -1,0 +1,35 @@
+PING nitrotype.com (104.18.198.37) 56(84) bytes of data.
+[1763099279.459509] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=1 ttl=52 time=8.18 ms
+[1763099280.454618] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=2 ttl=52 time=15.7 ms
+[1763099281.449494] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=3 ttl=52 time=8.45 ms
+[1763099282.451395] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=4 ttl=52 time=8.56 ms
+[1763099283.457572] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=5 ttl=52 time=12.7 ms
+[1763099284.454992] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=6 ttl=52 time=8.14 ms
+[1763099285.456592] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=7 ttl=52 time=8.30 ms
+[1763099286.462337] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=8 ttl=52 time=12.4 ms
+[1763099287.460102] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=9 ttl=52 time=8.38 ms
+[1763099288.461714] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=10 ttl=52 time=8.32 ms
+[1763099289.463404] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=11 ttl=52 time=8.26 ms
+[1763099290.465183] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=12 ttl=52 time=8.41 ms
+[1763099291.466651] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=13 ttl=52 time=8.12 ms
+[1763099292.467994] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=14 ttl=52 time=8.11 ms
+[1763099293.469656] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=15 ttl=52 time=8.30 ms
+[1763099294.471321] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=16 ttl=52 time=8.34 ms
+[1763099295.472712] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=17 ttl=52 time=8.05 ms
+[1763099296.480386] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=18 ttl=52 time=14.4 ms
+[1763099297.476551] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=19 ttl=52 time=8.78 ms
+[1763099298.502517] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=20 ttl=52 time=33.7 ms
+[1763099299.486379] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=21 ttl=52 time=15.5 ms
+[1763099300.484455] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=22 ttl=52 time=11.6 ms
+[1763099301.483294] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=23 ttl=52 time=8.45 ms
+[1763099302.485037] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=24 ttl=52 time=8.51 ms
+[1763099303.486550] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=25 ttl=52 time=8.11 ms
+[1763099304.492438] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=26 ttl=52 time=12.5 ms
+[1763099305.492081] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=27 ttl=52 time=10.3 ms
+[1763099306.491503] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=28 ttl=52 time=8.04 ms
+[1763099307.494199] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=29 ttl=52 time=9.34 ms
+[1763099308.502408] 64 bytes from 104.18.198.37 (104.18.198.37): icmp_seq=30 ttl=52 time=15.8 ms
+
+--- nitrotype.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29050ms
+rtt min/avg/max/mdev = 8.043/10.722/33.652/4.956 ms

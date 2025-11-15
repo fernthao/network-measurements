@@ -1,0 +1,1 @@
+ping6: skyeng.ru: No address associated with hostname

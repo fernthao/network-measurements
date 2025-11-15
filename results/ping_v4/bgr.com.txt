@@ -1,0 +1,35 @@
+PING bgr.com (3.160.22.33) 56(84) bytes of data.
+[1763105364.998618] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=1 ttl=244 time=6.10 ms
+[1763105365.996833] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=2 ttl=244 time=5.79 ms
+[1763105366.998348] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=3 ttl=244 time=6.06 ms
+[1763105367.999584] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=4 ttl=244 time=5.95 ms
+[1763105369.000596] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=5 ttl=244 time=5.75 ms
+[1763105370.001886] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=6 ttl=244 time=5.98 ms
+[1763105371.002372] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=7 ttl=244 time=6.06 ms
+[1763105372.002302] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=8 ttl=244 time=5.68 ms
+[1763105373.003698] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=9 ttl=244 time=5.90 ms
+[1763105374.004195] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=10 ttl=244 time=6.02 ms
+[1763105375.004417] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=11 ttl=244 time=5.94 ms
+[1763105376.004798] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=12 ttl=244 time=6.07 ms
+[1763105377.005106] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=13 ttl=244 time=6.06 ms
+[1763105378.005223] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=14 ttl=244 time=5.87 ms
+[1763105379.005235] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=15 ttl=244 time=5.72 ms
+[1763105380.006262] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=16 ttl=244 time=5.66 ms
+[1763105381.008428] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=17 ttl=244 time=5.99 ms
+[1763105382.009616] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=18 ttl=244 time=5.97 ms
+[1763105383.011937] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=19 ttl=244 time=6.99 ms
+[1763105384.012101] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=20 ttl=244 time=5.89 ms
+[1763105385.013266] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=21 ttl=244 time=5.81 ms
+[1763105386.014314] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=22 ttl=244 time=5.82 ms
+[1763105387.016524] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=23 ttl=244 time=5.85 ms
+[1763105388.017896] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=24 ttl=244 time=5.89 ms
+[1763105389.019353] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=25 ttl=244 time=5.96 ms
+[1763105390.036591] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=26 ttl=244 time=21.9 ms
+[1763105391.021818] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=27 ttl=244 time=5.88 ms
+[1763105392.023088] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=28 ttl=244 time=6.00 ms
+[1763105393.024287] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=29 ttl=244 time=5.88 ms
+[1763105394.025751] 64 bytes from server-3-160-22-33.cmh68.r.cloudfront.net (3.160.22.33): icmp_seq=30 ttl=244 time=6.15 ms
+
+--- bgr.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29030ms
+rtt min/avg/max/mdev = 5.662/6.484/21.875/2.867 ms

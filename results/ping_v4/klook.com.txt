@@ -1,0 +1,5 @@
+PING klook.com (52.77.193.192) 56(84) bytes of data.
+
+--- klook.com ping statistics ---
+30 packets transmitted, 0 received, 100% packet loss, time 29697ms
+

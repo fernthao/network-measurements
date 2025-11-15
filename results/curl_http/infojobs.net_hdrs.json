@@ -1,0 +1,14 @@
+{"content-type":["text/html"],
+"content-length":["31802"],
+"connection":["keep-alive"],
+"access-control-allow-origin":["*"],
+"cache-control":["no-cache, no-store"],
+"date":["Fri, 14 Nov 2025 06:08:44 GMT"],
+"server":["bon"],
+"server-timing":["bon, total;dur=260.383449"],
+"vary":["origin, access-control-request-method, access-control-request-headers"],
+"x-cache":["LambdaGeneratedResponse from cloudfront"],
+"via":["1.1 de4b446a83a3d4a03a1417ff5f26322e.cloudfront.net (CloudFront)"],
+"x-amz-cf-pop":["CMH68-P3"],
+"x-amz-cf-id":["AKO7o-BABUxMGqmqvopU8SF0YGtpUye_qa91ibsRM_IRyRgiNZAW-g=="]
+}

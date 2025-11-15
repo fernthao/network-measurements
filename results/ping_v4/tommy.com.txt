@@ -1,0 +1,35 @@
+PING tommy.com (23.220.213.97) 56(84) bytes of data.
+[1763105411.322825] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=1 ttl=49 time=20.0 ms
+[1763105412.291005] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=2 ttl=49 time=7.92 ms
+[1763105413.292224] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=3 ttl=49 time=7.83 ms
+[1763105414.293184] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=4 ttl=49 time=7.68 ms
+[1763105415.295295] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=5 ttl=49 time=7.89 ms
+[1763105416.296442] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=6 ttl=49 time=7.95 ms
+[1763105417.297613] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=7 ttl=49 time=7.96 ms
+[1763105418.298557] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=8 ttl=49 time=7.68 ms
+[1763105419.300660] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=9 ttl=49 time=7.84 ms
+[1763105420.301985] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=10 ttl=49 time=7.98 ms
+[1763105421.303164] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=11 ttl=49 time=7.85 ms
+[1763105422.304427] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=12 ttl=49 time=7.97 ms
+[1763105423.305920] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=13 ttl=49 time=8.21 ms
+[1763105424.307070] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=14 ttl=49 time=7.84 ms
+[1763105425.309285] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=15 ttl=49 time=7.95 ms
+[1763105426.310278] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=16 ttl=49 time=7.79 ms
+[1763105427.312366] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=17 ttl=49 time=7.82 ms
+[1763105428.314427] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=18 ttl=49 time=7.78 ms
+[1763105429.316454] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=19 ttl=49 time=7.79 ms
+[1763105430.318653] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=20 ttl=49 time=7.78 ms
+[1763105431.320708] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=21 ttl=49 time=7.84 ms
+[1763105432.322957] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=22 ttl=49 time=7.96 ms
+[1763105433.324299] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=23 ttl=49 time=8.03 ms
+[1763105434.325489] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=24 ttl=49 time=7.89 ms
+[1763105435.326725] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=25 ttl=49 time=7.91 ms
+[1763105436.327822] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=26 ttl=49 time=7.88 ms
+[1763105437.330195] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=27 ttl=49 time=8.08 ms
+[1763105438.331407] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=28 ttl=49 time=7.87 ms
+[1763105439.332472] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=29 ttl=49 time=7.76 ms
+[1763105440.334808] 64 bytes from a23-220-213-97.deploy.static.akamaitechnologies.com (23.220.213.97): icmp_seq=30 ttl=49 time=8.03 ms
+
+--- tommy.com ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29045ms
+rtt min/avg/max/mdev = 7.680/8.292/20.012/2.179 ms

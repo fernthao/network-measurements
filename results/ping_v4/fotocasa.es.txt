@@ -1,0 +1,35 @@
+PING fotocasa.es (3.170.131.80) 56(84) bytes of data.
+[1763101635.125282] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=1 ttl=243 time=5.99 ms
+[1763101636.124259] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=2 ttl=243 time=5.71 ms
+[1763101637.126397] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=3 ttl=243 time=5.79 ms
+[1763101638.128610] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=4 ttl=243 time=5.89 ms
+[1763101639.129969] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=5 ttl=243 time=6.01 ms
+[1763101640.131075] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=6 ttl=243 time=5.80 ms
+[1763101641.135755] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=7 ttl=243 time=8.39 ms
+[1763101642.134866] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=8 ttl=243 time=5.76 ms
+[1763101643.137285] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=9 ttl=243 time=6.09 ms
+[1763101644.138492] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=10 ttl=243 time=5.85 ms
+[1763101645.139973] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=11 ttl=243 time=6.13 ms
+[1763101646.148680] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=12 ttl=243 time=13.4 ms
+[1763101647.146692] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=13 ttl=243 time=9.71 ms
+[1763101648.145081] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=14 ttl=243 time=6.05 ms
+[1763101649.146799] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=15 ttl=243 time=6.37 ms
+[1763101650.148794] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=16 ttl=243 time=6.66 ms
+[1763101651.152682] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=17 ttl=243 time=8.66 ms
+[1763101652.152054] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=18 ttl=243 time=6.07 ms
+[1763101653.153299] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=19 ttl=243 time=5.94 ms
+[1763101654.163809] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=20 ttl=243 time=15.2 ms
+[1763101655.170802] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=21 ttl=243 time=20.7 ms
+[1763101656.158089] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=22 ttl=243 time=5.97 ms
+[1763101657.174619] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=23 ttl=243 time=21.2 ms
+[1763101658.162040] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=24 ttl=243 time=7.16 ms
+[1763101659.169817] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=25 ttl=243 time=13.4 ms
+[1763101660.163971] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=26 ttl=243 time=5.84 ms
+[1763101661.166208] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=27 ttl=243 time=5.90 ms
+[1763101662.167761] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=28 ttl=243 time=6.20 ms
+[1763101663.169061] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=29 ttl=243 time=5.95 ms
+[1763101664.170300] 64 bytes from server-3-170-131-80.cmh68.r.cloudfront.net (3.170.131.80): icmp_seq=30 ttl=243 time=5.92 ms
+
+--- fotocasa.es ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 29048ms
+rtt min/avg/max/mdev = 5.713/8.120/21.190/4.215 ms

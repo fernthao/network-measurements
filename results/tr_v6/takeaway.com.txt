@@ -1,0 +1,1 @@
+traceroute6: takeaway.com: No address associated with hostname
